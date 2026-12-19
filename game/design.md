@@ -1,235 +1,235 @@
-# WoT Jeu — Document de conception
+# WoT Game — Design Document
 
 Dec 19, 2026 · @OncleMarcel
 
 Up: [Wheel of Time — Story Map](../story-map.md)
 
-Le jeu fait vivre *L’Œil du Monde* comme une aventure narrative en groupe : le joueur commence seul avec Rand, découvre le monde sous la brume et se sent entraîné malgré lui dans l’histoire. Ce document fixe la stratégie avant tout code. Il s’appuie sur les cartes d’étude (chapitres, personnages, monde) et sur les leçons d’écriture de Jordan qu’elles relèvent.
+The game brings *The Eye of the World* to life as a party-based narrative adventure: the player starts alone with Rand, uncovers a fog-covered world, and feels pulled into the story against their will. This document sets the strategy before any code. It draws on the study cards (chapters, characters, world) and on the craft lessons from Jordan that they record.
 
-## Intention et piliers
+## Intent and pillars
 
-Le joueur doit sentir qu’il est happé par l’histoire, comme Rand. Cinq piliers guident chaque choix de conception.
+The player should feel swept up by the story, as Rand is. Five pillars guide every design choice.
 
-1. **Être happé.** La liberté existe entre les grands moments de l’histoire, mais le monde se resserre autour du joueur.
-2. **Le monde se dévoile.** Carte embrumée, personnages et talents cachés : tout s’ouvre par la rencontre et la découverte.
-3. **Le groupe compte plus que le héros.** Chaque personnage a un talent qui manque aux autres. Les énigmes demandent de les combiner.
-4. **Les signes avant les réponses.** Le joueur voit ce que les personnages ne savent pas lire. Les déchiffrer est une récompense.
-5. **Fidèle à la trame, libre dans les marges.** Les grands moments du livre sont fixes. Les quêtes annexes se placent dans les creux et ne contredisent jamais le canon.
+1. **Being swept up.** There is freedom between the story’s major moments, but the world closes in around the player.
+2. **The world unveils itself.** A fogged map, hidden characters and hidden talents: everything opens through meetings and discoveries.
+3. **The party matters more than the hero.** Each character has a talent the others lack. Puzzles require combining them.
+4. **Signs before answers.** The player sees what the characters cannot read. Decoding a sign is a reward.
+5. **True to the story, free in the margins.** The book’s major moments are fixed. Side quests sit in the gaps and never contradict the canon.
 
-## Principe central : le Dessin tire le joueur
+## Core principle: the Pattern pulls the player
 
-Le jeu utilise le Dessin de la série pour justifier le passage obligé par l’histoire : quand le joueur s’écarte trop, le monde le ramène.
+The game uses the series’ Pattern to justify the fixed path through the story: when the player strays too far, the world pulls them back.
 
-- **Les nœuds du Dessin.** Les grands moments du livre sont fixes : la nuit de Winternight, le départ, le bac, Baerlon, Shadar Logoth, la séparation. Entre deux nœuds, le joueur est libre.
-- **Le fil qui tire.** Plus le joueur s’éloigne de la trame (dans le temps ou dans l’espace), plus des événements le ramènent : une rencontre, une attaque, une rumeur, une porte qui se ferme. Sur la carte, un fil visible relie le personnage actif au prochain nœud et se tend.
-- **Les refus mènent au même point.** Refuser de partir est possible et a des conséquences (perte d’une aide, blessure, Traque plus forte), mais toutes les branches reviennent au nœud. C’est le joueur qui prononce le choix, comme Rand.
-- **Le thème devient la mécanique.** Le joueur ne subit pas une contrainte cachée : il éprouve ce que vivent les personnages, un monde qui se resserre autour d’eux.
+- **Pattern nodes.** The book’s major moments are fixed: Winternight, the leavetaking, the ferry, Baerlon, Shadar Logoth, the split. Between two nodes, the player is free.
+- **The pulling thread.** The further the player strays from the story (in time or in space), the more events pull them back: a meeting, an attack, a rumor, a closing door. On the map, a visible thread ties the active character to the next node and grows taut.
+- **Refusals lead to the same place.** Refusing to leave is possible and has consequences (a lost helper, a wound, a stronger Pursuit), but every branch returns to the node. The player speaks the choice, as Rand does.
+- **The theme becomes the mechanic.** The player does not suffer a hidden constraint: they live what the characters live, a world closing in around them.
 
-## Leçons de Jordan traduites en règles de jeu
+## Jordan’s lessons turned into game rules
 
-Chaque règle vient d’une leçon d’écriture relevée dans les cartes d’étude, surtout la carte d’arc Leaving Emond’s Field et les cartes des chapitres 1 à 10.
+Each rule comes from a craft lesson recorded in the study cards, mostly the Leaving Emond’s Field arc card and the cards for Chapters 1 to 10.
 
-| Leçon de Jordan | Règle de jeu |
+| Jordan’s lesson | Game rule |
 | --- | --- |
-| Faire aimer la maison avant de la brûler | Le premier acte est paisible : travaux de la ferme, services au village. Le joueur améliore la ferme et se lie aux villageois. Winternight détruit ce qu’il a construit. |
-| Le calme d’abord, puis l’intrusion | Chaque zone commence par une boucle tranquille. La menace arrive comme une rupture de ce calme. |
-| Faire entrer le monde avant de faire partir le héros | Un lieu apparaît en lettres pâles sur la carte quand on en entend parler (Fain, Thom, marchands), bien avant d’être accessible. |
-| Placer des signes que les personnages ne savent pas lire | Le journal des signes : le cavalier dont la cape ne bouge pas, le corbeau, la pièce de Moiraine. Un signe déchiffré rapporte une récompense. |
-| Un témoin, puis un second | Un signe vu par un seul personnage reste « douteux ». Un second témoin le rend « partagé » et débloque des dialogues. |
-| Transformer chaque conte en fait | Le recueil de contes : une légende passe de « conte » à « vérifiée » quand on la rencontre (Trollocs, Myrddraal, Manetheren), avec un bonus de connaissance. |
-| Retirer les aides une par une | Les aides du village (Haral Luhhan, Nynaeve, Bran al’Vere, Tam) sont des ressources qui échouent l’une après l’autre. Les options se réduisent jusqu’à ce qu’il ne reste que l’étrangère crainte. |
-| Faire choisir au héros ce qu’il est forcé de faire | Les refus sont jouables, mais toutes les branches convergent. Le joueur clique lui-même sur « Je pars ». |
-| Former le groupe avec des gens déjà rencontrés | Un personnage ne devient jouable qu’après avoir été rencontré par le personnage actif. |
-| Raconter la bataille après coup | Tous les combats ne se jouent pas. La nuit au village arrive en récit, avec le décompte des pertes. |
-| Un objet porte un secret | L’épée à la marque du héron a des propriétés cachées qui se révèlent au fil de l’histoire. |
-| Le héros agit avant de réfléchir | Certains tests sont des réflexes (le lancer de la bouilloire) : ils dépendent de l’Instinct, pas d’un choix du joueur. |
-| Finir sur le mouvement | Chaque acte se termine par une fuite ou un départ, jamais par un temps mort. |
+| Make the reader love the home before you burn it | The first act is peaceful: farm chores, favors for the village. The player improves the farm and bonds with the villagers. Winternight destroys what they built. |
+| Calm first, then the intrusion | Each area opens with a quiet loop. The threat arrives as a break in that calm. |
+| Bring the world in before you send the hero out | A place appears in faint letters on the map once it is heard of (Fain, Thom, merchants), long before it can be reached. |
+| Plant signs the characters cannot read | The signs journal: the rider whose cloak does not stir, the raven, Moiraine’s coin. A decoded sign earns a reward. |
+| One witness, then a second | A sign seen by one character stays “doubtful”. A second witness makes it “shared” and unlocks dialogue. |
+| Turn every story into fact | The book of tales: a legend moves from “tale” to “confirmed” once it is met (Trollocs, Myrddraal, Manetheren), with a knowledge bonus. |
+| Remove the helpers in order | The village helpers (Haral Luhhan, Nynaeve, Bran al’Vere, Tam) are resources that fail one after another. Options shrink until only the feared stranger is left. |
+| Let the hero choose what he is forced to do | Refusals are playable, but every branch converges. The player clicks “I’ll go” themselves. |
+| Assemble the fellowship from people already met | A character becomes playable only after the active character has met them. |
+| Tell the battle afterward | Not every fight is played. The night in the village arrives as an account, with the losses counted. |
+| Let an object carry a secret | The heron-mark sword has hidden properties that are revealed as the story goes on. |
+| Let the hero act before he thinks | Some checks are reflexes (throwing the kettle): they depend on Instinct, not on the player’s choice. |
+| End on motion | Each act ends with a flight or a departure, never a lull. |
 
-## Deux échelles : la carte du monde et les scènes locales
+## Two scales: the world map and local scenes
 
-Le jeu alterne une carte du monde, pour le voyage et le choix du personnage actif, et des scènes locales façon Disco Elysium, pour l’action.
+The game alternates between a world map, for travel and choosing the active character, and local scenes in the style of Disco Elysium, for the action.
 
-### La carte du monde
+### The world map
 
-- **Quatre états par lieu :** dans la brume, entendu (nom pâle), vu, visité.
-- **Trois niveaux de zoom :** le monde, la région, le lieu.
-- **Le départ :** seule une partie des Deux Rivières est visible, fermée à l’ouest par les Mountains of Mist. En zoomant, on voit la ferme al’Thor et un début de route. Emond’s Field reste masqué tant que Rand n’y est pas entré.
-- **Les pions :** chaque personnage découvert apparaît comme un pion. Choisir un pion change de personnage actif et de lieu. Au début, seul Rand est jouable ; Tam est un PNJ qui l’accompagne.
-- **Le fil du Dessin :** le fil vers le prochain nœud est visible depuis chaque pion.
+- **Four states per place:** in the fog, heard of (faint name), seen, visited.
+- **Three zoom levels:** the world, the region, the place.
+- **The start:** only part of the Two Rivers is visible, closed to the west by the Mountains of Mist. Zooming in shows the al’Thor farm and the start of a road. Emond’s Field stays hidden until Rand enters it.
+- **The tokens:** each character discovered appears as a token. Picking a token changes the active character and the place. At first only Rand is playable; Tam is an NPC who goes with him.
+- **The Pattern’s thread:** the thread toward the next node is visible from every token.
 
-### Les scènes locales
+### Local scenes
 
-- Une image fixe avec des zones cliquables, des dialogues et des voix intérieures liées aux traits du personnage actif.
-- Chaque carte personnage définit un sens dominant (rubrique Senses and surroundings). Il devient la voix de perception propre à ce personnage : Perrin remarque ce que Rand ne voit pas.
-- Lieux prévus pour le premier livre : la ferme al’Thor, Emond’s Field, la Westwood, Taren Ferry, Baerlon, Shadar Logoth.
+- A still image with clickable areas, dialogue, and inner voices tied to the active character’s traits.
+- Each character card names a signature sense (Senses and surroundings section). It becomes that character’s own perception voice: Perrin notices what Rand misses.
+- Places planned for Book 1: the al’Thor farm, Emond’s Field, the Westwood, Taren Ferry, Baerlon, Shadar Logoth.
 
-### Le temps
+### Time
 
-- Tant que le groupe est uni, le temps avance par scènes et par étapes de voyage.
-- Après la séparation (chapitre 20), chaque groupe avance jusqu’au prochain nœud du Dessin, puis attend les autres. C’est l’alternance des chapitres de Jordan, devenue horloge de jeu.
-- Basculer d’un personnage à l’autre ne fait pas avancer le temps.
+- While the party is together, time moves by scenes and travel stages.
+- After the split (Chapter 20), each group moves up to the next Pattern node, then waits for the others. This is Jordan’s chapter alternation turned into a game clock.
+- Switching from one character to another does not move time forward.
 
-## Personnages : traits, atouts voilés, jauges
+## Characters: traits, veiled talents, gauges
 
-Chaque personnage commence avec quatre traits simples. Ses talents propres se dévoilent au fil de l’histoire, et le joueur choisit comment les pondérer.
+Each character starts with four simple traits. Their own talents are unveiled as the story goes on, and the player chooses how to weight them.
 
-### Les traits de départ
+### Starting traits
 
-| Trait | Ce qu’il gouverne |
+| Trait | What it governs |
 | --- | --- |
-| Corps | Force, endurance, combat au contact |
-| Esprit | Savoir, déduction, contes et signes |
-| Volonté | Résister à la peur, à l’Ombre, et plus tard maîtriser le Pouvoir |
-| Instinct | Réflexes, perception, sens dominant |
+| Body | Strength, stamina, close combat |
+| Mind | Knowledge, deduction, tales and signs |
+| Will | Resisting fear and the Shadow, later controlling the One Power |
+| Instinct | Reflexes, perception, signature sense |
 
-Les compétences et les voix intérieures découlent de ces traits.
+Skills and inner voices derive from these traits.
 
-### Les atouts voilés
+### Veiled talents
 
-- Chaque personnage a des talents écrits par le Dessin, affichés « ??? » avec des indices jusqu’à leur révélation.
-- L’histoire fixe *s’ils* existent. Le joueur choisit *comment les pondérer* en répartissant ses points, ce qui change les actions et les réactions du personnage.
-- Le tableau Arc de chaque carte personnage indique les moments où un atout peut se lever.
+- Each character has talents written by the Pattern, shown as “???” with hints until they are revealed.
+- The story decides *whether* they exist. The player decides *how to weight them* by spending points, which changes the character’s actions and reactions.
+- The Arc table of each character card marks the moments when a talent can surface.
 
-| Personnage | Atout voilé (exemples) | Premier indice |
+| Character | Veiled talent (examples) | First hint |
 | --- | --- | --- |
-| Rand | L’épée du héron, puis la Canalisation | Tam dans la fièvre, l’épée trop tranchante |
-| Mat | La chance, puis le poignard | Les farces, Shadar Logoth |
-| Perrin | La force, puis les loups | La hache, la route avec Elyas |
-| Egwene | La Canalisation | Le regard de Moiraine |
-| Nynaeve | La Canalisation liée à la colère | Les guérisons de la Sagesse |
-| Thom | Contes, jongleries, couteaux | Sa réaction devant Moiraine |
+| Rand | The heron-mark sword, then channeling | Tam’s fever talk, the sword that is too sharp |
+| Mat | Luck, then the dagger | His pranks, Shadar Logoth |
+| Perrin | Strength, then the wolves | The axe, the road with Elyas |
+| Egwene | Channeling | Moiraine’s attention |
+| Nynaeve | Channeling tied to anger | The Wisdom’s healings |
+| Thom | Tales, juggling, knives | His reaction to Moiraine |
 
-### Les jauges
+### Gauges
 
-| Jauge | Monte quand | Effet |
+| Gauge | Rises when | Effect |
 | --- | --- | --- |
-| Peur | Signes inexpliqués, monstres | Malus d’Esprit et d’Instinct |
-| Fatigue | Voyage, blessures, plus tard le Pouvoir | Moins d’actions par scène |
-| Ombre | Le poignard, certains choix | Voix intérieures hostiles, méfiance du groupe |
-| Traque | Le temps passé loin de la trame | Embuscades, corbeaux, Myrddraal |
+| Fear | Unexplained signs, monsters | Mind and Instinct penalties |
+| Fatigue | Travel, wounds, later the One Power | Fewer actions per scene |
+| Shadow | The dagger, some choices | Hostile inner voices, distrust within the party |
+| Pursuit | Time spent away from the story | Ambushes, ravens, Myrddraal |
 
-### La progression
+### Progression
 
-Énigmes, actions et combats rapportent des points. Le joueur les répartit entre les traits et les atouts déjà levés.
+Puzzles, actions and fights earn points. The player spends them on traits and on talents already revealed.
 
-## Énigmes et scènes, chapitres 1 à 19
+## Puzzles and scenes, Chapters 1 to 19
 
-Chaque chapitre étudié fournit au moins une idée de jeu. Le découpage détaillé en scènes reste à faire (voir Étapes).
+Each chapter studied so far gives at least one gameplay idea. The detailed scene breakdown is still to do (see Steps).
 
-| Chapitres | Nœud ou scène | Idée de jeu |
+| Chapters | Node or scene | Gameplay idea |
 | --- | --- | --- |
-| 1 | La route vide | Test de perception sur le cavalier noir. S’il réussit, un signe « douteux » entre au journal ; personne ne croit Rand. |
-| 2 | Les étrangers | Mat a vu le cavalier lui aussi : le signe devient « partagé ». Accepter ou refuser la pièce de Moiraine. |
-| 3 | Le colporteur | Les nouvelles de Fain font apparaître des noms pâles sur la carte. Une voix intérieure déconseille de dépenser la pièce. |
-| 4 | Le gléeman | Écouter les contes de Thom remplit le recueil. Certains noms cachent le vrai monde. |
-| 5 | Winternight | Défense de la ferme : le réflexe de la bouilloire (Instinct). Écouter Narg révèle que quelqu’un cherche Rand. |
-| 6 | La Westwood | Porter Tam (Fatigue), se cacher quand le Myrddraal passe. Les phrases de Tam dans la fièvre arrivent dans le désordre ; le joueur les reconstitue. |
-| 7 à 9 | Le village brûlé | Chaque aide sollicitée échoue un peu plus. La vérité sur la nuit arrive en récit. |
-| 10 | Le départ | Rassembler le groupe parmi les gens déjà rencontrés, partir de nuit. Fin d’acte sur le mouvement. |
-| 11 et 12 | Taren Ferry | Négocier avec le passeur, traverser avant les poursuivants. |
-| 13 à 18 | Baerlon et la route | Les visions de Min (signes illisibles), les rêves de Ba’alzamon (une couche de cauchemar inévitable quand on dort), la tension avec les Blancs Manteaux. |
-| 19 | Shadar Logoth | Ville vide en grille, la brume qu’il ne faut pas toucher, Mordeth, le choix du poignard pour Mat. Le groupe se sépare. |
+| 1 | An Empty Road | Perception check on the black rider. On success, a “doubtful” sign enters the journal; nobody believes Rand. |
+| 2 | Strangers | Mat saw the rider too: the sign becomes “shared”. Accept or refuse Moiraine’s coin. |
+| 3 | The Peddler | Fain’s news makes faint names appear on the map. An inner voice warns against spending the coin. |
+| 4 | The Gleeman | Listening to Thom’s tales fills the book of tales. Some names hide the real world. |
+| 5 | Winternight | Defending the farm: the kettle reflex (Instinct). Listening to Narg reveals that someone is looking for Rand. |
+| 6 | The Westwood | Carrying Tam (Fatigue), hiding while the Myrddraal passes. Tam’s fever words arrive out of order; the player pieces them together. |
+| 7 to 9 | The burned village | Each helper asked fails a little more. The truth about the night arrives as an account. |
+| 10 | Leavetaking | Gather the party from people already met, leave by night. The act ends on motion. |
+| 11 and 12 | Taren Ferry | Bargain with the ferryman, cross before the pursuers. |
+| 13 to 18 | Baerlon and the road | Min’s viewings (unreadable signs), Ba’alzamon’s dreams (an unavoidable nightmare layer when sleeping), the tension with the Whitecloaks. |
+| 19 | Shadar Logoth | An empty city on a grid, the mist that must not be touched, Mordeth, Mat’s choice of the dagger. The party splits. |
 
-## Quêtes annexes, récolte et Traque
+## Side quests, gathering and Pursuit
 
-Les quêtes annexes permettent de récolter des ressources et des points, mais la Traque rend chaque détour coûteux.
+Side quests let the player gather resources and points, but the Pursuit makes every detour costly.
 
-- **Ce qu’on récolte :** herbes pour Nynaeve, métal et outils à la forge de Haral pour Perrin, pièces, contes, points de caractéristique.
-- **Règle 1 :** une quête annexe se place dans un creux du récit. Elle ne tue ni ne sauve un personnage du canon.
-- **Règle 2 :** la Traque monte avec le temps passé loin du prochain nœud. Récolter reste payant, mais les poursuivants se rapprochent.
-- **Au premier acte,** les quêtes annexes servent la première leçon : plus le joueur aide le village, plus Winternight lui fait mal.
-- **Exemples :** réparer la clôture de la ferme, livrer l’eau-de-vie à l’auberge, chercher une herbe pour la Sagesse, apprendre un tour de jonglerie avec Thom.
+- **What is gathered:** herbs for Nynaeve, metal and tools at Haral’s forge for Perrin, coins, tales, trait points.
+- **Rule 1:** a side quest sits in a gap of the story. It never kills or saves a canon character.
+- **Rule 2:** the Pursuit rises with time spent away from the next node. Gathering still pays, but the pursuers close in.
+- **In the first act,** side quests serve the first lesson: the more the player helps the village, the more Winternight hurts.
+- **Examples:** mend the farm fence, deliver brandy to the inn, find an herb for the Wisdom, learn a juggling trick from Thom.
 
-## Les cartes d’étude comme matière première
+## The study cards as source material
 
-Les cartes du dépôt fournissent presque tout le contenu ; un petit script pourra les convertir en fichiers de données.
+The repo’s cards provide almost all the content; a small script can convert them into data files.
 
-| Ce que contient la carte | Ce qu’elle devient dans le jeu |
+| What the card holds | What it becomes in the game |
 | --- | --- |
-| Setting (lieu, ce qu’il montre, ce qu’il cache) | Les scènes locales et leurs zones cachées |
-| Characters (état d’esprit, désirs, moment clé) | Les PNJ, leurs dialogues et leurs réactions |
-| What the reader can’t decode yet | Le journal des signes |
-| Thread setup | Les drapeaux de l’histoire et les nœuds du Dessin |
-| Craft lessons | Les règles de rythme de chaque acte |
-| Arc d’une carte personnage | Les moments où un atout se lève |
-| Senses and surroundings | Le sens dominant et la voix de perception |
-| Index des noms (world/mentions.md) | Le recueil et les lieux « entendus » |
+| Setting (place, what it shows, what it hides) | Local scenes and their hidden areas |
+| Characters (mindset, wants, key moment) | NPCs, their dialogue and reactions |
+| What the reader can’t decode yet | The signs journal |
+| Thread setup | Story flags and Pattern nodes |
+| Craft lessons | Pacing rules for each act |
+| Arc of a character card | The moments when a talent surfaces |
+| Senses and surroundings | The signature sense and perception voice |
+| Mentions index (world/mentions.md) | The book of tales and “heard of” places |
 
-Le texte du livre n’entre jamais dans le jeu : seulement des paraphrases et des citations très courtes, comme dans les cartes.
+The book’s text never enters the game: only paraphrase and very short quotes, as in the cards.
 
-## Rendu et technique
+## Rendering and technology
 
-Le jeu tourne dans un navigateur, en TypeScript, avec Ink pour le récit ; le rendu s’enrichit par couches.
+The game runs in a browser, in TypeScript, with Ink for the narrative; the rendering grows in layers.
 
-| Couche | Inspiration | Rôle | Coût |
+| Layer | Inspiration | Role | Cost |
 | --- | --- | --- | --- |
-| Carte du monde embrumée | Sorcery!, 80 Days, The Banner Saga | Voyage, choix du personnage actif | Faible |
-| Scènes à zones cliquables | Unavowed, Gobliiins | Action locale, énigmes à compagnons | Faible à moyen |
-| Voix intérieures | Disco Elysium | Traits, peur, Ombre | Faible (texte) |
-| Combat au tour par tour | Darkest Dungeon, Slay the Spire | Trollocs, Myrddraal | Moyen |
-| Donjon case par case en 3D simple | Legend of Grimrock | Shadar Logoth, plus tard les Voies | Moyen |
+| Fogged world map | Sorcery!, 80 Days, The Banner Saga | Travel, choosing the active character | Low |
+| Scenes with clickable areas | Unavowed, Gobliiins | Local action, companion puzzles | Low to medium |
+| Inner voices | Disco Elysium | Traits, fear, Shadow | Low (text) |
+| Turn-based combat | Darkest Dungeon, Slay the Spire | Trollocs, Myrddraal | Medium |
+| Grid dungeon in simple 3D | Legend of Grimrock | Shadar Logoth, later the Ways | Medium |
 
-- Le dépôt du jeu est séparé du dépôt des cartes, et privé.
-- Les images sont faites ou choisies pour ce jeu ; aucune illustration officielle ni image de la série télévisée.
+- The game’s repo is separate from the cards repo, and private.
+- Images are made or chosen for this game; no official artwork and no images from the TV series.
 
-## Décisions ouvertes
+## Open decisions
 
-Ces questions doivent être tranchées avant la première tranche jouable.
+These questions must be settled before the first playable slice.
 
-- [ ] Nombre de traits : quatre suffisent-ils, ou faut-il un cinquième (Cœur, pour les liens entre personnages) ?
-- [ ] Combat : cartes, petite grille, ou dés ?
-- [ ] Échec : peut-on mourir, ou un échec fait-il seulement monter les jauges ?
-- [ ] Tam : PNJ accompagnant, ou jouable pendant la nuit de Winternight ?
-- [ ] Force du fil du Dessin : douce (rumeurs) ou dure (événements forcés) ?
-- [ ] Ton : très fidèle au livre, ou libertés visibles dans les annexes ?
-- [ ] Public visé : rester privé, ou viser une publication (voir Droits) ?
+- [ ] Number of traits: are four enough, or is a fifth needed (Heart, for bonds between characters)?
+- [ ] Combat: cards, a small grid, or dice?
+- [ ] Failure: can a character die, or does failure only raise the gauges?
+- [ ] Tam: an accompanying NPC, or playable during Winternight?
+- [ ] Strength of the Pattern’s pull: soft (rumors) or hard (forced events)?
+- [ ] Tone: very faithful to the book, or visible liberties in the side quests?
+- [ ] Audience: stay private, or aim for publication (see Rights)?
 
-## Étapes
+## Steps
 
-Quatre étapes de conception précèdent le code ; ensuite, le jeu grandit chapitre après chapitre, comme l’étude.
+Four design steps come before the code; after that, the game grows chapter by chapter, like the study.
 
-1. **Bible de conception** : ce document, complété et les décisions ouvertes tranchées.
-2. **Découpage en scènes des chapitres 1 à 10** : un tableau par chapitre (Scène | Lieu | Personnage actif | Objectif | Énigme | Signe | Récompense).
-3. **Test sur papier** du système de traits et de jauges, avec des dés, sur deux ou trois scènes.
-4. **Première tranche jouable** : de la ferme à la Westwood (chapitres 1 à 6), carte embrumée et scènes locales.
-5. **Le départ et le groupe** (chapitres 7 à 12) : personnages jouables, rotation des pions, Traque.
-6. **Baerlon et Shadar Logoth** (chapitres 13 à 19) : rêves, premier donjon case par case, séparation.
-7. **La suite** au rythme des cartes d’étude.
+1. **Design bible:** this document, completed, with the open decisions settled.
+2. **Scene breakdown of Chapters 1 to 10:** one table per chapter (Scene | Place | Active character | Goal | Puzzle | Sign | Reward).
+3. **Paper test** of the traits and gauges, with dice, on two or three scenes.
+4. **First playable slice:** from the farm to the Westwood (Chapters 1 to 6), fogged map and local scenes.
+5. **The leavetaking and the party** (Chapters 7 to 12): playable characters, token switching, Pursuit.
+6. **Baerlon and Shadar Logoth** (Chapters 13 to 19): dreams, the first grid dungeon, the split.
+7. **The rest** at the pace of the study cards.
 
-## Droits : usage privé et publication
+## Rights: private use and publication
 
-Un jeu privé, jamais diffusé, pose peu de problèmes en pratique. Un jeu public reprenant la Roue du Temps demande une licence des ayants droit, ou un monde original qui ne garde que les idées. Cette section est un repère, pas un avis juridique : avant toute publication, consulter un avocat en propriété intellectuelle.
+A private game that is never distributed raises few problems in practice. A public game using The Wheel of Time needs a license from the rights holders, or an original world that keeps only the ideas. This section is a guide, not legal advice: before any publication, consult an intellectual property lawyer.
 
-### Ce qui est protégé et ce qui ne l’est pas
+### What is protected and what is not
 
-| Élément | Protégé ? | Remarque |
+| Element | Protected? | Note |
 | --- | --- | --- |
-| Texte des romans | Oui (droit d’auteur) | Ni recopie ni longues citations |
-| Personnages, noms, lieux inventés | Oui, quand ils sont assez caractérisés | Rand, Moiraine, Emond’s Field, Aes Sedai, Trollocs |
-| Enchaînement de l’intrigue | Oui, quand il est repris en détail | Suivre le livre chapitre par chapitre est une œuvre dérivée |
-| Carte du monde, symboles, langue ancienne | Oui | Le dessin de la carte, les emblèmes, l’Ancienne Langue |
-| Titre, logo, marque « The Wheel of Time » | Oui (marques déposées) | Ne pas l’utiliser comme nom du jeu |
-| Images, musique de la série télévisée | Oui, séparément | Droits propres à la production de la série |
-| Idées, genres, structures | Non | Fuite d’un village, élu malgré lui, groupe aux talents complémentaires, temps cyclique |
-| Mécaniques de jeu | Non | Carte embrumée, voix intérieures, atouts voilés, Traque |
+| Text of the novels | Yes (copyright) | No copying, no long quotes |
+| Invented characters, names, places | Yes, when distinctive enough | Rand, Moiraine, Emond’s Field, Aes Sedai, Trollocs |
+| Plot sequence | Yes, when followed in detail | Following the book chapter by chapter is a derivative work |
+| World map, symbols, invented language | Yes | The map’s design, the emblems, the Old Tongue |
+| Title, logo, “The Wheel of Time” mark | Yes (registered trademarks) | Do not use it as the game’s name |
+| Images and music from the TV series | Yes, separately | The series’ production holds its own rights |
+| Ideas, genres, structures | No | Fleeing a village, the reluctant chosen one, a party with complementary talents, cyclical time |
+| Game mechanics | No | Fogged map, inner voices, veiled talents, Pursuit |
 
-### Les trois chemins vers une publication
+### Three paths to publication
 
-| Chemin | Ce qu’il faut | Risque |
+| Path | What it takes | Risk |
 | --- | --- | --- |
-| Jeu de fan gratuit | Rien d’officiel ; mention claire « non officiel, sans but lucratif » | Reste une contrefaçon tolérée ou non : retrait possible à tout moment |
-| Licence officielle | Accord des ayants droit des livres et du détenteur des droits de jeu vidéo | Coûteux et peu réaliste pour un projet individuel |
-| Monde original inspiré | Renommer et redessiner tout le contenu ; garder les thèmes et les mécaniques | Faible si l’écart est réel ; attention aux éléments très distinctifs (magie divisée en deux moitiés, moitié masculine souillée) |
+| Free fan game | Nothing official; a clear “unofficial, non-commercial” notice | Still infringement, tolerated or not: can be taken down at any time |
+| Official license | Agreement from the book rights holders and the video game rights holder | Costly and unrealistic for a solo project |
+| Original world inspired by it | Rename and redraw all content; keep the themes and mechanics | Low if the distance is real; beware very distinctive elements (magic split into two halves, the male half tainted) |
 
-### Ce qu’il faut prévoir dès maintenant
+### What to plan for now
 
-- **Séparer le moteur et le contenu.** Le code (carte, scènes, traits, jauges, Traque) ne contient aucun nom de la série. Les noms, lieux et textes vivent dans des fichiers de données. On peut ainsi remplacer le contenu par un monde original sans réécrire le jeu.
-- **N’utiliser que des ressources dont on a les droits** : images créées pour le jeu ou sous licence libre (en notant la licence de chacune), polices libres, musique libre. Les outils prévus (Ink, TypeScript) sont sous licences libres.
-- **Garder le texte des livres hors du jeu**, comme dans les cartes d’étude.
-- **Tenir un registre des ressources** : origine, auteur, licence.
+- **Separate the engine from the content.** The code (map, scenes, traits, gauges, Pursuit) contains no names from the series. Names, places and texts live in data files. The content can then be swapped for an original world without rewriting the game.
+- **Use only assets you have rights to:** images made for the game or under a free license (noting each one’s license), free fonts, free music. The planned tools (Ink, TypeScript) are under open licenses.
+- **Keep the books’ text out of the game,** as in the study cards.
+- **Keep an asset register:** origin, author, license.
 
-### À vérifier avant toute démarche (de mémoire)
+### To check before taking any step (from memory)
 
-- Les droits des livres sont gérés par la succession de Robert Jordan, à travers sa société Bandersnatch Group ; l’éditeur américain est Tor.
-- Les droits audiovisuels et de jeu vidéo ont longtemps été détenus par Red Eagle Entertainment (et sa branche jeux) ; la série télévisée est produite par Amazon avec Sony Pictures Television. Qui détient aujourd’hui les droits de jeu vidéo reste à confirmer.
-- L’attitude des ayants droit envers les jeux de fans n’est pas connue avec certitude.
+- The book rights are managed by Robert Jordan’s estate, through his company Bandersnatch Group; the US publisher is Tor.
+- The film, TV and video game rights were long held by Red Eagle Entertainment (and its games arm); the TV series is produced by Amazon with Sony Pictures Television. Who holds the video game rights today is still to be confirmed.
+- The rights holders’ stance on fan games is not known for certain.
