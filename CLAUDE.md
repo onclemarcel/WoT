@@ -110,6 +110,7 @@ Project id (the doc) / tab id (needed for `export`). Body node ids come from `re
 | WoT — Baerlon | 8b23ca4f-44f3-4ea5-b3ab-22497e3acda9 | fdbb3073-6323 | world/baerlon.md |
 | WoT — Ba'alzamon | 4f613ba7-8fd2-4f1b-b1e4-c82504a57bdf | 859a964d-cb33 | world/baalzamon.md |
 | WoT — Shadar Logoth | c4d64cab-d780-4aab-835a-b1f3938c41b8 | 6da82122-8d12 | world/shadar-logoth.md |
+| WoT Jeu — Document de conception | 3a766b8b-0bea-4299-b19c-c2f9685b542d | 511ef4ec-3452 | game/design.md |
 
 Add a row here for every new card. The doc link is `https://claude.ai/code/artifact/<project id>`.
 
@@ -141,4 +142,5 @@ Add a row here for every new card. The doc link is `https://claude.ai/code/artif
 ## State of the study
 
 - Book 1, Chapters 1–19 have cards, and an arc card sums up Chapters 1–10 (Leaving Emond's Field). Next: Chapter 20 (the party splits; Ch. 21 follows Nynaeve, Moiraine and Lan; Ch. 22 Perrin and Egwene).
+- Game: `game/design.md` (French) is the design document for a private game built on the cards. The user comments it in Docs; update it there, then export.
 - Open ideas: a card for Caemlyn (row exists in the World Index), Tinkers, Cairhien; an arc card for Winternight; the Tales card grows with each chapter.
