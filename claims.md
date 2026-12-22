@@ -126,6 +126,8 @@ Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked t
 | C35 | The Tower splits in Book 4 | Aes Sedai, Tar Valon | B4 | open |
 | C36 | The Two Rivers defence in Book 4, and which villagers fight in it | Villagers | B4 | open |
 | C37 | Cairhien in Book 2, Rhuidean in Book 4, the Aiel's return to Cairhien in Book 5 | Aiel War | B2–B5 | open |
+| C127 | Mazrim Taim, a false Dragon who can channel, rises in Saldaea, is captured and escapes | Saldaea | B2–B4 | open |
+| C128 | The metal tower the *Spray* passes on the Arinelle is the Tower of Ghenjei; Perrin is warned about it in the wolf dream; Moiraine is freed from it | Arinelle | B1 (the tower), B4, B13 | open |
 
 ## Later books
 
@@ -140,6 +142,10 @@ Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked t
 | C44 | At Shayol Ghul, Rand refuses a world where people could not choose evil | Pattern | B14 | open |
 | C45 | The Forsaken's standing orders about Rand | Shadow, Ch. 17 | B1–B14 | open (Ch. 17: a Fade has Rand helpless and stops its blade: "You are his") |
 | C46 | The seven spokes of the Wheel (seven Ages) | Pattern | any | open |
+| C129 | Davram Bashere comes south after Taim and joins Rand | Saldaea | B6 | open |
+| C130 | Tenobia and the other Borderland rulers march south to find Rand | Saldaea | B8–B12 | open |
+| C131 | The siege of Maradon: Ituralde holds it, Rand breaks the Trolloc army | Saldaea, Arinelle | B13 | open |
+| C132 | Bashere and Tenobia die in the Last Battle, leaving Faile next to the throne | Saldaea | B14 | open |
 
 ## Book numbers on character and world cards
 

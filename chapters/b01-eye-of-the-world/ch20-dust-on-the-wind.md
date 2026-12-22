@@ -4,7 +4,7 @@ Up: [Wheel of Time — Story Map](../../story-map.md) · Previous: [EotW Ch. 19 
 
 Characters: [WoT Character — Rand](../../characters/rand.md) · [WoT Character — Perrin](../../characters/perrin.md) · [WoT Character — Thom](../../characters/thom.md) · [WoT Character — Mat](../../characters/mat.md) · [WoT Character — Egwene](../../characters/egwene.md) · [WoT Character — Moiraine](../../characters/moiraine.md) · [WoT Character — Bayle Domon](../../characters/bayle-domon.md)
 
-World: [WoT — Shadar Logoth](../../world/shadar-logoth.md) · [WoT — Aes Sedai](../../world/aes-sedai.md)
+World: [WoT — Shadar Logoth](../../world/shadar-logoth.md) · [WoT — The Arinelle](../../world/arinelle.md) · [WoT — Saldaea](../../world/saldaea.md) · [WoT — Aes Sedai](../../world/aes-sedai.md)
 
 Tales: [WoT — Tales and Legends](../../world/tales-and-legends.md) · Pattern: [WoT Thread — The Pattern and Ta'veren](../../threads/pattern.md)
 

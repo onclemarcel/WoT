@@ -2,7 +2,7 @@
 
 Oct 12, 2026 · @OncleMarcel
 
-Up: [Wheel of Time — Story Map](../story-map.md) · Character: [WoT Character — Perrin](perrin.md)
+Up: [Wheel of Time — Story Map](../story-map.md) · Homeland: [WoT — Saldaea](../world/saldaea.md) · Character: [WoT Character — Perrin](perrin.md)
 
 Faile is the person who chooses Perrin as he is and then refuses to let him stay small. She pushes him to lead, anchors him against the wolf, and her capture triggers his fall in Books 9–11. She is a leader in her own right, not only his wife.
 

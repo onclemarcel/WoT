@@ -112,6 +112,8 @@ Project id (the doc) / tab id (needed for `export`). Body node ids come from `re
 | WoT — Baerlon | 8b23ca4f-44f3-4ea5-b3ab-22497e3acda9 | fdbb3073-6323 | world/baerlon.md |
 | WoT — Ba'alzamon | 4f613ba7-8fd2-4f1b-b1e4-c82504a57bdf | 859a964d-cb33 | world/baalzamon.md |
 | WoT — Shadar Logoth | c4d64cab-d780-4aab-835a-b1f3938c41b8 | 6da82122-8d12 | world/shadar-logoth.md |
+| WoT — Saldaea | 5ea18902-8f3e-461e-be92-0e60cd4c75a3 | ca807df1-7093 | world/saldaea.md |
+| WoT — The Arinelle | f1720cf9-7332-43ac-85d3-74198dd5eec9 | 73fec3ac-f6de | world/arinelle.md |
 | WoT Game — Design Document | 3a766b8b-0bea-4299-b19c-c2f9685b542d | 511ef4ec-3452 | game/design.md |
 
 Add a row here for every new card. The doc link is `https://claude.ai/code/artifact/<project id>`.

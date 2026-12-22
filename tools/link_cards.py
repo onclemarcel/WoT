@@ -48,6 +48,8 @@ TITLES = {
     "EotW Ch. 19 — Shadow's Waiting": "chapters/b01-eye-of-the-world/ch19-shadows-waiting.md",
     "EotW Ch. 20 — Dust on the Wind": "chapters/b01-eye-of-the-world/ch20-dust-on-the-wind.md",
     "WoT — Shadar Logoth": "world/shadar-logoth.md",
+    "WoT — The Arinelle": "world/arinelle.md",
+    "WoT — Saldaea": "world/saldaea.md",
     "WoT — Baerlon": "world/baerlon.md",
     "WoT — Ba'alzamon": "world/baalzamon.md",
     "WoT Arc — Leaving Emond's Field (Ch. 1–10)": "arcs/b01-leaving-emonds-field.md",

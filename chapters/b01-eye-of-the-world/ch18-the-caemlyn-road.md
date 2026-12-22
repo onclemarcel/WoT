@@ -4,7 +4,7 @@ Up: [Wheel of Time — Story Map](../../story-map.md) · Previous: [EotW Ch. 17 
 
 Characters: [WoT Character — Rand](../../characters/rand.md) · [WoT Character — Moiraine](../../characters/moiraine.md) · [WoT Character — Lan](../../characters/lan.md) · [WoT Character — Nynaeve](../../characters/nynaeve.md) · [WoT Character — Egwene](../../characters/egwene.md) · [WoT Character — Mat](../../characters/mat.md) · [WoT Character — Perrin](../../characters/perrin.md) · [WoT Character — Thom](../../characters/thom.md)
 
-World: [WoT — Shadar Logoth](../../world/shadar-logoth.md) · [WoT — Manetheren](../../world/manetheren.md) · [WoT — Aes Sedai](../../world/aes-sedai.md) · [WoT — The Two Rivers](../../world/two-rivers.md)
+World: [WoT — Shadar Logoth](../../world/shadar-logoth.md) · [WoT — The Arinelle](../../world/arinelle.md) · [WoT — Manetheren](../../world/manetheren.md) · [WoT — Aes Sedai](../../world/aes-sedai.md) · [WoT — The Two Rivers](../../world/two-rivers.md)
 
 Tales: [WoT — Tales and Legends](../../world/tales-and-legends.md) · Pattern: [WoT Thread — The Pattern and Ta'veren](../../threads/pattern.md)
 

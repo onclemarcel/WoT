@@ -29,7 +29,7 @@ Seeded from the cards for Chapters 1–6; updated through Chapter 20.
 | Ann and Dar | person | 17: two Watchmen at the Caemlyn Gate who crank it open | [WoT — Baerlon](baerlon.md) |
 | Ara | person | 14: the Stag and Lion's bath attendant; eyes the sword and axe; lets slip "Trollocs up in Saldaea" | [WoT — Baerlon](baerlon.md) |
 | Arad's line | history | 18: the kings of Manetheren; "the blood of Arad's line is still strong in the Two Rivers" | [WoT — Manetheren](manetheren.md) |
-| The Arinelle | place | 18: the river they must cross at Whitebridge; the north route reaches it before nightfall, with a chance of a trader's boat; 20: named; icy, black, with a sheer bluff; Perrin swims it, the Trollocs stop at it; Domon's boat runs down it to Whitebridge | — |
+| The Arinelle | place | 18: the river they must cross at Whitebridge; the north route reaches it before nightfall, with a chance of a trader's boat; 20: named; icy, black, with a sheer bluff; Perrin swims it, the Trollocs stop at it; Domon's boat runs down it to Whitebridge | [WoT — The Arinelle](arinelle.md) |
 | Artur Hawkwing | person | 4: in Thom's tales; 14: Ba'alzamon claims he whispered in his ear: Aes Sedai died, armies sent across the Aryth Ocean, councilors burned, a last cry against Tar Valon | [WoT — Tales and Legends](tales-and-legends.md) |
 | The Aryth Ocean (the World Sea) | place | 14: Hawkwing sent armies across it, "a doom yet to come" | [WoT — Tales and Legends](tales-and-legends.md) |
 | Avendesora (Tree of Life) | object | 6: Tam's sapling given to Cairhien; Avendoraldera cut down; Rand recalls the Green Man's tree | — |
@@ -143,7 +143,7 @@ Seeded from the cards for Chapters 1–6; updated through Chapter 20.
 | Maidens of the Spear | people | 6: unnamed, "their women fight alongside the men"; Rand's birth mother | [WoT — Aiel](aiel.md) |
 | Mandarb | creature | 13: Lan's black stallion, "Blade" in the Old Tongue; 17: Lan's black stallion tears through the half-open gate; 18: carries Lan into the Fade's circle, matching its black horse step for step; 19: lets Perrin unsaddle him without trouble, though he watches; 20: uneasy near the fog | [WoT Character — Lan](../characters/lan.md) |
 | Manetheren | place | 1: the old foundation by the inn; 2: Moiraine's "places wear many names"; 3 and 4: the foundation as seat and stage; 7: Thom sits on the old foundation; 9: Moiraine tells its fall to the mob; 18: Rand and Perrin's war cry; Aridhol was its ally in the Trolloc Wars; "the blood of Arad's line" | [WoT — Manetheren](manetheren.md) |
-| Maradon | place | 18: in Saldaea, with the only other bridge over the Arinelle; 20: Domon wintered there; its towers look out on the Blight; Trollocs came to its walls | — |
+| Maradon | place | 18: in Saldaea, with the only other bridge over the Arinelle; 20: Domon wintered there; its towers look out on the Blight; Trollocs came to its walls | [WoT — Saldaea](saldaea.md) |
 | Marath | place | 6: the field "carpeted with the dead" in Tam's fever | — |
 | Mari and Cinda | person | 14: Fitch's serving women | [WoT — Baerlon](baerlon.md) |
 | Mashadar | power | 19: born of Aridhol's suspicion and hate, "locked in the bedrock", still hungering; 20: seen: a glowing silver-gray fog with tentacles, mindless, vast as the city; kills a Fade and its Trollocs | [WoT — Shadar Logoth](shadar-logoth.md) |
@@ -190,7 +190,7 @@ Seeded from the cards for Chapters 1–6; updated through Chapter 20.
 | Rhea | person | 19: married Caar in the Borderlands not knowing him; killed him, then herself at his tomb | [WoT — Tales and Legends](tales-and-legends.md) |
 | Rowan Hurn | person | 2: on the Council | [WoT — Emond's Field Villagers](emonds-field-villagers.md) |
 | Saidar | power | 12: the female half of the True Source, still safe to use; 16: Moiraine names it: touching it protects her and those close to her | [WoT — Aes Sedai](aes-sedai.md) |
-| Saldaea | place | 13: "some kind of trouble up there", says Avin; 14: "Trollocs up in Saldaea", says Ara; 18: Maradon, in Saldaea, has the only other bridge over the Arinelle; its ice may not have broken; 19: a trader's boat might come down the Arinelle from Saldaea; 20: Domon wintered there: farms burned every night, whole villages too, Trollocs up to Maradon's walls | — |
+| Saldaea | place | 13: "some kind of trouble up there", says Avin; 14: "Trollocs up in Saldaea", says Ara; 18: Maradon, in Saldaea, has the only other bridge over the Arinelle; its ice may not have broken; 19: a trader's boat might come down the Arinelle from Saldaea; 20: Domon wintered there: farms burned every night, whole villages too, Trollocs up to Maradon's walls | [WoT — Saldaea](saldaea.md) |
 | Samel Crawe | person | 2: on the Council; 15: a near mirror image pushes past Rand in Baerlon | [WoT — Emond's Field Villagers](emonds-field-villagers.md) |
 | The Sand Hills | place | 1: once an ocean shore | — |
 | Sara | person | 15: the Stag and Lion's cook; defends her cat, tells Rand of the rats | [WoT — Baerlon](baerlon.md) |

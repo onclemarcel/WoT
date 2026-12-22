@@ -1,6 +1,6 @@
 # WoT Character — Bayle Domon
 
-Up: [Wheel of Time — Story Map](../story-map.md) · First appears: [EotW Ch. 20 — Dust on the Wind](../chapters/b01-eye-of-the-world/ch20-dust-on-the-wind.md) · Homeland (from later books): [WoT — Illian](../world/illian.md) · Linked to: [WoT Character — Rand](rand.md) · [WoT Character — Mat](mat.md) · [WoT Character — Thom](thom.md)
+Up: [Wheel of Time — Story Map](../story-map.md) · First appears: [EotW Ch. 20 — Dust on the Wind](../chapters/b01-eye-of-the-world/ch20-dust-on-the-wind.md) · Wintered in: [WoT — Saldaea](../world/saldaea.md) · River: [WoT — The Arinelle](../world/arinelle.md) · Homeland (from later books): [WoT — Illian](../world/illian.md) · Linked to: [WoT Character — Rand](rand.md) · [WoT Character — Mat](mat.md) · [WoT Character — Thom](thom.md)
 
 Bayle Domon's arc is about a man who wants only to trade and keeps being pulled into the war. The river captain who takes Rand, Mat and Thom aboard with Trollocs at their heels, and charges them for it, becomes in later books a smuggler who helps the heroes at one port after another, then the husband of a Seanchan captain. He never seeks a side, and ends up on the right one. This card is a first version; it will deepen as the chapter cards advance.
 
