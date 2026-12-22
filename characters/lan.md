@@ -16,7 +16,7 @@ He arrives in Chapter 2 almost without words, defined by how he moves and how he
 - **What Ewin guesses:** "a Warder"; Mat laughs it off; Ewin is right.
 - **What he hides:** he is al'Lan Mandragoran, uncrowned king of Malkier, a Borderland swallowed by the Blight, and Moiraine's Warder.
 
-## Book 1 so far (Chapters 4 to 18)
+## Book 1 so far (Chapters 4 to 21)
 
 In ten chapters the silent swordsman becomes the party's scout, fighter, purse and, by Chapter 13, its teacher. Two loyalties drive everything he does: Moiraine, whose strength he guards more jealously than his own, and the mission, which he serves with contempt for anything that slows it. The change is in how he treats the boys, Rand above all.
 
@@ -34,6 +34,9 @@ In ten chapters the silent swordsman becomes the party's scout, fighter, purse a
 | 16 | "Truly surprised" that Nynaeve tracked him; "I must be getting careless"; praises her; guards the door | The first person to read his trail; she blushes |
 | 17 | "There's something wrong tonight"; leaps down the stairs as the Fade flees, senses it "fading"; bribes the gate open; defends the price of the burned inn | "The fact that the price must be paid is proof that it is worth paying" |
 | 18 | Rides back alone to count the Trollocs; leads the charge, "For the Seven Towers!"; beheads a Fade; catches Moiraine; argues her into Shadar Logoth | Moiraine names him "last Lord of the Seven Towers"; his past breaks the surface for the first time |
+| 19 | Lifts Moiraine down; warns Nynaeve about her herbs; scouts all night and brings back Trolloc badges | Moiraine tells the others he was pledged to fight the Dark One from his cradle; she would know the moment of his death |
+| 20 | Cut off by the fog beside Moiraine; leads her away | When the party breaks, his place is with her |
+| 21 | Presses Moiraine on how a thousand Trollocs could come and go unseen; misses Nynaeve behind her tree; bars her way, then steps back as she learns the truth; finds her horse and brings it | He thinks of the Borderlands, overrun in a year. He says Nynaeve's name as if "Sedai" might follow it, and his eyes widen at her tears. She takes it for mockery |
 
 **What Chapter 13 shows.**
 
@@ -111,4 +114,4 @@ Lan's signature sense is the bond: he feels Moiraine's presence and condition at
 
 ## Sources
 
-The starting point is checked against Chapter 2, and the Book 1 section against the Chapter 4 to 18 cards, all from the text you supplied. Everything else is from memory of the books; confirm book numbers, especially for the passing of his bond and his marriage.
+The starting point is checked against Chapter 2, and the Book 1 section against the Chapter 4 to 21 cards, all from the text you supplied. Everything else is from memory of the books; confirm book numbers, especially for the passing of his bond and his marriage.

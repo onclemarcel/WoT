@@ -55,7 +55,7 @@ In ten chapters Rand loses almost everything that defined him in Chapters 1 to 3
 | Thread | Where it shows | Where it points |
 | --- | --- | --- |
 | His origin | The fever talk (6), the heron-mark sword (5, 8, 10), the void Tam taught (13) | Tam's soldier past, and Rand's birth on the slopes of a mountain |
-| The Power | Bela runs (11); the lesson on men who channel (12); the void (13) | He is the man the lesson describes |
+| The Power | Bela runs (11); the lesson on men who channel (12); the void (13); heat and recklessness (15); the boom (20); Moiraine's rule of the delayed reaction, told to Nynaeve (21) | He is the man the lesson describes |
 | The Shadow | Narg (5), the dream (9), the Draghkar (10–12), Moiraine's "one or all" (13) | The Dark One is after him, though he does not know why |
 
 ## Arc
@@ -132,4 +132,4 @@ Rand's signature inner sense is the void: an emptiness he enters to act without 
 
 ## Sources
 
-The starting point is checked against Chapters 1 to 3, and the Book 1 section against the Chapter 4 to 20 cards, all from the text you supplied; the Power in Chapter 11 is a reading the text has not yet named (claim C65). The arc and everything after are from memory of the books; confirm book numbers for single events, especially in Books 5 to 12.
+The starting point is checked against Chapters 1 to 3, and the Book 1 section against the Chapter 4 to 21 cards, all from the text you supplied; the Power in Chapter 11 is a reading the text has not yet named (claim C65). The arc and everything after are from memory of the books; confirm book numbers for single events, especially in Books 5 to 12.

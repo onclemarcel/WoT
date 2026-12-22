@@ -19,6 +19,7 @@ The river changes its job in each chapter, from barrier to hope to knife.
 | 18 | Only one bridge south of Maradon, at Whitebridge; going north instead would reach the river before nightfall, with a chance of a trader's boat | Closes the road ahead: the Shadow need only watch a bridge |
 | 19 | Trollocs fear deep water; a boat might come down from Saldaea | Turns the obstacle into the escape |
 | 20 | Moiraine sends everyone to it by a red star; Rand, Mat and Thom board the *Spray*; Perrin rides off the bluff and swims to the far bank; Egwene was just behind him | Saves them from the Trollocs and separates them |
+| 21 | Wide, blue-green and empty by daylight; one boy is on the far side, two are gone downriver | Forces Moiraine to choose whom to follow |
 
 ## Second river, harder lesson
 
@@ -58,4 +59,4 @@ After Book 1 the river matters mostly for one thing that stands beside it. This 
 
 ## Sources
 
-The lead, the Book 1 table and the comparison with the Taren are built from the Chapter 11, 12, 18, 19 and 20 cards, which were checked against the text you supplied. The series table is from memory. Details most worth confirming: that the metal tower the *Spray* passes is the Tower of Ghenjei; that Perrin is warned about it in Book 4; and that Moiraine's rescue there falls in Book 13.
+The lead, the Book 1 table and the comparison with the Taren are built from the Chapter 11, 12, 18, 19, 20 and 21 cards, which were checked against the text you supplied. The series table is from memory. Details most worth confirming: that the metal tower the *Spray* passes is the Tower of Ghenjei; that Perrin is warned about it in Book 4; and that Moiraine's rescue there falls in Book 13.

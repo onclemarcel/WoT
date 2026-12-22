@@ -2,7 +2,7 @@
 
 Oct 12, 2026 · @OncleMarcel
 
-Up: [Wheel of Time — Story Map](../story-map.md) · Chapter cards: [EotW Ch. 1 — An Empty Road](../chapters/b01-eye-of-the-world/ch01-an-empty-road.md) · [EotW Ch. 2 — Strangers](../chapters/b01-eye-of-the-world/ch02-strangers.md) · [EotW Ch. 3 — The Peddler](../chapters/b01-eye-of-the-world/ch03-the-peddler.md)
+Up: [Wheel of Time — Story Map](../story-map.md) · Chapter cards: [EotW Ch. 1 — An Empty Road](../chapters/b01-eye-of-the-world/ch01-an-empty-road.md) · [EotW Ch. 2 — Strangers](../chapters/b01-eye-of-the-world/ch02-strangers.md) · [EotW Ch. 3 — The Peddler](../chapters/b01-eye-of-the-world/ch03-the-peddler.md) · [EotW Ch. 21 — Listen to the Wind](../chapters/b01-eye-of-the-world/ch21-listen-to-the-wind.md)
 
 Nynaeve's arc is about a healer whose strength is her anger and whose weakness is the same anger. The young Wisdom who scolds the whole village becomes one of the most powerful Aes Sedai alive, but only after she learns to use her power without waiting to be furious. This card is a first version; it will deepen as the chapter cards advance.
 
@@ -26,11 +26,13 @@ Chapters 1 to 3 build Nynaeve's reputation before she appears, then show it in a
 
 **Chapters 18 and 19: the healer earns her place.** For two days she talks herbs at Moiraine, flatwort tea and andilay root, and gets a sidelong glance. She vouches for Lan's scouting: "I have followed his trail." After Moiraine's earthquake and wall of fire she rides beside her, a hand on her arm, and gives her a packet of herbs, "concern battling dislike". In Shadar Logoth she tends her: "I help anyone who needs my help, whether I like them or not", and tells Lan, "your sword cannot help her now, Lord of the Seven Towers, but my herbs can." Moiraine answers that her skills "will be more useful than I thought". No sign yet that she uses the Power.
 
+**Chapter 21: she learns what she is.** The first chapter told from her point of view. Alone by the Arinelle after Shadar Logoth, she tracks Moiraine and Lan to their camp and is called out of hiding. Moiraine tells her that listening to the wind "has nothing to do with the wind": it is the One Power, inborn, as in Egwene. Nynaeve fights it until her own memory gives in. As apprentice to Mistress Barran she wept over Egwene, dying of breakbone fever; the fever broke within the hour, and a week later Nynaeve collapsed, shaking. Three in four such women die, and she has lived by luck. She nods, and asks Moiraine to tell no one: "Please." Then she must ride south without knowing where Egwene is, and hides her tears badly. Her last thought turns the hated gift into a threat: "I can use it against you!"
+
 ## Arc
 
 | Book | Turning point | What shifts | Why |
 | --- | --- | --- | --- |
-| 1 | Follows Moiraine to bring the young people home; learns she can channel | Her role as protector meets a power she hates needing | She channelled for years without knowing it, but only when angry |
+| 1 | Follows Moiraine to bring the young people home; learns she can channel | Her role as protector meets a power she hates needing | She channelled for years without knowing it: first out of need, for Egwene (Ch. 21); later only when angry |
 | 2–3 | Accepted in the White Tower; hunts the Black Ajah with Elayne and Egwene | The Wisdom becomes a student again | Pride and need pull against each other |
 | 4–5 | Tanchico; duels and captures Moghedien | She learns she can beat a Forsaken | Anger is a weapon, but a dangerous one |
 | 6–7 | Heals stilling, thought impossible; marries Lan; her block breaks when she nearly drowns | She channels without anger for the first time | She must surrender to save herself |
@@ -54,7 +56,7 @@ Nynaeve's signature sense is a healer's: she reads bodies, herbs and weather, an
 
 ### Inner senses
 
-- **Listening to the wind.** The Wisdom's gift to sense coming weather, which is really the One Power used unknowingly.
+- **Listening to the wind.** The Wisdom's gift to sense coming weather, which is really the One Power used unknowingly, a touch of Air and Water (Ch. 21).
 - **The block.** For years she can channel only when angry; she has to work herself into a rage to heal or fight.
 - **Healing.** She feels illness as something to be cut out, and later finds ways to heal what others think beyond help.
 - **The braid.** Tugging it is her tell for anger; the reader learns to watch it.
@@ -88,4 +90,4 @@ Nynaeve's signature sense is a healer's: she reads bodies, herbs and weather, an
 
 ## Sources
 
-The starting point is checked against Chapters 1 to 3, with Chapters 13 and 15 to 19, as you supplied them. The arc and everything after are from memory of the books; confirm book numbers, especially for her marriage, the breaking of her block and her Healing of stilling.
+The starting point is checked against Chapters 1 to 3, with Chapters 13 and 15 to 19 and 21, as you supplied them. The arc and everything after are from memory of the books; confirm book numbers, especially for her marriage, the breaking of her block and her Healing of stilling.

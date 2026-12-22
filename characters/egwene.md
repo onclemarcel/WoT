@@ -16,7 +16,7 @@ She is named in Chapter 1, appears only in a comparison in Chapter 2, and steps 
 - **Her gift:** Nynaeve says she has a talent and can learn to listen to the wind.
 - **Her stance:** grave and sure of herself; she dismisses the boys' rider as a man on a horse, and turns Rand's "no one ever leaves" into a quarrel.
 
-## Book 1 so far (Chapters 4 to 20)
+## Book 1 so far (Chapters 4 to 21)
 
 In ten chapters Egwene goes from the Wisdom's apprentice who asks for stories about leaving home, to a girl on the road to Tar Valon who has touched the Source and combed out her braid. Each step is her own choice, and each one takes her further from Rand.
 
@@ -30,6 +30,7 @@ In ten chapters Egwene goes from the Wisdom's apprentice who asks for stories ab
 | 13 | Combs out her braid; nightly talks with Moiraine; quarrels with Rand: "Grow up, Rand! Forget the stories and use your eyes" | She drops the village sign of womanhood for the Tower's. She and Rand stop speaking for two days |
 | 14–19 | Turns her back on Rand's apology; hides her unbraided hair from Nynaeve; dances two silent dances with Rand, then grips his hand as they flee Baerlon; rides close to Moiraine with a belt knife; for a moment understands Mat's war cry; helps Nynaeve tend Moiraine | Fear brings her and Rand back within reach of each other. Her place is now beside Moiraine |
 | 20 | Asks Moiraine how they will find her again; calls "Rand?" across the ruined square and finds Perrin; falls behind on Bela with Trollocs close, and is lost at the river | Cut off from her teacher and from Rand at once. The chapter leaves her fate open |
+| 21 | Off stage. As a child she nearly died of breakbone fever; Nynaeve, still an apprentice, wanted her to live and Healed her with the Power, unknowing. Moiraine cannot say where she is now | Her life is the first proof of Nynaeve's gift. Moiraine expects her to be one of the most powerful Aes Sedai "in centuries", and thinks she would probably die if kept from Tar Valon |
 
 **What Chapter 13 reveals.** The braid is the visible change; the eavesdropped talk is the hidden one. Egwene asks why men were strongest in Earth and Fire, then whether it was only the men who broke the world. Moiraine names what lies under the questions: she is afraid, and "stubbornly refusing to let your fear best you". Moiraine also tells her what she has given up: she would have become Wisdom, or sat in the Women's Circle running the village while the Council thought it did. Egwene's fear is specific: that the Power will change her. Moiraine's answer is the card's key line for her: Aes Sedai are "human", and becoming one "will not change you from what you are".
 
@@ -106,4 +107,4 @@ Egwene's signature sense is the dream: she is a Dreamer, and much of her power a
 
 ## Sources
 
-The starting point is checked against Chapters 1 to 3, and the Book 1 section against the Chapter 4 to 20 cards, all from the text you supplied. The arc and everything after are from memory of the books; confirm book numbers, especially for her raising, her captivity in the Tower and her death.
+The starting point is checked against Chapters 1 to 3, and the Book 1 section against the Chapter 4 to 21 cards, all from the text you supplied. The arc and everything after are from memory of the books; confirm book numbers, especially for her raising, her captivity in the Tower and her death.

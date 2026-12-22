@@ -32,6 +32,7 @@ This index lists the shared entities of the world. Each card holds the entity's 
 | Group | What it is | Main characters touched | Card |
 | --- | --- | --- | --- |
 | Aes Sedai | Women channelers of the White Tower | Egwene, Nynaeve, Elayne, Rand | [WoT — Aes Sedai](aes-sedai.md) |
+| The One Power | The force that turns the Wheel; its rules, its price, and who can draw on it | Rand, Nynaeve, Egwene, Moiraine | [WoT — The One Power](one-power.md) |
 | Aiel | Desert warrior people bound by honour codes | Rand, Perrin, Egwene | [WoT — Aiel](aiel.md) |
 | Ogier | Long-lived builders bound to the stedding | Loial, Perrin | to come |
 | Tinkers | Wandering pacifists of the Way of the Leaf | Perrin, Egwene | to come |

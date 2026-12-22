@@ -37,6 +37,7 @@ Every villager the first seven chapters name, with the one trait the text fixes 
 | Hari Coplin | Farmer, Darl's brother | Sour-faced ringleader: "Or we'll burn you out!", then silent before Bran and Haral | 9 |
 | Paet al'Caar | Long-jawed farmer, father of Wil | Ashamed: Moiraine healed Wil's broken leg, and he is the first to apologize and leave | 9 |
 | Eward Candwin | Villager | Healed of a gash down his back; named by Bran to shame the crowd | 9 |
+| Mistress Barran | The Wisdom before Nynaeve, and her teacher | Remembered only: her first apprentice died of the untaught Power, and no one knew the cause | 21 |
 
 ## The villagers across the series
 

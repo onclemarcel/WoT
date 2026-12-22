@@ -1,6 +1,6 @@
 # EotW Ch. 20 — Dust on the Wind
 
-Up: [Wheel of Time — Story Map](../../story-map.md) · Previous: [EotW Ch. 19 — Shadow's Waiting](ch19-shadows-waiting.md) · Shadow thread: [WoT Thread — The Shadow](../../threads/shadow.md)
+Up: [Wheel of Time — Story Map](../../story-map.md) · Previous: [EotW Ch. 19 — Shadow's Waiting](ch19-shadows-waiting.md) · Next: [EotW Ch. 21 — Listen to the Wind](ch21-listen-to-the-wind.md) · Shadow thread: [WoT Thread — The Shadow](../../threads/shadow.md)
 
 Characters: [WoT Character — Rand](../../characters/rand.md) · [WoT Character — Perrin](../../characters/perrin.md) · [WoT Character — Thom](../../characters/thom.md) · [WoT Character — Mat](../../characters/mat.md) · [WoT Character — Egwene](../../characters/egwene.md) · [WoT Character — Moiraine](../../characters/moiraine.md) · [WoT Character — Bayle Domon](../../characters/bayle-domon.md)
 

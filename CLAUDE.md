@@ -82,6 +82,7 @@ Project id (the doc) / tab id (needed for `export`). Body node ids come from `re
 | EotW Ch. 18 — The Caemlyn Road | b8a763fd-6c68-4fef-b14d-ffd4676a5a9b | 1f497f9a-a889 | chapters/b01-eye-of-the-world/ch18-the-caemlyn-road.md |
 | EotW Ch. 19 — Shadow's Waiting | dbd38ba6-44d1-44f7-bf87-8e41813d8454 | b0ca9180-107f | chapters/b01-eye-of-the-world/ch19-shadows-waiting.md |
 | EotW Ch. 20 — Dust on the Wind | affa8200-6b2d-401a-ba88-bd8f34f12f0e | 0ed04bc2-0e60 | chapters/b01-eye-of-the-world/ch20-dust-on-the-wind.md |
+| EotW Ch. 21 — Listen to the Wind | f31af125-f3b2-4c5d-907b-a5994a8c643d | 63a454cd-d8a6 | chapters/b01-eye-of-the-world/ch21-listen-to-the-wind.md |
 | WoT Character — Rand | 7cdd511c-0de1-4c69-bf0b-44cacc3ce25e | 165c3ba5-0a92 | characters/rand.md |
 | WoT Character — Mat | 22ea6a69-5461-4268-a0fa-ce23935aed12 | 114b10cb-1e77 | characters/mat.md |
 | WoT Character — Perrin | 25cf1688-25f1-429b-a6dd-1542184d0e8b | 747663dc-5dc0 | characters/perrin.md |
@@ -114,6 +115,7 @@ Project id (the doc) / tab id (needed for `export`). Body node ids come from `re
 | WoT — Shadar Logoth | c4d64cab-d780-4aab-835a-b1f3938c41b8 | 6da82122-8d12 | world/shadar-logoth.md |
 | WoT — Saldaea | 5ea18902-8f3e-461e-be92-0e60cd4c75a3 | ca807df1-7093 | world/saldaea.md |
 | WoT — The Arinelle | f1720cf9-7332-43ac-85d3-74198dd5eec9 | 73fec3ac-f6de | world/arinelle.md |
+| WoT — The One Power | 6a633273-05f7-4e5a-81e8-313df1611a40 | 5cbcbb64-746f | world/one-power.md |
 | WoT Game — Design Document | 3a766b8b-0bea-4299-b19c-c2f9685b542d | 511ef4ec-3452 | game/design.md |
 
 Add a row here for every new card. The doc link is `https://claude.ai/code/artifact/<project id>`.
@@ -145,6 +147,6 @@ Add a row here for every new card. The doc link is `https://claude.ai/code/artif
 
 ## State of the study
 
-- Book 1, Chapters 1–20 have cards, and an arc card sums up Chapters 1–10 (Leaving Emond's Field). The party split in Chapter 20. Next: Chapter 21 (Nynaeve, Moiraine and Lan), then Ch. 22 (Perrin and Egwene).
+- Book 1, Chapters 1–21 have cards, and an arc card sums up Chapters 1–10 (Leaving Emond's Field). The party split in Chapter 20. Next: Chapter 22 (Perrin and Egwene).
 - Game: `game/design.md` is the design document for a private game built on the cards. The user comments it in Docs; update it there, then export.
 - Open ideas: a card for Caemlyn (row exists in the World Index), Tinkers, Cairhien; an arc card for Winternight; the Tales card grows with each chapter.
