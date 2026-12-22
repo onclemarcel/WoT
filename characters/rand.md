@@ -17,7 +17,7 @@ Chapters 1 to 3 show Rand before anything has happened to him, and plant almost 
 - **His tools:** Tam's flame and the void, which he cannot hold while he thinks of the rider.
 - **His blind spot:** he calls the Dragon who saves mankind a fool's tale and says no one ever leaves the Two Rivers.
 
-## Book 1 so far (Chapters 4 to 19)
+## Book 1 so far (Chapters 4 to 20)
 
 In ten chapters Rand loses almost everything that defined him in Chapters 1 to 3: his home, his certainty about his father, and his place beside Egwene. What he gains, he mostly does not notice: a sword, a teacher, and a first touch of the Power. Unlike Egwene, he never chooses the road; it is chosen for him, and the book's question is whether that is true.
 
@@ -39,6 +39,7 @@ In ten chapters Rand loses almost everything that defined him in Chapters 1 to 3
 | 17 | Dances with Nynaeve, Moiraine and a silent Egwene; meets a Fade alone in the hall, cannot move or scream, forgets his sword; flees Baerlon by night; tells Egwene "I'm sorry" | The Shadow spares him and claims him: "You are his". Fear, not lack of a blade, makes him helpless; he starts to feel responsible for the danger to others |
 | 18 | Counts the miles at every horn; finds Tam's sword in his fist and shouts "Manetheren!"; hacks through the Trolloc line, nearly dragged off by a hook; feels the staff's tingle that Lan does not | His first battle, a blur of "hairy faces and fear"; ashamed to hope the Trollocs want Mat, not him |
 | 19 | Follows Mat into the dead city; sees that Mordeth casts no shadow; drags Mat from the treasure; leads the walk back down the middle of the street; dreams of Mordeth wanting "his hand" | He keeps the three together ("We are all in this together") and is the one who notices; still thinks bitterly of his own father |
+| 20 | Turns Cloud first when no one else will move; gallops between Mashadar's tendrils, which kill the Fade behind him; nearly cuts Mat down at a corner; is about to be speared on the Spray when he shouts "No!" and a loose boom sweeps the Trolloc away; refuses to sell Tam's sword and pays with Moiraine's coin | He becomes the leader by moving first and hiding his fear; he ends safe and guilty, having lost Egwene: "I should have tried harder". The boom is often read as the Power, unknowing; he calls it luck |
 
 **What Chapter 13 shows.** The quiet week turns Rand inward and backward.
 
@@ -131,4 +132,4 @@ Rand's signature inner sense is the void: an emptiness he enters to act without 
 
 ## Sources
 
-The starting point is checked against Chapters 1 to 3, and the Book 1 section against the Chapter 4 to 19 cards, all from the text you supplied; the Power in Chapter 11 is a reading the text has not yet named (claim C65). The arc and everything after are from memory of the books; confirm book numbers for single events, especially in Books 5 to 12.
+The starting point is checked against Chapters 1 to 3, and the Book 1 section against the Chapter 4 to 20 cards, all from the text you supplied; the Power in Chapter 11 is a reading the text has not yet named (claim C65). The arc and everything after are from memory of the books; confirm book numbers for single events, especially in Books 5 to 12.

@@ -16,7 +16,7 @@ She arrives in Chapter 2 as "the Lady Moiraine", seen entirely from outside.
 - **What she hides:** she is an Aes Sedai of the Blue Ajah, and she has come for the Dragon Reborn, not knowing yet which boy he is.
 - **How she speaks:** every line true and every line misleading; see Chapter 2's "read twice" table.
 
-## Book 1 so far (Chapters 4 to 19)
+## Book 1 so far (Chapters 4 to 20)
 
 In ten chapters the lady from a gleeman's tale shows what she is: an Aes Sedai who heals, fights, lies by telling the truth, and will destroy the boys herself rather than lose them to the Dark One. Every chapter adds a power and, close behind it, a price she pays alone.
 
@@ -35,6 +35,7 @@ In ten chapters the lady from a gleeman's tale shows what she is: an Aes Sedai w
 | 17 | Warns Fitch in vain; at the Caemlyn Gate looms taller than the wall, melts Bornhald's sword with her staff, steps over the wall; denies it to Egwene; lays out the choices over the burning inn and sends gold to rebuild it | Her full power shown once, then hidden behind "the mind plays tricks"; "We are in a war" |
 | 18 | Sends Lan back with "last Lord of the Seven Towers"; turns north when horns sound ahead; burns Trollocs with her staff; with her angreal shakes the earth and raises a wall of fire against three Fades; nearly falls; lays a false trail; translates Mat's war cry; leads them into Shadar Logoth against her will | Her greatest working yet, and her weakest moment: "I am not at my strongest when working with Earth and Fire" |
 | 19 | Rests on Nynaeve's herbs and grants her skills are "more useful than I thought"; sets wards the city's evil cannot cross; questions the boys about Mordeth's gifts; tells the fall of Aridhol; leads them out by night toward the river | She depends on another healer for the first time; "we are the hare, and it is the hounds who dictate the chase" |
+| 20 | Cut off by Mashadar, laughs bitterly at the idea of killing it; sends the others alone toward a red star and the river: "I do not like it, but what must be done, must be done"; promises "I can find you" | She names a danger the whole White Tower could not kill, and says so plainly. She loses her charges within minutes, and the same night two of them spend the coins she gave them |
 
 **What Chapter 13 shows.**
 
@@ -123,4 +124,4 @@ Moiraine's signature trait is composure: the reader almost never sees inside her
 
 ## Sources
 
-The starting point is checked against Chapter 2, and the Book 1 section against the Chapter 4 to 19 cards, all from the text you supplied. Everything else is from memory of the books; confirm book numbers and the details of her rescue.
+The starting point is checked against Chapter 2, and the Book 1 section against the Chapter 4 to 20 cards, all from the text you supplied. Everything else is from memory of the books; confirm book numbers and the details of her rescue.

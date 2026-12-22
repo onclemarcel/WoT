@@ -9,6 +9,9 @@ back from the newest session log and writes the files:
 Each argument maps an export's file name (the `name` field of the export
 result) to a path in the repo. The latest export of each name wins, and the
 byte count is checked against the export's `bytes` field.
+
+Some clients save the export to a file and log only its path. Those are read
+from that file, with the same byte check.
 """
 
 import base64
@@ -17,20 +20,32 @@ import json
 import os
 import re
 import sys
+from urllib.parse import unquote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOGS = os.path.expanduser("~/.claude/projects/*/*.jsonl")
 EXPORT = re.compile(r'"name":"([^"]+)","mime".*?"bytes":(\d+),"bytes_b64":"([A-Za-z0-9+/=]+)"')
+SAVED = re.compile(r"\[Resource from Claude_Docs at file:///([^\]]+)\] Binary content .*? saved to (\S+)")
+SIZE = re.compile(r'"name":"([^"]+)","mime".*?"bytes":(\d+)')
 
 
 def exports_in(log):
     latest = {}
+    saved = {}
 
     def walk(o):
         if isinstance(o, str):
+            for m in SAVED.finditer(o):
+                saved[unquote(m.group(1))] = m.group(2)
             if '"bytes_b64"' in o:
                 for m in EXPORT.finditer(o):
                     latest[m.group(1)] = (int(m.group(2)), m.group(3))
+                for m in SIZE.finditer(o):
+                    path = saved.get(m.group(1))
+                    if path and os.path.exists(path):
+                        with open(path, "rb") as f:
+                            data = base64.b64encode(f.read()).decode()
+                        latest[m.group(1)] = (int(m.group(2)), data)
         elif isinstance(o, dict):
             for v in o.values():
                 walk(v)
@@ -40,7 +55,7 @@ def exports_in(log):
 
     with open(log, encoding="utf-8") as f:
         for line in f:
-            if "bytes_b64" in line:
+            if "bytes_b64" in line or "Resource from Claude_Docs" in line:
                 try:
                     walk(json.loads(line))
                 except ValueError:

@@ -4,7 +4,7 @@ This register tracks every detail the cards state from memory and flag as "worth
 
 Status values: **open**; **confirmed, Ch. N** (the text agrees); **corrected, Ch. N** (the text disagrees, and the cards were fixed); **reading** (an interpretation the text will never settle); **checked, source** (confirmed outside the text, such as a wiki, for claims far ahead).
 
-Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked through Chapter 19. Rows are grouped by when the text should settle them, soonest first. "B1" means Book 1, *The Eye of the World*.
+Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked through Chapter 20. Rows are grouped by when the text should settle them, soonest first. "B1" means Book 1, *The Eye of the World*.
 
 ## Due soon (Book 1)
 
@@ -28,7 +28,7 @@ Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked t
 | C16 | Kari al'Thor was Tam's wife, not Rand's birth mother | Ch. 5, Ch. 16 | B1 (doubt), B4 (proof) | open (Ch. 14: Ba'alzamon calls Rand's parents the Tower's breeding stock; Rand defends both; Ch. 16: Tam came home with an outlander wife and a babe, so Rand was born outside the Two Rivers; Nynaeve still calls him Kari's child) |
 | C17 | The word ta'veren first appears in Book 1, from Loial or Moiraine | Pattern | B1 | open |
 | C18 | A dying Aiel Maiden's warning reaches the heroes through the Tinkers | Aiel | B1 | open |
-| C19 | On the road with Elyas: the order of events, who frees Perrin and Egwene from the Whitecloak camp, which wolves die | Road with Elyas | B1 | open |
+| C19 | On the road with Elyas: the order of events, who frees Perrin and Egwene from the Whitecloak camp, which wolves die | Road with Elyas | B1 | open (Ch. 20: the first stage begins: the party scatters fleeing Shadar Logoth; Perrin is alone on the far bank, not yet with Egwene) |
 | C20 | Thom's distrust of Aes Sedai comes from a personal loss (his nephew Owyn) | Ch. 7, Ch. 12, Thom | B1–B2 | open (Ch. 12: he growls when Moiraine speaks of gentling) |
 | C21 | The Two Rivers' borders: the White River to the south | Two Rivers | B1, Ch. 4 | confirmed, Ch. 4 |
 | C22 | No officer of Andor has come to the Two Rivers in living memory | Two Rivers | B1–B4 | open |
@@ -46,7 +46,7 @@ Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked t
 | C62 | Nynaeve follows the party | Ch. 10, Leaving Emond's Field | B1 | confirmed, Ch. 15 (she bullies Hightower into rowing her across and reaches the Stag and Lion) |
 | C63 | The prologue: Lews Therin kills his family, and Dragonmount rises where he dies | Leaving Emond's Field | B1, prologue | confirmed in part, Ch. 14 (Ba'alzamon's telling: Lews Therin killed his wife, children and all his blood, called down the Power, and Dragonmount rose as his tomb; the prologue itself was not pasted) |
 | C64 | Mat's Seanchan thread has no seed in Chapters 1–10 | Leaving Emond's Field | B1–B2 | reading |
-| C65 | Rand channels for the first time, unknowing, when he wills Bela to run | Ch. 11, Rand | B1–B2 | open (Ch. 11 evidence: Bela "the least weary of all"; Ch. 15: tingling, heat and reckless energy before the Whitecloaks; the text names neither) |
+| C65 | Rand channels for the first time, unknowing, when he wills Bela to run | Ch. 11, Ch. 20, Rand | B1–B2 | open (Ch. 11 evidence: Bela "the least weary of all"; Ch. 15: tingling, heat and reckless energy before the Whitecloaks; the text names neither; Ch. 20: with Rand gone, Bela falls behind at once) |
 | C66 | A channeler cannot heal herself, and channeling tires the one who does it | Ch. 11 | B1 | open (Ch. 11: Lan says what she does for others she cannot do for herself; Ch. 12: the fog cost Moiraine "extra effort") |
 | C67 | Moiraine uses the fog to mislead the Myrddraal about where the party went after the river | Ch. 11 | B1, Ch. 12 | confirmed, Ch. 12 (the river is cloaked for miles so the Fade must consider escape by boat and split his search) |
 | C68 | A Draghkar is hard to kill, even for an Aes Sedai | Ch. 11 | B1 | open (Ch. 11: "They are not easily killed, even when they can be seen") |
@@ -80,7 +80,7 @@ Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked t
 | C97 | Moiraine's question about birth outside the Two Rivers points to the prophecy of the Dragon's birth on the slopes of Dragonmount | Ch. 16 | B1, late | open |
 | C98 | Lan senses Trollocs through his Warder bond, not only Borderland training | Ch. 16, Ch. 19 | B1–B2 | open (Ch. 19: the bond exists: Moiraine would know the minute and the way of Lan's death; whether it is how he senses Trollocs is not said) |
 | C99 | Nynaeve's blush at Lan's praise is the start of their love story | Ch. 16 | B1 | open |
-| C100 | The Fade spared Rand because the Shadow wants him taken alive | Ch. 17, Ch. 18 | B1–B2 | open (Ch. 18: the Trollocs carry catchpoles and hooks, not blades; why is not said) |
+| C100 | The Fade spared Rand because the Shadow wants him taken alive | Ch. 17, Ch. 18, Ch. 20 | B1–B2 | open (Ch. 18: the Trollocs carry catchpoles and hooks, not blades; why is not said; Ch. 20: catchpoles again, but a Trolloc is about to spear Rand and others throw spears at Perrin) |
 | C101 | Fades travel through shadows | Ch. 17 | B1–B2 | open |
 | C102 | The Myrddraal's eyeless gaze paralyses with fear | Ch. 17 | B1 | open |
 | C103 | Moiraine's looming at the gate is an illusion woven with the Power | Ch. 17 | B1–B2 | open |
@@ -92,7 +92,7 @@ Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked t
 | C109 | Women channelers are generally weaker in Earth and Fire | Ch. 18 | B1–B2 | open |
 | C110 | Shadar Logoth means "Shadow's Waiting" in the Old Tongue | Ch. 18, Ch. 19, Shadar Logoth | B1, next chapter | confirmed, Ch. 19 (Moiraine: "the Place Where the Shadow Waits, or more simply, Shadow's Waiting") |
 | C111 | Fades are master swordsmen; few but a Warder or blademaster can face one | Ch. 18 | B1 | open |
-| C112 | The point of view widens beyond Rand later in Book 1 (Perrin's and Nynaeve's chapters) | Ch. 18 | B1, Ch. 20–22 | checked, user (the party splits in Ch. 20; Nynaeve with Moiraine and Lan in Ch. 21; Perrin and Egwene in Ch. 22) |
+| C112 | The point of view widens beyond Rand later in Book 1 (Perrin's and Nynaeve's chapters) | Ch. 18 | B1, Ch. 20–22 | confirmed, Ch. 20 for Perrin (the middle section is his; the party splits in the same chapter); Nynaeve's still to come, Ch. 21 by the user's note |
 | C113 | Mat's dagger from Shadar Logoth is tainted and harms him over time | Ch. 19, Shadar Logoth | B1–B2 | open |
 | C114 | Padan Fain, following the party, meets Mordeth in Shadar Logoth and is changed | Shadar Logoth | B1, late–B2 | open |
 | C115 | Mat is Healed of the dagger in Tar Valon in Book 2, but not freed of it | Shadar Logoth | B2 | open |
@@ -100,6 +100,13 @@ Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked t
 | C117 | Mat kills Fain with the dagger at the Last Battle | Shadar Logoth | B14 | open |
 | C118 | Mordeth's rage at "Tar Valon" is fear of Aes Sedai | Ch. 19 | B1 | reading |
 | C119 | Something stronger than the Myrddraal is driving them | Ch. 19 | B1, next chapters | open |
+| C120 | Rand channels, unknowing, when the boom sweeps the Trolloc off the *Spray* | Ch. 20, Rand | B1–B2 | open (Ch. 20: his cry "No!", then the boom; Gelb swears it was tied down; Rand calls it luck) |
+| C121 | Moiraine can follow the boys by the silver coins she gave them, and loses those who spend theirs | Ch. 20, Moiraine | B1, Ch. 21 | open (Ch. 20: "Be assured, I can find you"; she does not say how) |
+| C122 | Egwene also reached the far bank of the Arinelle, and Perrin finds her there | Ch. 20, Road with Elyas | B1, next chapters | open |
+| C123 | Bayle Domon is from Illian | Ch. 20, Bayle Domon | B1–B2 | open (Ch. 20: his speech is marked; his homeland is not given) |
+| C124 | The Trollocs follow Domon because of something he carries | Ch. 20, Bayle Domon | B2 | open |
+| C125 | Domon's arc: held by the Seanchan at Falme (B2), Tanchico (B4), with Egeanin and with Mat's flight from Ebou Dar (B9–B11), the Last Battle (B14) | Bayle Domon | B2–B14 | open |
+| C126 | Floran Gelb returns as an enemy in Tanchico | Bayle Domon | B4 | open |
 
 ## Book 2 to Book 4
 

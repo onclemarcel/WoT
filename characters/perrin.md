@@ -6,7 +6,7 @@ Up: [Wheel of Time — Story Map](../story-map.md)
 
 Chapter cards: [EotW Ch. 1 — An Empty Road](../chapters/b01-eye-of-the-world/ch01-an-empty-road.md) (only named, as one of Rand's two closest friends) · [EotW Ch. 3 — The Peddler](../chapters/b01-eye-of-the-world/ch03-the-peddler.md) (his first scene: he too saw the rider and got a coin)
 
-More chapter cards: [EotW Ch. 4 — The Gleeman](../chapters/b01-eye-of-the-world/ch04-the-gleeman.md) · [EotW Ch. 8 — A Place of Safety](../chapters/b01-eye-of-the-world/ch08-a-place-of-safety.md) · [EotW Ch. 10 — Leavetaking](../chapters/b01-eye-of-the-world/ch10-leavetaking.md) · [EotW Ch. 12 — Across the Taren](../chapters/b01-eye-of-the-world/ch12-across-the-taren.md) · [EotW Ch. 13 — Choices](../chapters/b01-eye-of-the-world/ch13-choices.md)
+More chapter cards: [EotW Ch. 4 — The Gleeman](../chapters/b01-eye-of-the-world/ch04-the-gleeman.md) · [EotW Ch. 8 — A Place of Safety](../chapters/b01-eye-of-the-world/ch08-a-place-of-safety.md) · [EotW Ch. 10 — Leavetaking](../chapters/b01-eye-of-the-world/ch10-leavetaking.md) · [EotW Ch. 12 — Across the Taren](../chapters/b01-eye-of-the-world/ch12-across-the-taren.md) · [EotW Ch. 13 — Choices](../chapters/b01-eye-of-the-world/ch13-choices.md) · [EotW Ch. 20 — Dust on the Wind](../chapters/b01-eye-of-the-world/ch20-dust-on-the-wind.md)
 
 Characters: [WoT Character — Faile](faile.md) · [WoT Character — Rand](rand.md) · [WoT Character — Mat](mat.md) · [WoT Character — Egwene](egwene.md) · Arcs: [WoT Arc — The Road with Elyas](../arcs/b01-road-with-elyas.md)
 
@@ -23,7 +23,7 @@ In Book 1 Perrin is the blacksmith's apprentice from Emond's Field. He is big, s
 
 Elyas tells him to keep the axe until the day he starts to like using it. That line sets up the whole arc.
 
-## Book 1 so far (Chapters 3 to 15)
+## Book 1 so far (Chapters 3 to 20)
 
 The text has not yet reached Elyas or the wolves, but it is already building the man the Starting point describes. Perrin is the steady one: careful with his strength, slow to speak, quick to see what others would rather not. His axe arrives in Chapter 10, his fear of it is visible at once, and in Chapter 13 Lan begins to teach him to use it.
 
@@ -38,6 +38,10 @@ The text has not yet reached Elyas or the wolves, but it is already building the
 | 12 | Lan bares his axe at the landing; he plants his feet; first to ask for rest | His size and weapon used as a threat, at Lan's choice, not his |
 | 13 | First axe lessons; insists the first farm is "no different from back home"; answers Mat with the Draghkar | The realist of the three, and a fighter in training |
 | 14–15 | "Almost as good as the Winespring Inn"; asks about Trollocs in Saldaea; has the Ba'alzamon dream and cannot sleep; stays in bed rather than see Baerlon; keeps the secret; finds Nynaeve at the inn | Homesickness at its peak: "you kick me" if he ever talks of leaving again. Min sees a wolf, a broken crown and flowering trees around him |
+| 16–17 | Hesitates at Nynaeve's door; asks after Master Luhhan; learns new steps dancing with Nynaeve | The forge still has first claim on his thoughts |
+| 18 | Shouts "Manetheren!" in the first battle; three Trollocs try to wrest the axe from him | He needs a reason to fight, and finds one: "That gives us a right" |
+| 19 | Wants to ask Moiraine before exploring; puts back Mordeth's jewelled axe: "We are not taking any of it!" | The one who refuses the gift |
+| 20 | Studies the gate for five minutes; finds Egwene at the fountain; slows his horse so as not to leave her behind; falls from a bluff into the Arinelle; gives the river his cloak but not his axe; climbs out alone | His first point of view. The reader learns why he is slow: he was always bigger than the others, and afraid he "might accidentally break something or hurt somebody". The axe nearly drowns him, and he keeps it |
 
 **What Chapter 13 shows.**
 
@@ -177,4 +181,4 @@ On top of that, the release is delayed further: after Malden, Book 12 barely fea
 
 ## Sources
 
-The Book 1 section is checked against the Chapter 3 to 15 cards, all from the text you supplied. The Starting point's "inciting push" (Elyas, the wolves, the Whitecloak killings), the arc, and everything after are from memory of the books; confirm book numbers for single events.
+The Book 1 section is checked against the Chapter 3 to 20 cards, all from the text you supplied. The Starting point's "inciting push" (Elyas, the wolves, the Whitecloak killings), the arc, and everything after are from memory of the books; confirm book numbers for single events.

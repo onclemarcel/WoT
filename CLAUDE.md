@@ -81,6 +81,7 @@ Project id (the doc) / tab id (needed for `export`). Body node ids come from `re
 | EotW Ch. 17 — Watchers and Hunters | ef579122-4646-41ee-9c5b-cb65181dc229 | 8ac67424-ed53 | chapters/b01-eye-of-the-world/ch17-watchers-and-hunters.md |
 | EotW Ch. 18 — The Caemlyn Road | b8a763fd-6c68-4fef-b14d-ffd4676a5a9b | 1f497f9a-a889 | chapters/b01-eye-of-the-world/ch18-the-caemlyn-road.md |
 | EotW Ch. 19 — Shadow's Waiting | dbd38ba6-44d1-44f7-bf87-8e41813d8454 | b0ca9180-107f | chapters/b01-eye-of-the-world/ch19-shadows-waiting.md |
+| EotW Ch. 20 — Dust on the Wind | affa8200-6b2d-401a-ba88-bd8f34f12f0e | 0ed04bc2-0e60 | chapters/b01-eye-of-the-world/ch20-dust-on-the-wind.md |
 | WoT Character — Rand | 7cdd511c-0de1-4c69-bf0b-44cacc3ce25e | 165c3ba5-0a92 | characters/rand.md |
 | WoT Character — Mat | 22ea6a69-5461-4268-a0fa-ce23935aed12 | 114b10cb-1e77 | characters/mat.md |
 | WoT Character — Perrin | 25cf1688-25f1-429b-a6dd-1542184d0e8b | 747663dc-5dc0 | characters/perrin.md |
@@ -94,6 +95,7 @@ Project id (the doc) / tab id (needed for `export`). Body node ids come from `re
 | WoT Character — Tam | 05616f06-108f-497f-aeab-332983360b52 | 9bd1b38e-7bd0 | characters/tam.md |
 | WoT Character — Min | 6290fff5-bea4-4f17-9fb7-e670be9872b7 | 5ea324c1-8809 | characters/min.md |
 | WoT Character — Bornhald | 215a2139-d3c0-4cdd-a911-7389ea5361fa | b41087ae-ea26 | characters/bornhald.md |
+| WoT Character — Bayle Domon | 079b5ab8-9c55-45cb-ac31-bbd297870a90 | c2e25af2-6f5f | characters/bayle-domon.md |
 | WoT — The Two Rivers | 6dfbe6fd-aa16-4a33-a1fb-c7c32d3be632 | 95243809-6bec | world/two-rivers.md |
 | WoT — Ghealdan | f9f6ffa7-06e3-422a-8fe7-a67a5c8fb72f | 74414696-58ff | world/ghealdan.md |
 | WoT — Illian | 533be7ee-a15a-4e04-957b-eb4dc2d372b9 | a2933d87-f7ef | world/illian.md |
@@ -141,6 +143,6 @@ Add a row here for every new card. The doc link is `https://claude.ai/code/artif
 
 ## State of the study
 
-- Book 1, Chapters 1–19 have cards, and an arc card sums up Chapters 1–10 (Leaving Emond's Field). Next: Chapter 20 (the party splits; Ch. 21 follows Nynaeve, Moiraine and Lan; Ch. 22 Perrin and Egwene).
+- Book 1, Chapters 1–20 have cards, and an arc card sums up Chapters 1–10 (Leaving Emond's Field). The party split in Chapter 20. Next: Chapter 21 (Nynaeve, Moiraine and Lan), then Ch. 22 (Perrin and Egwene).
 - Game: `game/design.md` is the design document for a private game built on the cards. The user comments it in Docs; update it there, then export.
 - Open ideas: a card for Caemlyn (row exists in the World Index), Tinkers, Cairhien; an arc card for Winternight; the Tales card grows with each chapter.

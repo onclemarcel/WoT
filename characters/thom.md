@@ -2,7 +2,7 @@
 
 Oct 12, 2026 · @OncleMarcel
 
-Up: [Wheel of Time — Story Map](../story-map.md) · First appears: [EotW Ch. 4 — The Gleeman](../chapters/b01-eye-of-the-world/ch04-the-gleeman.md) · Later bound to: [WoT Character — Moiraine](moiraine.md) · Chapter cards: [EotW Ch. 7 — Out of the Woods](../chapters/b01-eye-of-the-world/ch07-out-of-the-woods.md) · [EotW Ch. 10 — Leavetaking](../chapters/b01-eye-of-the-world/ch10-leavetaking.md) · [EotW Ch. 12 — Across the Taren](../chapters/b01-eye-of-the-world/ch12-across-the-taren.md) · [EotW Ch. 13 — Choices](../chapters/b01-eye-of-the-world/ch13-choices.md)
+Up: [Wheel of Time — Story Map](../story-map.md) · First appears: [EotW Ch. 4 — The Gleeman](../chapters/b01-eye-of-the-world/ch04-the-gleeman.md) · Later bound to: [WoT Character — Moiraine](moiraine.md) · Chapter cards: [EotW Ch. 7 — Out of the Woods](../chapters/b01-eye-of-the-world/ch07-out-of-the-woods.md) · [EotW Ch. 10 — Leavetaking](../chapters/b01-eye-of-the-world/ch10-leavetaking.md) · [EotW Ch. 12 — Across the Taren](../chapters/b01-eye-of-the-world/ch12-across-the-taren.md) · [EotW Ch. 13 — Choices](../chapters/b01-eye-of-the-world/ch13-choices.md) · [EotW Ch. 20 — Dust on the Wind](../chapters/b01-eye-of-the-world/ch20-dust-on-the-wind.md)
 
 Thom's arc is about a man hiding from the world learning to step back into it. The disgraced court bard who makes "a point of never knowing anything about Aes Sedai" becomes the boys' teacher of the world, a player in the Game of Houses again, and finally the husband of the Aes Sedai he distrusted on sight. This card is a first version; it will deepen as the chapter cards advance.
 
@@ -19,7 +19,7 @@ Chapter 4 shows Thom almost entirely from outside, through a performance, and ev
 - **What he already knows:** he knows Fain by sight and by reputation, and brings Baerlon's news. His ironic lines ("You lads are widely traveled, then, it seems") show a man who has seen far more than he says.
 - **His stance:** prickly and vain, but quick to apologise when Egwene calls out his mockery.
 
-## Book 1 so far (Chapters 7 to 15)
+## Book 1 so far (Chapters 7 to 20)
 
 The gleeman who wanted nothing to do with Aes Sedai ends Chapter 13 riding in one's party, healed by her against his will. He joins uninvited, keeps his distrust, and slowly finds a role: the one adult who explains the world to the boys instead of steering them. His past shows only at the edges: what he knows, what he will not say, and what makes him growl.
 
@@ -32,6 +32,8 @@ The gleeman who wanted nothing to do with Aes Sedai ends Chapter 13 riding in on
 | 12 | The dagger trick at the landing; asks if the fog could have covered them to Baerlon, then apologises; growls when Moiraine speaks of gentling; pulls Rand down: "It's beyond you now, boy" | Respect for Moiraine's power; a private grief; sympathy for Rand |
 | 13 | Scowls through Moiraine's healing; tells stories with happy endings; teaches juggling; tries to cover for the boys; explains the Karaethon Cycle to Rand | The reluctant teacher, still wary of her |
 | 14–15 | "Tired of hearing my own stories back"; holds the common room with the Great Hunt of the Horn in Plain Chant; hears the boys' dream in an alley, names the false Dragons' dangers, calls the Eye of the World a legend; advises silence; rushes back to warn Perrin | The boys choose him over Moiraine as their confidant. Min sees a man, not him, juggling fire, and the White Tower |
+| 16–19 | Warns Nynaeve about the Questioners; holds the common room for a whole night; frowns at "last Lord of the Seven Towers"; says a Fade "won't die until nightfall"; silences the joke about Aemon reborn | He keeps knowing more than a gleeman should, and what he knows frightens him |
+| 20 | Comes back for Rand and Mat and throws three knives into three Trollocs; finds the boat; talks Domon through the tall tale of the treasure of Aridhol; keeps Mat from naming their road; a hand on Rand's shoulder at the rail | With Moiraine gone he is the boys' only guardian, and good at it. The juggler's hands turn out to be deadly. He is also in no hurry to find the Aes Sedai again: the boat, he says, beats what she could offer |
 
 **What Chapter 13 shows.**
 
@@ -128,4 +130,4 @@ Thom's signature sense is sound: his voice, his harp and his flute. He reads peo
 
 ## Sources
 
-The starting point is checked against Chapter 4, and the Book 1 section against the Chapter 7 to 15 cards, all from the text you supplied. Everything else is from memory of the books; confirm book numbers, especially for Moiraine's letter, his marriage, and the details of Owyn and Dena.
+The starting point is checked against Chapter 4, and the Book 1 section against the Chapter 7 to 20 cards, all from the text you supplied. Everything else is from memory of the books; confirm book numbers, especially for Moiraine's letter, his marriage, and the details of Owyn and Dena.
