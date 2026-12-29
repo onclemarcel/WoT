@@ -48,6 +48,7 @@ TITLES = {
     "EotW Ch. 19 — Shadow's Waiting": "chapters/b01-eye-of-the-world/ch19-shadows-waiting.md",
     "EotW Ch. 20 — Dust on the Wind": "chapters/b01-eye-of-the-world/ch20-dust-on-the-wind.md",
     "EotW Ch. 21 — Listen to the Wind": "chapters/b01-eye-of-the-world/ch21-listen-to-the-wind.md",
+    "EotW Ch. 22 — A Path Chosen": "chapters/b01-eye-of-the-world/ch22-a-path-chosen.md",
     "WoT — Shadar Logoth": "world/shadar-logoth.md",
     "WoT — The One Power": "world/one-power.md",
     "WoT — The Arinelle": "world/arinelle.md",

@@ -83,6 +83,7 @@ Project id (the doc) / tab id (needed for `export`). Body node ids come from `re
 | EotW Ch. 19 — Shadow's Waiting | dbd38ba6-44d1-44f7-bf87-8e41813d8454 | b0ca9180-107f | chapters/b01-eye-of-the-world/ch19-shadows-waiting.md |
 | EotW Ch. 20 — Dust on the Wind | affa8200-6b2d-401a-ba88-bd8f34f12f0e | 0ed04bc2-0e60 | chapters/b01-eye-of-the-world/ch20-dust-on-the-wind.md |
 | EotW Ch. 21 — Listen to the Wind | f31af125-f3b2-4c5d-907b-a5994a8c643d | 63a454cd-d8a6 | chapters/b01-eye-of-the-world/ch21-listen-to-the-wind.md |
+| EotW Ch. 22 — A Path Chosen | cbfeb721-99b0-4376-b8cc-306410d29a87 | 9a03a929-8701 | chapters/b01-eye-of-the-world/ch22-a-path-chosen.md |
 | WoT Character — Rand | 7cdd511c-0de1-4c69-bf0b-44cacc3ce25e | 165c3ba5-0a92 | characters/rand.md |
 | WoT Character — Mat | 22ea6a69-5461-4268-a0fa-ce23935aed12 | 114b10cb-1e77 | characters/mat.md |
 | WoT Character — Perrin | 25cf1688-25f1-429b-a6dd-1542184d0e8b | 747663dc-5dc0 | characters/perrin.md |
@@ -147,6 +148,6 @@ Add a row here for every new card. The doc link is `https://claude.ai/code/artif
 
 ## State of the study
 
-- Book 1, Chapters 1–21 have cards, and an arc card sums up Chapters 1–10 (Leaving Emond's Field). The party split in Chapter 20. Next: Chapter 22 (Perrin and Egwene).
+- Book 1, Chapters 1–22 have cards, and an arc card sums up Chapters 1–10 (Leaving Emond's Field). The party split in Chapter 20. Next: Chapter 23.
 - Game: `game/design.md` is the design document for a private game built on the cards. The user comments it in Docs; update it there, then export.
 - Open ideas: a card for Caemlyn (row exists in the World Index), Tinkers, Cairhien; an arc card for Winternight; the Tales card grows with each chapter.

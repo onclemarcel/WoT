@@ -1,6 +1,6 @@
 # EotW Ch. 21 — Listen to the Wind
 
-Up: [Wheel of Time — Story Map](../../story-map.md) · Previous: [EotW Ch. 20 — Dust on the Wind](ch20-dust-on-the-wind.md) · Shadow thread: [WoT Thread — The Shadow](../../threads/shadow.md)
+Up: [Wheel of Time — Story Map](../../story-map.md) · Previous: [EotW Ch. 20 — Dust on the Wind](ch20-dust-on-the-wind.md) · Next: [EotW Ch. 22 — A Path Chosen](ch22-a-path-chosen.md) · Shadow thread: [WoT Thread — The Shadow](../../threads/shadow.md)
 
 Characters: [WoT Character — Nynaeve](../../characters/nynaeve.md) · [WoT Character — Moiraine](../../characters/moiraine.md) · [WoT Character — Lan](../../characters/lan.md) · [WoT Character — Egwene](../../characters/egwene.md)
 

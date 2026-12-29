@@ -4,7 +4,7 @@ This register tracks every detail the cards state from memory and flag as "worth
 
 Status values: **open**; **confirmed, Ch. N** (the text agrees); **corrected, Ch. N** (the text disagrees, and the cards were fixed); **reading** (an interpretation the text will never settle); **checked, source** (confirmed outside the text, such as a wiki, for claims far ahead).
 
-Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked through Chapter 21. Rows are grouped by when the text should settle them, soonest first. "B1" means Book 1, *The Eye of the World*.
+Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked through Chapter 22. Rows are grouped by when the text should settle them, soonest first. "B1" means Book 1, *The Eye of the World*.
 
 ## Due soon (Book 1)
 
@@ -28,7 +28,7 @@ Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked t
 | C16 | Kari al'Thor was Tam's wife, not Rand's birth mother | Ch. 5, Ch. 16 | B1 (doubt), B4 (proof) | open (Ch. 14: Ba'alzamon calls Rand's parents the Tower's breeding stock; Rand defends both; Ch. 16: Tam came home with an outlander wife and a babe, so Rand was born outside the Two Rivers; Nynaeve still calls him Kari's child) |
 | C17 | The word ta'veren first appears in Book 1, from Loial or Moiraine | Pattern | B1 | open |
 | C18 | A dying Aiel Maiden's warning reaches the heroes through the Tinkers | Aiel | B1 | open |
-| C19 | On the road with Elyas: the order of events, who frees Perrin and Egwene from the Whitecloak camp, which wolves die | Road with Elyas | B1 | open (Ch. 20: the first stage begins: the party scatters fleeing Shadar Logoth; Perrin is alone on the far bank, not yet with Egwene) |
+| C19 | On the road with Elyas: the order of events, who frees Perrin and Egwene from the Whitecloak camp, which wolves die | Road with Elyas | B1 | open (Ch. 20: the first stage begins: the party scatters fleeing Shadar Logoth; Perrin is alone on the far bank, not yet with Egwene; Ch. 22: he finds her the next morning, and they set off across country for Caemlyn; the first stage is now checked) |
 | C20 | Thom's distrust of Aes Sedai comes from a personal loss (his nephew Owyn) | Ch. 7, Ch. 12, Thom | B1–B2 | open (Ch. 12: he growls when Moiraine speaks of gentling) |
 | C21 | The Two Rivers' borders: the White River to the south | Two Rivers | B1, Ch. 4 | confirmed, Ch. 4 |
 | C22 | No officer of Andor has come to the Two Rivers in living memory | Two Rivers | B1–B4 | open |
@@ -102,7 +102,7 @@ Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked t
 | C119 | Something stronger than the Myrddraal is driving them | Ch. 19, Ch. 21 | B1, next chapters | open (Ch. 21: the Myrddraal fear to go back to Shayol Ghul with a chance unchecked) |
 | C120 | Rand channels, unknowing, when the boom sweeps the Trolloc off the *Spray* | Ch. 20, Rand, Ch. 21, The One Power | B1–B2 | open (Ch. 20: his cry "No!", then the boom; Gelb swears it was tied down; Rand calls it luck; Ch. 21: by the same rule a reaction should follow, sooner than the last) |
 | C121 | Moiraine can follow the boys by the silver coins she gave them, and loses those who spend theirs | Ch. 20, Moiraine, Ch. 21 | B1, Ch. 21 | confirmed, Ch. 21 ("I gave each of the boys a token. It created a bond of sorts"; two have lost theirs and the bond has faded) |
-| C122 | Egwene also reached the far bank of the Arinelle, and Perrin finds her there | Ch. 20, Road with Elyas | B1, next chapters | open (Ch. 21: Moiraine does not know where Egwene is) |
+| C122 | Egwene also reached the far bank of the Arinelle, and Perrin finds her there | Ch. 20, Road with Elyas, Ch. 22 | B1, next chapters | confirmed, Ch. 22 (Bela towed her across; Perrin follows a hoofprint to her fire the next morning) |
 | C123 | Bayle Domon is from Illian | Ch. 20, Bayle Domon | B1–B2 | open (Ch. 20: his speech is marked; his homeland is not given) |
 | C124 | The Trollocs follow Domon because of something he carries | Ch. 20, Bayle Domon | B2 | open |
 | C125 | Domon's arc: held by the Seanchan at Falme (B2), Tanchico (B4), with Egeanin and with Mat's flight from Ebou Dar (B9–B11), the Last Battle (B14) | Bayle Domon | B2–B14 | open |
@@ -111,6 +111,9 @@ Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked t
 | C134 | Some of the Forsaken are already loose, and the figure in the dreams is one of them | Ch. 21 | B1, late | open |
 | C135 | Moiraine is mistaken that the Ways are closed: the party will travel by them | Ch. 21 | B1, late | open |
 | C136 | Rand learns he can channel by the end of Book 1 | The One Power, Aes Sedai | B1, late | open |
+| C142 | Egwene lit her fire on the east bank with the One Power | Ch. 22, Egwene | B1, next Perrin chapters | open (Ch. 22: "At least the fire was easy", with a private laugh; how is not said) |
+| C143 | Perrin and Egwene reach no village before they meet Elyas and the wolves | Ch. 22, Road with Elyas | B1, next Perrin chapters | open |
+| C144 | Moiraine, Lan and Nynaeve miss Perrin and Egwene at Whitebridge because the two went straight for Caemlyn | Ch. 22 | B1 | open (Ch. 21: Moiraine expects this boy to walk to Whitebridge; Ch. 22: he avoids it on purpose) |
 
 ## Book 2 to Book 4
 

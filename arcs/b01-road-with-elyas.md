@@ -2,7 +2,7 @@
 
 Oct 12, 2026 · @OncleMarcel
 
-Up: [Wheel of Time — Story Map](../story-map.md) · Character: [WoT Character — Perrin](../characters/perrin.md) · Chapter cards: [EotW Ch. 1 — An Empty Road](../chapters/b01-eye-of-the-world/ch01-an-empty-road.md)
+Up: [Wheel of Time — Story Map](../story-map.md) · Character: [WoT Character — Perrin](../characters/perrin.md) · Chapter cards: [EotW Ch. 1 — An Empty Road](../chapters/b01-eye-of-the-world/ch01-an-empty-road.md) · [EotW Ch. 20 — Dust on the Wind](../chapters/b01-eye-of-the-world/ch20-dust-on-the-wind.md) · [EotW Ch. 22 — A Path Chosen](../chapters/b01-eye-of-the-world/ch22-a-path-chosen.md)
 
 This Book 1 stretch is where Perrin's arc starts: in a few weeks on the road with Egwene he becomes a wolfbrother, meets the Way of the Leaf, and kills for the first time. Both of the fears his arc is built on, the wolf and the axe, become real here.
 
@@ -10,7 +10,7 @@ This Book 1 stretch is where Perrin's arc starts: in a few weeks on the road wit
 
 The road runs in five stages, each taking away one piece of Perrin's old life.
 
-1. **Scattered.** Fleeing Shadar Logoth, the group splits. Perrin and Egwene end up alone together, cut off from Moiraine and Lan.
+1. **Scattered.** Fleeing Shadar Logoth, the group splits. Perrin and Egwene each cross the Arinelle alone, he swimming, she towed by Bela (Ch. 20, 22). He finds her the next morning, and they set off across country for Caemlyn, not Whitebridge: his plan, at her request (Ch. 22).
 2. **Elyas and the wolves.** They meet Elyas Machera, who travels with a wolf pack. Perrin begins to hear the wolves, Hopper among them, and his eyes start to turn yellow. Elyas names what he is.
 3. **The Tinkers.** They travel for a time with the Tuatha'an under Raen and Ila. Egwene grows close to their grandson Aram; Perrin admires the Way of the Leaf but feels it is not for him.
 4. **The Whitecloaks.** Leaving the Tinkers, they are hunted by Children of the Light. Hopper is killed, and Perrin kills Whitecloaks with his axe to protect Egwene. They are taken prisoner, and Perrin is to be hanged as a Darkfriend.
@@ -28,7 +28,7 @@ The road sends them in opposite directions: Perrin toward violence he did not ch
 | The Whitecloaks | Kills to save her; his first deaths | Sees him kill, and is the reason he did |
 | What they take away | Guilt, the axe, and a wolf he hides | A taste of independence that feeds her road to the White Tower |
 
-Egwene's own card, from her side and the White Tower thread, is to come.
+For Egwene's side of it, see [WoT Character — Egwene](../characters/egwene.md).
 
 ## People met on the road
 
@@ -62,4 +62,4 @@ Each person or group on the road is an answer to Perrin's question of when viole
 
 ## Sources
 
-Written from memory of the book, not checked against the text. The stages are reliable in outline; confirm the order of events, who frees Perrin and Egwene from the Whitecloak camp, and which wolves die.
+The first stage is checked against Chapters 20 and 22, as you supplied them. The rest is written from memory of the book. The stages are reliable in outline; confirm the order of events, who frees Perrin and Egwene from the Whitecloak camp, and which wolves die.

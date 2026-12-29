@@ -6,7 +6,7 @@ Up: [Wheel of Time — Story Map](../story-map.md)
 
 Chapter cards: [EotW Ch. 1 — An Empty Road](../chapters/b01-eye-of-the-world/ch01-an-empty-road.md) (only named, as one of Rand's two closest friends) · [EotW Ch. 3 — The Peddler](../chapters/b01-eye-of-the-world/ch03-the-peddler.md) (his first scene: he too saw the rider and got a coin)
 
-More chapter cards: [EotW Ch. 4 — The Gleeman](../chapters/b01-eye-of-the-world/ch04-the-gleeman.md) · [EotW Ch. 8 — A Place of Safety](../chapters/b01-eye-of-the-world/ch08-a-place-of-safety.md) · [EotW Ch. 10 — Leavetaking](../chapters/b01-eye-of-the-world/ch10-leavetaking.md) · [EotW Ch. 12 — Across the Taren](../chapters/b01-eye-of-the-world/ch12-across-the-taren.md) · [EotW Ch. 13 — Choices](../chapters/b01-eye-of-the-world/ch13-choices.md) · [EotW Ch. 20 — Dust on the Wind](../chapters/b01-eye-of-the-world/ch20-dust-on-the-wind.md)
+More chapter cards: [EotW Ch. 4 — The Gleeman](../chapters/b01-eye-of-the-world/ch04-the-gleeman.md) · [EotW Ch. 8 — A Place of Safety](../chapters/b01-eye-of-the-world/ch08-a-place-of-safety.md) · [EotW Ch. 10 — Leavetaking](../chapters/b01-eye-of-the-world/ch10-leavetaking.md) · [EotW Ch. 12 — Across the Taren](../chapters/b01-eye-of-the-world/ch12-across-the-taren.md) · [EotW Ch. 13 — Choices](../chapters/b01-eye-of-the-world/ch13-choices.md) · [EotW Ch. 20 — Dust on the Wind](../chapters/b01-eye-of-the-world/ch20-dust-on-the-wind.md) · [EotW Ch. 22 — A Path Chosen](../chapters/b01-eye-of-the-world/ch22-a-path-chosen.md)
 
 Characters: [WoT Character — Faile](faile.md) · [WoT Character — Rand](rand.md) · [WoT Character — Mat](mat.md) · [WoT Character — Egwene](egwene.md) · Arcs: [WoT Arc — The Road with Elyas](../arcs/b01-road-with-elyas.md)
 
@@ -23,7 +23,7 @@ In Book 1 Perrin is the blacksmith's apprentice from Emond's Field. He is big, s
 
 Elyas tells him to keep the axe until the day he starts to like using it. That line sets up the whole arc.
 
-## Book 1 so far (Chapters 3 to 20)
+## Book 1 so far (Chapters 3 to 22)
 
 The text has not yet reached Elyas or the wolves, but it is already building the man the Starting point describes. Perrin is the steady one: careful with his strength, slow to speak, quick to see what others would rather not. His axe arrives in Chapter 10, his fear of it is visible at once, and in Chapter 13 Lan begins to teach him to use it.
 
@@ -42,6 +42,7 @@ The text has not yet reached Elyas or the wolves, but it is already building the
 | 18 | Shouts "Manetheren!" in the first battle; three Trollocs try to wrest the axe from him | He needs a reason to fight, and finds one: "That gives us a right" |
 | 19 | Wants to ask Moiraine before exploring; puts back Mordeth's jewelled axe: "We are not taking any of it!" | The one who refuses the gift |
 | 20 | Studies the gate for five minutes; finds Egwene at the fountain; slows his horse so as not to leave her behind; falls from a bluff into the Arinelle; gives the river his cloak but not his axe; climbs out alone | His first point of view. The reader learns why he is slow: he was always bigger than the others, and afraid he "might accidentally break something or hurt somebody". The axe nearly drowns him, and he keeps it |
+| 22 | Wakes under cedar branches on the east bank; works his way downriver from cover to cover; follows a horseshoe print of Master Luhhan's make to Egwene; plans the road to Caemlyn with three dots in the dirt; sets off still wet | First time he leads. He expects to be overruled, and finds Egwene "waiting for his answer". His slowness, explained in Chapter 20 as fear, now works as judgement. He takes the part on only because no one else will |
 
 **What Chapter 13 shows.**
 
@@ -62,7 +63,7 @@ The arc has three parts: fear of himself (Books 1–3), forced leadership (Books
 | 1 | Becomes a wolfbrother; first kills | Elyas, the wolves, Whitecloaks | He fears both the wolf and the axe | His two fears become real on the same day |
 | 2 | Hunt for the Horn | Rand, Loial, Hopper | Loyalty outweighs his fear | His friends need him, and that gives him a purpose bigger than his fear |
 | 3 | Meets Faile; sees Noam; enters the wolf dream | Faile, Noam, Hopper | The danger now has a face; someone wants him as he is | Noam shows him a man lost to the wolf, while Faile chooses him deliberately |
-| 4 | Defends the Two Rivers; marries Faile | Faile, Tam, the villagers | He leads for the first time, but still calls himself a blacksmith | His home is in danger and no one else will act; Faile steers him forward |
+| 4 | Defends the Two Rivers; marries Faile | Faile, Tam, the villagers | He leads a whole people for the first time, but still calls himself a blacksmith | His home is in danger and no one else will act; Faile steers him forward |
 | 6 | Dumai's Wells; kneels to Rand | Rand, Faile, the Aiel | He accepts being a lord in Rand's service | Rand's captivity makes violence necessary and not a choice |
 | 7–8 | Ghealdan, Masema, Berelain | Masema, Berelain, Faile | Uneasy with politics and with zeal | He obeys Rand's orders without wanting the role, and misreads Faile's Saldaean ways |
 | 9–11 | Faile captured; the obsessive rescue | Faile's absence, Aram, the Seanchan | His world narrows to one goal; he crosses moral lines by torturing a prisoner and allying with the Seanchan | Love and guilt with no one able to redirect him; the beast he feared appears in human form |
@@ -181,4 +182,4 @@ On top of that, the release is delayed further: after Malden, Book 12 barely fea
 
 ## Sources
 
-The Book 1 section is checked against the Chapter 3 to 20 cards, all from the text you supplied. The Starting point's "inciting push" (Elyas, the wolves, the Whitecloak killings), the arc, and everything after are from memory of the books; confirm book numbers for single events.
+The Book 1 section is checked against the Chapter 3 to 22 cards, all from the text you supplied. The Starting point's "inciting push" (Elyas, the wolves, the Whitecloak killings), the arc, and everything after are from memory of the books; confirm book numbers for single events.
