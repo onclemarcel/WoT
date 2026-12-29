@@ -19,7 +19,7 @@ This index lists the shared entities of the world. Each card holds the entity's 
 | Shadar Logoth | Aridhol, the dead city that destroyed itself; Mashadar and Mordeth; Trollocs will not enter | Mat, Rand, Perrin, Padan Fain | [WoT — Shadar Logoth](shadar-logoth.md) |
 | The Arinelle | The river from Saldaea to Whitebridge; stops the Trollocs and splits the party | Perrin, Rand, Mat, Egwene, Thom | [WoT — The Arinelle](arinelle.md) |
 | Saldaea | Northern land under the Blight, raided by Trollocs all winter; its city is Maradon | Faile, Perrin, Rand, Bayle Domon | [WoT — Saldaea](saldaea.md) |
-| Caemlyn | Capital of Andor | Rand, Mat, Elayne, Thom | to come |
+| Caemlyn | Capital of Andor, on the road east; where Perrin and Egwene hope to find the others | Rand, Mat, Elayne, Thom | [WoT — Caemlyn](caemlyn.md) |
 | Tar Valon and the White Tower | Seat of the Aes Sedai | Egwene, Nynaeve, Elayne, Moiraine | [WoT — Tar Valon and the White Tower](tar-valon.md) |
 | The wolf dream (Tel'aran'rhiod) | The world of dreams | Perrin, Egwene, Elayne, Nynaeve | to come |
 | The Ways | Ogier-grown roads, now tainted | Perrin, Loial, Rand | to come |

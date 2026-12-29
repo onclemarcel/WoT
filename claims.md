@@ -114,6 +114,8 @@ Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked t
 | C142 | Egwene lit her fire on the east bank with the One Power | Ch. 22, Egwene | B1, next Perrin chapters | open (Ch. 22: "At least the fire was easy", with a private laugh; how is not said) |
 | C143 | Perrin and Egwene reach no village before they meet Elyas and the wolves | Ch. 22, Road with Elyas | B1, next Perrin chapters | open |
 | C144 | Moiraine, Lan and Nynaeve miss Perrin and Egwene at Whitebridge because the two went straight for Caemlyn | Ch. 22 | B1 | open (Ch. 21: Moiraine expects this boy to walk to Whitebridge; Ch. 22: he avoids it on purpose) |
+| C145 | The whole party meets again in Caemlyn, and leaves by a Waygate under the city | Caemlyn | B1, late | open |
+| C146 | Rand falls into the palace garden and meets Elayne, Gawyn, Galad, Morgase and Elaida | Caemlyn | B1, late | open |
 
 ## Book 2 to Book 4
 
@@ -158,6 +160,9 @@ Seeded from the Sources sections of the cards as of Book 1, Chapter 7; checked t
 | C131 | The siege of Maradon: Ituralde holds it, Rand breaks the Trolloc army | Saldaea, Arinelle | B13 | open |
 | C132 | Bashere and Tenobia die in the Last Battle, leaving Faile next to the throne | Saldaea | B14 | open |
 | C141 | Travelling is rediscovered, in Books 6–7 | Ch. 21, The One Power | B6–B7 | open |
+| C147 | Gaebril is the Forsaken Rahvin; Morgase flees him; Rand kills him in Caemlyn | Caemlyn | B3–B5 | open |
+| C148 | Elayne wins the throne of Andor after a siege of Caemlyn | Caemlyn | B9–B11 | open |
+| C149 | Trollocs enter Caemlyn through its Waygate, and the city burns | Caemlyn | B13–B14 | open |
 
 ## Book numbers on character and world cards
 

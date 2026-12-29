@@ -4,7 +4,7 @@ Up: [Wheel of Time — Story Map](../../story-map.md) · Previous: [EotW Ch. 21 
 
 Characters: [WoT Character — Perrin](../../characters/perrin.md) · [WoT Character — Egwene](../../characters/egwene.md) · Arc: [WoT Arc — The Road with Elyas](../../arcs/b01-road-with-elyas.md)
 
-World: [WoT — The Arinelle](../../world/arinelle.md) · [WoT — The One Power](../../world/one-power.md)
+World: [WoT — The Arinelle](../../world/arinelle.md) · [WoT — Caemlyn](../../world/caemlyn.md) · [WoT — The One Power](../../world/one-power.md)
 
 Chapter 22 makes Perrin a leader for the first time, by accident. He wakes alone on the east bank, thinks his way downriver, and finds Egwene by the print of a horseshoe his own master made. She asks where they go, and waits for his answer. He draws three dots in the dirt and proposes the road no one would expect: not Whitebridge, but straight across to Caemlyn. Nothing attacks them. The chapter is one decision, told at the speed of the man who makes it.
 

@@ -53,6 +53,7 @@ TITLES = {
     "WoT — The One Power": "world/one-power.md",
     "WoT — The Arinelle": "world/arinelle.md",
     "WoT — Saldaea": "world/saldaea.md",
+    "WoT — Caemlyn": "world/caemlyn.md",
     "WoT — Baerlon": "world/baerlon.md",
     "WoT — Ba'alzamon": "world/baalzamon.md",
     "WoT Arc — Leaving Emond's Field (Ch. 1–10)": "arcs/b01-leaving-emonds-field.md",

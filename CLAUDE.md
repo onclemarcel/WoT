@@ -115,6 +115,7 @@ Project id (the doc) / tab id (needed for `export`). Body node ids come from `re
 | WoT — Ba'alzamon | 4f613ba7-8fd2-4f1b-b1e4-c82504a57bdf | 859a964d-cb33 | world/baalzamon.md |
 | WoT — Shadar Logoth | c4d64cab-d780-4aab-835a-b1f3938c41b8 | 6da82122-8d12 | world/shadar-logoth.md |
 | WoT — Saldaea | 5ea18902-8f3e-461e-be92-0e60cd4c75a3 | ca807df1-7093 | world/saldaea.md |
+| WoT — Caemlyn | bafa67fe-e6a9-4cb5-a001-0c92f1bd7e3d | bdc8448a-9f7b | world/caemlyn.md |
 | WoT — The Arinelle | f1720cf9-7332-43ac-85d3-74198dd5eec9 | 73fec3ac-f6de | world/arinelle.md |
 | WoT — The One Power | 6a633273-05f7-4e5a-81e8-313df1611a40 | 5cbcbb64-746f | world/one-power.md |
 | WoT Game — Design Document | 3a766b8b-0bea-4299-b19c-c2f9685b542d | 511ef4ec-3452 | game/design.md |
@@ -150,4 +151,4 @@ Add a row here for every new card. The doc link is `https://claude.ai/code/artif
 
 - Book 1, Chapters 1–22 have cards, and an arc card sums up Chapters 1–10 (Leaving Emond's Field). The party split in Chapter 20. Next: Chapter 23.
 - Game: `game/design.md` is the design document for a private game built on the cards. The user comments it in Docs; update it there, then export.
-- Open ideas: a card for Caemlyn (row exists in the World Index), Tinkers, Cairhien; an arc card for Winternight; the Tales card grows with each chapter.
+- Open ideas: cards for Whitebridge (when someone arrives there), Tinkers, Cairhien; an arc card for Winternight; the Tales card grows with each chapter.
