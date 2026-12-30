@@ -1,0 +1,77 @@
+[
+ {
+  "region": "eagle-travellers",
+  "seed": 2,
+  "base": "p01b-eagle-s5555-eagle-clearing-s2.png",
+  "view": "travellers",
+  "zoom": true,
+  "box": [
+   764,
+   495,
+   812,
+   525
+  ],
+  "size": [
+   1024,
+   640
+  ],
+  "denoise": 0.75,
+  "grim": 0.25,
+  "grow": 31,
+  "tone": null,
+  "paste_grow": 11,
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges_cn": [
+   0.75,
+   0.8
+  ],
+  "pos": "view from high above looking down on a dirt road, a small shaggy brown mare in harness pulling a wooden farm cart loaded with barrels, two men walking beside the mare, one on each side: on the near side, closest to the viewer, a tall young man with reddish hair and a longbow, in a light earth-brown wool cloak held tight around him; on the far side a grey-haired older man in a brown wool cloak flapping like a banner in the wind, long morning shadows across the road, pale morning light",
+  "neg": "giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black robe, dark hooded figure, monk, second cart, wheel under the horse",
+  "paint": {
+   "rand": [
+    136,
+    110,
+    80
+   ],
+   "tam": [
+    118,
+    92,
+    64
+   ],
+   "bela": [
+    120,
+    80,
+    48
+   ],
+   "cart": [
+    140,
+    108,
+    70
+   ],
+   "wood": [
+    92,
+    70,
+    48
+   ],
+   "barrel": [
+    104,
+    72,
+    44
+   ]
+  },
+  "mats": [
+   "bela",
+   "cart",
+   "barrel",
+   "rand",
+   "tam",
+   "wood",
+   "shadow"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, view from high above looking down on a dirt road, a small shaggy brown mare in harness pulling a wooden farm cart loaded with barrels, two men walking beside the mare, one on each side: on the near side, closest to the viewer, a tall young man with reddish hair and a longbow, in a light earth-brown wool cloak held tight around him; on the far side a grey-haired older man in a brown wool cloak flapping like a banner in the wind, long morning shadows across the road, pale morning light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black robe, dark hooded figure, monk, second cart, wheel under the horse"
+ }
+]

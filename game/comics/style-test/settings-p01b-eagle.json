@@ -1,0 +1,52 @@
+[
+ {
+  "file": "p01b-eagle-s5555.png",
+  "shot": "eagle",
+  "seed": 5555,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "depth": "eagle-depth.png",
+  "depth_cn": [
+   0.6,
+   0.6
+  ],
+  "edges": "eagle-edges.png",
+  "edges_cn": [
+   0.45,
+   0.55
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, aerial view from high above, bird's eye view, (a vast dense forest of countless leafless grey treetops covering the land:1.3), a lonely small farm in a clearing in the forest, an empty farmyard, a small thatched farmhouse with whitewashed wooden walls, a thatched barn, a square stone sheep pen, a tall conical curing shed, (two large brown ploughed fields with furrows:1.2) bordered by hedges, a narrow lane winding through the trees to an empty rock-strewn forest road, late winter, leafless grey and brown tree crowns and a few dark pines, drifting mist, cold wind, pale morning light, soft grey daylight",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground"
+ },
+ {
+  "file": "p01b-eagle-s1001.png",
+  "shot": "eagle",
+  "seed": 1001,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "depth": "eagle-depth.png",
+  "depth_cn": [
+   0.6,
+   0.6
+  ],
+  "edges": "eagle-edges.png",
+  "edges_cn": [
+   0.45,
+   0.55
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, aerial view from high above, bird's eye view, (a vast dense forest of countless leafless grey treetops covering the land:1.3), a lonely small farm in a clearing in the forest, an empty farmyard, a small thatched farmhouse with whitewashed wooden walls, a thatched barn, a square stone sheep pen, a tall conical curing shed, (two large brown ploughed fields with furrows:1.2) bordered by hedges, a narrow lane winding through the trees to an empty rock-strewn forest road, late winter, leafless grey and brown tree crowns and a few dark pines, drifting mist, cold wind, pale morning light, soft grey daylight",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground"
+ }
+]

@@ -1,1 +1,6 @@
 books_local_only/
+# Blender backups; block-out OBJ exports are rebuilt by the scene scripts (python <scene>.py <dir> obj)
+*.blend1
+game/comics/locations/*/blockout/*.obj
+game/comics/locations/*/blockout/*.mtl
+__pycache__/

@@ -1,0 +1,88 @@
+[
+ {
+  "region": "eagle-clearing",
+  "seed": 1,
+  "base": "p01b-eagle-s5555.png",
+  "view": "eagle",
+  "box": [
+   260,
+   100,
+   900,
+   520
+  ],
+  "size": [
+   1024,
+   672
+  ],
+  "denoise": 0.8,
+  "grim": 0.3,
+  "grow": 9,
+  "depth_cn": [
+   0.7,
+   0.7
+  ],
+  "edges_cn": [
+   0.6,
+   0.7
+  ],
+  "pos": "aerial view from high above of a small lonely farm in a forest clearing, (two large brown bare fields bordered by low dark hedges:1.2), a few small thatched farm buildings, a bare earth farmyard, a tall conical thatched shed at the edge of the fields, bare brown ground, late winter, pale morning light, soft grey daylight",
+  "neg": "animals, sheep, horse, cattle, people, snow, swirls, concentric rings, giant",
+  "mats": [
+   "ground",
+   "yard",
+   "field",
+   "garden",
+   "lane",
+   "wall",
+   "thatch",
+   "stone",
+   "wood",
+   "hedge"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, aerial view from high above of a small lonely farm in a forest clearing, (two large brown bare fields bordered by low dark hedges:1.2), a few small thatched farm buildings, a bare earth farmyard, a tall conical thatched shed at the edge of the fields, bare brown ground, late winter, pale morning light, soft grey daylight",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, animals, sheep, horse, cattle, people, snow, swirls, concentric rings, giant"
+ },
+ {
+  "region": "eagle-clearing",
+  "seed": 2,
+  "base": "p01b-eagle-s5555.png",
+  "view": "eagle",
+  "box": [
+   260,
+   100,
+   900,
+   520
+  ],
+  "size": [
+   1024,
+   672
+  ],
+  "denoise": 0.8,
+  "grim": 0.3,
+  "grow": 9,
+  "depth_cn": [
+   0.7,
+   0.7
+  ],
+  "edges_cn": [
+   0.6,
+   0.7
+  ],
+  "pos": "aerial view from high above of a small lonely farm in a forest clearing, (two large brown bare fields bordered by low dark hedges:1.2), a few small thatched farm buildings, a bare earth farmyard, a tall conical thatched shed at the edge of the fields, bare brown ground, late winter, pale morning light, soft grey daylight",
+  "neg": "animals, sheep, horse, cattle, people, snow, swirls, concentric rings, giant",
+  "mats": [
+   "ground",
+   "yard",
+   "field",
+   "garden",
+   "lane",
+   "wall",
+   "thatch",
+   "stone",
+   "wood",
+   "hedge"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, aerial view from high above of a small lonely farm in a forest clearing, (two large brown bare fields bordered by low dark hedges:1.2), a few small thatched farm buildings, a bare earth farmyard, a tall conical thatched shed at the edge of the fields, bare brown ground, late winter, pale morning light, soft grey daylight",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, animals, sheep, horse, cattle, people, snow, swirls, concentric rings, giant"
+ }
+]

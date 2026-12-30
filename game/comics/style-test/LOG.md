@@ -6,7 +6,7 @@ Only key images are kept (marked **kept** below); the other candidates were dele
 
 Setup: ComfyUI Desktop on an RTX 3060 6 GB. Models: RealVisXL 5.0 Lightning (7 steps, CFG 1.8, dpmpp_sde karras), ink-watercolor LoRA 0.7 + DarkGrim LoRA 0.5 ("c-mix"), xinsir union ControlNet promax, IP-Adapter plus and plus-face (SDXL, ViT-H).
 
-## Panel A2: the Quarry Road
+## Panel A2: the Quarry Road (panel 4 in the Dec 30 storyboard)
 
 | # | Date | Goal | Script | Inputs | Settings | Best output | Verdict |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,23 @@ Setup: ComfyUI Desktop on an RTX 3060 6 GB. Models: RealVisXL 5.0 Lightning (7 s
 | 12 | 2026-12-30 | Same picks, masks faded before the crop edge (no seams) | `repaint_regions.py ... all mare=2,cart=2,tamlegs=1` | #9 s2 | `repaint-f/settings.json` | `p02-best.png` (**kept**) | Current best |
 | 13 | 2026-12-30 | Compare Cheyenne 2.2 (SDXL, 28 steps, CFG 5.5, dpmpp_2m karras) with c-mix | `compare_cheyenne.py` | `p02-depth-map-c.png` | `settings-cheyenne.json` | `p02-chey-cmix-s5555.png` (**kept**, the user's pick) | Crisper ink outlines and watercolour, closer to a bande dessinée; richer colour; barrels read at once; the LoRAs change it less at CFG 5.5. Same faults as any base: hooded monk-like figures, extra walkers, stray barrels. About 36 s an image, twice the Lightning model. **Decision (user):** Cheyenne + c-mix LoRAs is the style from now on: closer to comic drawing; brighter colour suits Bel Tine (Ch. 2) and the Aes Sedai's embroidery; no photoreal look |
 
+## Panel 2: the eagle view of the farm (Dec 30 storyboard)
+
+| # | Date | Goal | Script | Inputs | Settings | Best output | Verdict |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 | 2026-12-30 | 3D block-out of the farm from Ch. 5, eagle camera | `blockout.py`, `scenes/al_thor_farm.py` | the text | the scene script | `../locations/al-thor-farm/blockout/` (**kept**) | Plan matches the text; first camera (low, from the south-west) hid the road in a trench of trees; looking north from about 300 m keeps west left and east right |
+| 15 | 2026-12-30 | Cheyenne render from depth + edges | `render_blockout.py eagle` | block-out | `settings-p01b-eagle.json` | | Smooth canopy read as snowfields; road verges as fences |
+| 16 | 2026-12-30 | Tree crowns drawn into the edge map; no snow | same | same | same | | A real forest from above; but giant horses (the prompt named the travellers), fields lost |
+| 17 | 2026-12-30 | No figures or animals in the prompt; DarkGrim 0.3; furrows | same | same | same | | Furrow lines turned into rings over the clearing: removed |
+| 18 | 2026-12-30 | Final base without furrows | same, seed 5555 | same | same | `p01b-eagle-s5555.png` (**kept**) | Lonely clearing, lane, road, endless forest; buildings few and tiny |
+| 19 | 2026-12-30 | Clearing repainted at 1.6x from the block-out crop | `repaint_blockout_region.py eagle-clearing` | #18 | `eagle-region/settings-eagle-clearing.json` | | Hedged fields, pen and curing shed came back; "sheep" drew two giant sheep; house and barn lost. Parked: beat 1 works with #18 |
+| 20 | 2026-12-30 | Thin lane (user); clearing repaint without animal nouns | `al_thor_farm.py`, `render_blockout.py eagle`, then `repaint_blockout_region.py eagle-clearing`, seeds 1, 2 | block-out | `eagle-region/settings-eagle-clearing.json` | `eagle-region/p01b-eagle-s5555-eagle-clearing-s2.png` | Lane almost invisible; s2: house, barn, pen, sheds, two hedged fields, all at believable scale. Faint ring lines on the bare ground |
+| 21 | 2026-12-30 | Yard repaint at 4x | `eagle-yard`, seeds 1, 2; then `tone=18` | #20 | `eagle-region/settings-eagle-yard.json` | | Sharper roofs, a well; but a pale halo (fixed by `tone`), and the pen became a dark box. At reading size #20 reads better: **rejected** |
+| 22 | 2026-12-30 | Travellers at 10.7x, box shapes | `blockout.py render(win=...)`, `eagle-travellers` | #20 + zoomed block-out | `eagle-region/settings-eagle-travellers.json` | | Barrels good; the boxes for Bela and the men turned into a second cart and one dark hooded figure, who read as the rider |
+| 23 | 2026-12-30 | 21x zoom; ellipsoid mare and men; shadows kept out of the edges; the two men named apart, light cloaks | same, seeds 1–4 | same | same | | Bela a horse in every seed; Rand's round outline became a wheel until he got shoulders and a bow |
+| 24 | 2026-12-30 | Travellers moved onto the road's centre; tight paste mask (`paste_grow`) | same, seed 2 | same | same | `p01b-eagle-best.png` (**kept**) | Mare in harness, six-barrel cart, one man on each side, long morning shadows. At panel scale a small caravan on the road; a final 2x upscale would help |
+| 25 | 2026-12-30 | Block-out in Blender | `blockout.Scene.to_obj`, `al_thor_farm.py obj`, `blender/blockout_to_blend.py` | the scene | `../locations/al-thor-farm/blockout/cameras.json` | `../locations/al-thor-farm/blockout/al-thor-farm.blend` | 17 editable objects, both cameras; depth matches the numpy render (mean diff 2/255), zoomed window pixel-exact; 14 s for import, save and four renders |
+
 ## Lessons
 
 - SDXL mixes attributes between two people in one prompt: generate the layout first, then repaint each person in his own crop.
@@ -37,3 +54,10 @@ Setup: ComfyUI Desktop on an RTX 3060 6 GB. Models: RealVisXL 5.0 Lightning (7 s
 - Never name an object you don't want in a region prompt ("beneath a horse" drew a horse).
 - Lightning at 7 steps barely changes flat painted shapes below denoise 0.7.
 - Keep a region's mask away from its crop edge, or the paste leaves a seam.
+- A block-out (simple 3D shapes at true size) fixes proportions before any painting: the depth and edge maps carry them.
+- A smooth surface in a depth map reads as ground or snow. To get a forest from above, draw crown outlines into the edge map.
+- At small scale, every noun in a prompt is drawn big (travellers, sheep). Leave small things out of the base and add them with a zoomed repaint.
+- For a zoomed repaint, render the block-out at the crop's own size (`render(win=...)`), not an enlarged crop of the panel's guides: the shapes stay sharp.
+- From above, every box reads as a cart and every round outline as a wheel. Build animals and people from ellipsoids, give people shoulders.
+- Name each person apart in the prompt, with his place ("on the near side"); a dark hooded figure near the travellers reads as the rider: keep their cloaks light.
+- Paste a zoomed repaint with a mask tight to the objects and their shadows, or the repainted ground leaves a halo.

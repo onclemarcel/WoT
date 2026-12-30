@@ -1,0 +1,42 @@
+[
+ {
+  "region": "eagle-yard",
+  "seed": 1,
+  "base": "p01b-eagle-s5555-eagle-clearing-s2.png",
+  "view": "eagle",
+  "box": [
+   420,
+   220,
+   680,
+   382
+  ],
+  "size": [
+   1024,
+   640
+  ],
+  "denoise": 0.75,
+  "grim": 0.3,
+  "grow": 13,
+  "tone": 18,
+  "depth_cn": [
+   0.7,
+   0.75
+  ],
+  "edges_cn": [
+   0.8,
+   0.8
+  ],
+  "pos": "aerial view from high above of a small farmstead, a small thatched farmhouse with weathered whitewashed wooden walls and firewood stacked against its west wall, a larger thatched barn, a bare earth farmyard with a stone well between them, a square roofless stone pen, a small open-sided shed with a thatched roof, a long stone trough, a small smokehouse, bare vegetable beds behind the house, late winter, pale morning light",
+  "neg": "animals, sheep, horse, cattle, people, snow, giant, castle, church, tower",
+  "mats": [
+   "yard",
+   "garden",
+   "wall",
+   "thatch",
+   "stone",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, aerial view from high above of a small farmstead, a small thatched farmhouse with weathered whitewashed wooden walls and firewood stacked against its west wall, a larger thatched barn, a bare earth farmyard with a stone well between them, a square roofless stone pen, a small open-sided shed with a thatched roof, a long stone trough, a small smokehouse, bare vegetable beds behind the house, late winter, pale morning light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, animals, sheep, horse, cattle, people, snow, giant, castle, church, tower"
+ }
+]
