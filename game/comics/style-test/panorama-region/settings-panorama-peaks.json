@@ -1,0 +1,318 @@
+[
+ {
+  "region": "panorama-peaks",
+  "seed": 1,
+  "base": "p01a-panorama-s4-panorama-wood-s1.png",
+  "view": "panorama",
+  "box": [
+   0,
+   0,
+   1000,
+   400
+  ],
+  "size": [
+   1024,
+   408
+  ],
+  "denoise": 0.6,
+  "grim": 0.3,
+  "grow": 31,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ellipses": [
+   [
+    60,
+    30,
+    95,
+    42
+   ],
+   [
+    150,
+    68,
+    85,
+    30
+   ],
+   [
+    300,
+    122,
+    115,
+    30
+   ],
+   [
+    425,
+    180,
+    70,
+    22
+   ],
+   [
+    610,
+    158,
+    115,
+    32
+   ],
+   [
+    705,
+    204,
+    80,
+    22
+   ]
+  ],
+  "ellipse_col": [
+   200,
+   198,
+   192
+  ],
+  "ellipse_alpha": 0.8,
+  "pos": "(heavy grey clouds clinging to the mountain peaks, the summits hidden in cloud:1.4), long cloud banners streaming to the right off the peaks in a strong wind, wind-torn mist, dark mountain slopes below the clouds, cold grey sky",
+  "neg": "clear peaks, sharp summits against the sky, blue sky, sun, sunset, birds, people, buildings, snowfield",
+  "paint": null,
+  "mats": [
+   "sky"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (heavy grey clouds clinging to the mountain peaks, the summits hidden in cloud:1.4), long cloud banners streaming to the right off the peaks in a strong wind, wind-torn mist, dark mountain slopes below the clouds, cold grey sky",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, clear peaks, sharp summits against the sky, blue sky, sun, sunset, birds, people, buildings, snowfield"
+ },
+ {
+  "region": "panorama-peaks",
+  "seed": 2,
+  "base": "p01a-panorama-s4-panorama-wood-s1.png",
+  "view": "panorama",
+  "box": [
+   0,
+   0,
+   1000,
+   400
+  ],
+  "size": [
+   1024,
+   408
+  ],
+  "denoise": 0.6,
+  "grim": 0.3,
+  "grow": 31,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ellipses": [
+   [
+    60,
+    30,
+    95,
+    42
+   ],
+   [
+    150,
+    68,
+    85,
+    30
+   ],
+   [
+    300,
+    122,
+    115,
+    30
+   ],
+   [
+    425,
+    180,
+    70,
+    22
+   ],
+   [
+    610,
+    158,
+    115,
+    32
+   ],
+   [
+    705,
+    204,
+    80,
+    22
+   ]
+  ],
+  "ellipse_col": [
+   200,
+   198,
+   192
+  ],
+  "ellipse_alpha": 0.8,
+  "pos": "(heavy grey clouds clinging to the mountain peaks, the summits hidden in cloud:1.4), long cloud banners streaming to the right off the peaks in a strong wind, wind-torn mist, dark mountain slopes below the clouds, cold grey sky",
+  "neg": "clear peaks, sharp summits against the sky, blue sky, sun, sunset, birds, people, buildings, snowfield",
+  "paint": null,
+  "mats": [
+   "sky"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (heavy grey clouds clinging to the mountain peaks, the summits hidden in cloud:1.4), long cloud banners streaming to the right off the peaks in a strong wind, wind-torn mist, dark mountain slopes below the clouds, cold grey sky",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, clear peaks, sharp summits against the sky, blue sky, sun, sunset, birds, people, buildings, snowfield"
+ },
+ {
+  "region": "panorama-peaks",
+  "seed": 3,
+  "base": "p01a-panorama-s4-panorama-wood-s1.png",
+  "view": "panorama",
+  "box": [
+   0,
+   0,
+   1000,
+   400
+  ],
+  "size": [
+   1024,
+   408
+  ],
+  "denoise": 0.6,
+  "grim": 0.3,
+  "grow": 31,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ellipses": [
+   [
+    60,
+    30,
+    95,
+    42
+   ],
+   [
+    150,
+    68,
+    85,
+    30
+   ],
+   [
+    300,
+    122,
+    115,
+    30
+   ],
+   [
+    425,
+    180,
+    70,
+    22
+   ],
+   [
+    610,
+    158,
+    115,
+    32
+   ],
+   [
+    705,
+    204,
+    80,
+    22
+   ]
+  ],
+  "ellipse_col": [
+   200,
+   198,
+   192
+  ],
+  "ellipse_alpha": 0.8,
+  "pos": "(heavy grey clouds clinging to the mountain peaks, the summits hidden in cloud:1.4), long cloud banners streaming to the right off the peaks in a strong wind, wind-torn mist, dark mountain slopes below the clouds, cold grey sky",
+  "neg": "clear peaks, sharp summits against the sky, blue sky, sun, sunset, birds, people, buildings, snowfield",
+  "paint": null,
+  "mats": [
+   "sky"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (heavy grey clouds clinging to the mountain peaks, the summits hidden in cloud:1.4), long cloud banners streaming to the right off the peaks in a strong wind, wind-torn mist, dark mountain slopes below the clouds, cold grey sky",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, clear peaks, sharp summits against the sky, blue sky, sun, sunset, birds, people, buildings, snowfield"
+ },
+ {
+  "region": "panorama-peaks",
+  "seed": 4,
+  "base": "p01a-panorama-s4-panorama-wood-s1.png",
+  "view": "panorama",
+  "box": [
+   0,
+   0,
+   1000,
+   400
+  ],
+  "size": [
+   1024,
+   408
+  ],
+  "denoise": 0.6,
+  "grim": 0.3,
+  "grow": 31,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ellipses": [
+   [
+    60,
+    30,
+    95,
+    42
+   ],
+   [
+    150,
+    68,
+    85,
+    30
+   ],
+   [
+    300,
+    122,
+    115,
+    30
+   ],
+   [
+    425,
+    180,
+    70,
+    22
+   ],
+   [
+    610,
+    158,
+    115,
+    32
+   ],
+   [
+    705,
+    204,
+    80,
+    22
+   ]
+  ],
+  "ellipse_col": [
+   200,
+   198,
+   192
+  ],
+  "ellipse_alpha": 0.8,
+  "pos": "(heavy grey clouds clinging to the mountain peaks, the summits hidden in cloud:1.4), long cloud banners streaming to the right off the peaks in a strong wind, wind-torn mist, dark mountain slopes below the clouds, cold grey sky",
+  "neg": "clear peaks, sharp summits against the sky, blue sky, sun, sunset, birds, people, buildings, snowfield",
+  "paint": null,
+  "mats": [
+   "sky"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (heavy grey clouds clinging to the mountain peaks, the summits hidden in cloud:1.4), long cloud banners streaming to the right off the peaks in a strong wind, wind-torn mist, dark mountain slopes below the clouds, cold grey sky",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, clear peaks, sharp summits against the sky, blue sky, sun, sunset, birds, people, buildings, snowfield"
+ }
+]

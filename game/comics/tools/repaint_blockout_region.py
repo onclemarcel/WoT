@@ -10,6 +10,27 @@ from render_blockout import CKPT, INK, GRIM, CN, STYLE, NEG, upload, post
 
 HOST = "http://127.0.0.1:8188"
 REGIONS = {
+ # panel 1: the right third becomes the Westwood; base: the panorama render
+ "panorama-wood": dict(view="panorama", box=(700, 150, 1536, 640), size=(1024, 600), denoise=0.9, grim=0.3,
+   mats=["crown"], grow=25, depth_cn=(0.3, 0.4), edges_cn=(0.0, 0.0),
+   ref="locations/westwood-panorama/ref-westwood-canopy.png", ref_w=(0.7, "style transfer", 1.0),   # the eagle panel's forest
+   # from far off a forest is a texture, not trees: describe the canopy, never single trunks
+   pos=("seen from far away and above, (an endless sea of densely packed bare treetops covering rolling land:1.4), "
+        "a vast tangled forest of leafless grey and brown trees, the canopy like grey-brown fur, a few dark pines, "
+        "mist between the ridges, stretching to the horizon, early spring that feels like winter, pale weak light"),
+   neg=("hills of sand, desert, bare hillside, burnt forest, dead trees in rows, single trees, tree trunks, snow, green "
+        "leaves, autumn colours, people, animals, buildings, road, river, giant tree")),
+ # panel 1: the "ever cloud-capped" peaks, and the wind: cloud banners streaming east (right) off the summits
+ "panorama-peaks": dict(view="panorama", box=(0, 0, 1000, 400), size=(1024, 408), denoise=0.6, grim=0.3,
+   mats=["sky"], grow=31, depth_cn=(0.0, 0.0), edges_cn=(0.0, 0.0),
+   # caps placed on the peaks of p01a-panorama-s4-panorama-wood-s1 (panel px), each a little right of its summit:
+   # blown east by the wind
+   ellipses=[(60, 30, 95, 42), (150, 68, 85, 30), (300, 122, 115, 30), (425, 180, 70, 22), (610, 158, 115, 32), (705, 204, 80, 22)],
+   ellipse_col=(200, 198, 192), ellipse_alpha=0.8,
+   pos=("(heavy grey clouds clinging to the mountain peaks, the summits hidden in cloud:1.4), long cloud banners "
+        "streaming to the right off the peaks in a strong wind, wind-torn mist, dark mountain slopes below the clouds, "
+        "cold grey sky"),
+   neg="clear peaks, sharp summits against the sky, blue sky, sun, sunset, birds, people, buildings, snowfield"),
  "eagle-clearing": dict(view="eagle", box=(260, 100, 900, 520), size=(1024, 672), denoise=0.8, grim=0.3,
    mats=["ground", "yard", "field", "garden", "lane", "wall", "thatch", "stone", "wood", "hedge"], grow=9,
    depth_cn=(0.7, 0.7), edges_cn=(0.6, 0.7),
@@ -44,11 +65,11 @@ REGIONS = {
 }
 
 def graph(r, crop, mask, depth, edges, seed):
-    return {
+    g = {
      "1": {"class_type": "CheckpointLoaderSimple", "inputs": {"ckpt_name": CKPT}},
      "2": {"class_type": "LoraLoader", "inputs": {"model": ["1", 0], "clip": ["1", 1], "lora_name": INK, "strength_model": 0.7, "strength_clip": 0.7}},
      "3": {"class_type": "LoraLoader", "inputs": {"model": ["2", 0], "clip": ["2", 1], "lora_name": GRIM, "strength_model": r["grim"], "strength_clip": r["grim"]}},
-     "27": {"class_type": "DifferentialDiffusion", "inputs": {"model": ["3", 0]}},
+     "27": {"class_type": "DifferentialDiffusion", "inputs": {"model": ["43", 0] if r.get("ref") else ["3", 0]}},
      "4": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 1], "text": STYLE + ", " + r["pos"]}},
      "5": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 1], "text": NEG + ", " + r["neg"]}},
      "10": {"class_type": "LoadImage", "inputs": {"image": crop}},
@@ -69,19 +90,44 @@ def graph(r, crop, mask, depth, edges, seed):
      "8": {"class_type": "VAEDecode", "inputs": {"samples": ["7", 0], "vae": ["1", 2]}},
      "9": {"class_type": "SaveImage", "inputs": {"images": ["8", 0], "filename_prefix": "wot_bregion"}},
     }
+    if r.get("ref"):   # a reference image through IP-Adapter (plus, SDXL vit-h): texture and palette from our own panels
+        w, wt, end = r.get("ref_w", (0.6, "linear", 0.8))
+        g.update({
+         "40": {"class_type": "CLIPVisionLoader", "inputs": {"clip_name": "CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors"}},
+         "41": {"class_type": "IPAdapterModelLoader", "inputs": {"ipadapter_file": "ip-adapter-plus_sdxl_vit-h.safetensors"}},
+         "42": {"class_type": "LoadImage", "inputs": {"image": REF}},
+         "43": {"class_type": "IPAdapterAdvanced", "inputs": {"model": ["3", 0], "ipadapter": ["41", 0], "image": ["42", 0], "clip_vision": ["40", 0],
+                "weight": w, "weight_type": wt, "combine_embeds": "concat", "start_at": 0.0, "end_at": end, "embeds_scaling": "V only"}},
+        })
+    return g
 
 name, base_p, bdir, out = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
 seeds = [int(x) for x in sys.argv[5:]] or [1, 2]
 r = REGIONS[name]; os.makedirs(out, exist_ok=True)
 base = Image.open(base_p).convert("RGB"); W, H = base.size; x0, y0, x1, y1 = r["box"]
+base0 = base   # the untouched picture: composites go onto it, not onto any painted guide
 gdir = lambda k: os.path.join(bdir, f"{r['view']}-{k}.png")
 mats = np.array(Image.open(gdir("mats")))
 sel = lambda ks: np.isin(mats, [NAMES.index(k) for k in ks])
 m = Image.fromarray((sel(r["mats"]) * 255).astype(np.uint8))
 m = m.filter(ImageFilter.MaxFilter(r["grow"])).filter(ImageFilter.GaussianBlur(8))
+if r.get("ellipses"):   # shapes placed by hand on the painted picture (when it drifted from the block-out): they are
+    # both the mask and a soft painted guide (e.g. cloud caps), at panel scale
+    el = Image.new("L", (W, H), 0); de = ImageDraw.Draw(el)
+    for cx, cy, rx, ry in r["ellipses"]: de.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=255)
+    guide = el.filter(ImageFilter.GaussianBlur(10))
+    paint = Image.new("RGB", (W, H), r["ellipse_col"])
+    base = Image.composite(paint, base, guide.point(lambda v: int(v * r["ellipse_alpha"])))
+    m = el.filter(ImageFilter.MaxFilter(r["grow"])).filter(ImageFilter.GaussianBlur(14))
+if r.get("band"):   # mask a band where two materials meet (a skyline): both grown, then intersected
+    A, B, gr = r["band"]
+    grow_ = lambda ks: Image.fromarray((sel(ks) * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(gr))
+    m = ImageChops.multiply(grow_(A), grow_(B)).filter(ImageFilter.GaussianBlur(14))
 full = (W, H) if not r.get("zoom") else r["size"]          # zoomed regions: guides and mask are at crop size already
 edge = Image.new("L", full, 0); bx = (x0, y0, x1, y1) if not r.get("zoom") else (0, 0) + r["size"]
-ImageDraw.Draw(edge).rectangle([bx[0] + 16, bx[1] + 16, bx[2] - 16, bx[3] - 16], fill=255)
+# fade 16 px inside each side of the box, except where the box meets the picture's own border (nothing to blend there)
+fw, fh = full; inset = lambda v, lo, hi, d: v + d if lo < v < hi else v + (-40 if d > 0 else 40)
+ImageDraw.Draw(edge).rectangle([inset(bx[0], 0, fw, 16), inset(bx[1], 0, fh, 16), inset(bx[2], 0, fw, -16), inset(bx[3], 0, fh, -16)], fill=255)
 m = ImageChops.multiply(m, edge.filter(ImageFilter.GaussianBlur(6)))          # fade before the crop edge
 fit = (lambda im: im.crop(r["box"]).resize(r["size"], Image.LANCZOS)) if not r.get("zoom") else (lambda im: im)
 crop = base.crop(r["box"]).resize(r["size"], Image.LANCZOS)
@@ -103,6 +149,7 @@ pm = m   # paste mask: by default the repaint mask; paste_grow pastes only the o
 if r.get("paste_grow"):
     pm = Image.fromarray((sel(r["mats"]) * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(r["paste_grow"])).filter(ImageFilter.GaussianBlur(4))
 mask_small = pm.resize((x1 - x0, y1 - y0), Image.LANCZOS) if r.get("zoom") else pm.crop(r["box"])
+REF = upload(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", r["ref"])) if r.get("ref") else None
 files = {}
 for tag, im in (("crop", crop), ("mask", fit(m.convert("RGB"))),
                 ("depth", fit(Image.open(gdir("depth")).convert("RGB"))), ("edges", fit(edges_im.convert("RGB")))):
@@ -122,7 +169,7 @@ for seed in seeds:
     if r.get("tone"):   # keep the new detail but the base's broad colour: no pale halo around the region
         orig = base.crop(r["box"]); b = lambda im: np.asarray(im.filter(ImageFilter.GaussianBlur(r["tone"])), np.float32)
         patch = Image.fromarray(np.clip(np.asarray(patch, np.float32) + b(orig) - b(patch), 0, 255).astype(np.uint8))
-    comp = base.copy(); comp.paste(patch, (x0, y0), mask_small)
+    comp = base0.copy(); comp.paste(patch, (x0, y0), mask_small)
     comp.save(os.path.join(out, f"{os.path.splitext(os.path.basename(base_p))[0]}-{name}-s{seed}.png"))
     print("saved %s (%.0fs)" % (os.path.basename(fn), time.time() - t0), flush=True)
     log.append(dict(region=name, seed=seed, base=os.path.basename(base_p), **{k: v for k, v in r.items() if k not in ("mats", "paint")}, paint=r.get("paint"),

@@ -1,0 +1,110 @@
+[
+ {
+  "file": "p01a-panorama-s1.png",
+  "shot": "panorama",
+  "seed": 1,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "depth": "panorama-depth.png",
+  "depth_cn": [
+   0.5,
+   0.5
+  ],
+  "edges": "panorama-edges.png",
+  "edges_cn": [
+   0.25,
+   0.35
+  ],
+  "init": "panorama-paint.png",
+  "denoise": 0.82,
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, vast wide panoramic landscape seen from high and far away, (a long range of high dark mountains on the left, their peaks lost in heavy grey cloud:1.3), streaks of snow on the highest slopes only, (in the middle wide bare rolling hills of pale ochre sand and dry brown grass:1.2), old terraces of a long-vanished sea shore, (on the right a dense tangled forest of leafless grey and brown trees stretching away to the horizon:1.2), a few dark pines, (a strong cold wind blowing from left to right:1.2), long streaming clouds, sand blowing off the hilltops in thin veils, early spring that feels like winter, a pale weak sun low on the right, crisp dark light, cold grey sky",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, people, animals, horse, birds, buildings, town, village, castle, road, path, river, lake, sea, ocean, water, beach, desert, cactus, palm trees, green leaves, green grass, summer, autumn colours, sunset, orange sky, volcano, snowfield, snowy ground, white ground, snow-covered hills, tree in the foreground"
+ },
+ {
+  "file": "p01a-panorama-s2.png",
+  "shot": "panorama",
+  "seed": 2,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "depth": "panorama-depth.png",
+  "depth_cn": [
+   0.5,
+   0.5
+  ],
+  "edges": "panorama-edges.png",
+  "edges_cn": [
+   0.25,
+   0.35
+  ],
+  "init": "panorama-paint.png",
+  "denoise": 0.82,
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, vast wide panoramic landscape seen from high and far away, (a long range of high dark mountains on the left, their peaks lost in heavy grey cloud:1.3), streaks of snow on the highest slopes only, (in the middle wide bare rolling hills of pale ochre sand and dry brown grass:1.2), old terraces of a long-vanished sea shore, (on the right a dense tangled forest of leafless grey and brown trees stretching away to the horizon:1.2), a few dark pines, (a strong cold wind blowing from left to right:1.2), long streaming clouds, sand blowing off the hilltops in thin veils, early spring that feels like winter, a pale weak sun low on the right, crisp dark light, cold grey sky",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, people, animals, horse, birds, buildings, town, village, castle, road, path, river, lake, sea, ocean, water, beach, desert, cactus, palm trees, green leaves, green grass, summer, autumn colours, sunset, orange sky, volcano, snowfield, snowy ground, white ground, snow-covered hills, tree in the foreground"
+ },
+ {
+  "file": "p01a-panorama-s3.png",
+  "shot": "panorama",
+  "seed": 3,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "depth": "panorama-depth.png",
+  "depth_cn": [
+   0.5,
+   0.5
+  ],
+  "edges": "panorama-edges.png",
+  "edges_cn": [
+   0.25,
+   0.35
+  ],
+  "init": "panorama-paint.png",
+  "denoise": 0.82,
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, vast wide panoramic landscape seen from high and far away, (a long range of high dark mountains on the left, their peaks lost in heavy grey cloud:1.3), streaks of snow on the highest slopes only, (in the middle wide bare rolling hills of pale ochre sand and dry brown grass:1.2), old terraces of a long-vanished sea shore, (on the right a dense tangled forest of leafless grey and brown trees stretching away to the horizon:1.2), a few dark pines, (a strong cold wind blowing from left to right:1.2), long streaming clouds, sand blowing off the hilltops in thin veils, early spring that feels like winter, a pale weak sun low on the right, crisp dark light, cold grey sky",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, people, animals, horse, birds, buildings, town, village, castle, road, path, river, lake, sea, ocean, water, beach, desert, cactus, palm trees, green leaves, green grass, summer, autumn colours, sunset, orange sky, volcano, snowfield, snowy ground, white ground, snow-covered hills, tree in the foreground"
+ },
+ {
+  "file": "p01a-panorama-s4.png",
+  "shot": "panorama",
+  "seed": 4,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "depth": "panorama-depth.png",
+  "depth_cn": [
+   0.5,
+   0.5
+  ],
+  "edges": "panorama-edges.png",
+  "edges_cn": [
+   0.25,
+   0.35
+  ],
+  "init": "panorama-paint.png",
+  "denoise": 0.82,
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, vast wide panoramic landscape seen from high and far away, (a long range of high dark mountains on the left, their peaks lost in heavy grey cloud:1.3), streaks of snow on the highest slopes only, (in the middle wide bare rolling hills of pale ochre sand and dry brown grass:1.2), old terraces of a long-vanished sea shore, (on the right a dense tangled forest of leafless grey and brown trees stretching away to the horizon:1.2), a few dark pines, (a strong cold wind blowing from left to right:1.2), long streaming clouds, sand blowing off the hilltops in thin veils, early spring that feels like winter, a pale weak sun low on the right, crisp dark light, cold grey sky",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, people, animals, horse, birds, buildings, town, village, castle, road, path, river, lake, sea, ocean, water, beach, desert, cactus, palm trees, green leaves, green grass, summer, autumn colours, sunset, orange sky, volcano, snowfield, snowy ground, white ground, snow-covered hills, tree in the foreground"
+ }
+]

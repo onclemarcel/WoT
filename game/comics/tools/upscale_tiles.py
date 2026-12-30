@@ -17,20 +17,26 @@ from render_blockout import CKPT, INK, GRIM, CN, STYLE, NEG, upload, post
 
 HOST = "http://127.0.0.1:8188"
 TILE, OVERLAP = 1024, 192
-# keep the prompt generic: at low denoise it only sets the texture; small nouns would be drawn big
-POS = ("top-down aerial view from directly above, a dense forest canopy of leafless grey treetops seen from above, a farm clearing with "
-       "bare brown fields and small thatched buildings, a dirt road, late winter, pale morning light, fine ink linework")
+# keep each prompt generic: at this denoise it only sets the texture; small nouns would be drawn big
+PROMPTS = {
+ "eagle": ("top-down aerial view from directly above, a dense forest canopy of leafless grey treetops seen from above, a farm "
+           "clearing with bare brown fields and small thatched buildings, a dirt road, late winter, pale morning light, "
+           "fine ink linework"),
+ "panorama": ("vast panoramic landscape seen from far away, dark mountains wrapped in grey cloud, rolling bare hills of pale "
+              "ochre sand, a dense forest of leafless grey and brown trees, stormy grey sky, cold wind, early spring, "
+              "fine ink linework"),
+}
 NEG_X = "people, animals, horse, sheep, giant, snow, blurry, smooth, plastic"
 # the travellers' zoomed repaint: its panel box and the paste mask (as repaint_blockout_region.py, region eagle-travellers)
 TRAV_BOX = (764, 495, 812, 525); TRAV_MATS = ["bela", "cart", "barrel", "rand", "tam", "wood", "shadow"]; TRAV_GROW = 11
 
 
-def graph(tile_name, seed, denoise, cn):
+def graph(tile_name, seed, denoise, cn, pos):
     return {
      "1": {"class_type": "CheckpointLoaderSimple", "inputs": {"ckpt_name": CKPT}},
      "2": {"class_type": "LoraLoader", "inputs": {"model": ["1", 0], "clip": ["1", 1], "lora_name": INK, "strength_model": 0.7, "strength_clip": 0.7}},
      "3": {"class_type": "LoraLoader", "inputs": {"model": ["2", 0], "clip": ["2", 1], "lora_name": GRIM, "strength_model": 0.3, "strength_clip": 0.3}},
-     "4": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 1], "text": STYLE + ", " + POS}},
+     "4": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 1], "text": STYLE + ", " + pos}},
      "5": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 1], "text": NEG + ", " + NEG_X}},
      "10": {"class_type": "LoadImage", "inputs": {"image": tile_name}},
      "12": {"class_type": "VAEEncode", "inputs": {"pixels": ["10", 0], "vae": ["1", 2]}},
@@ -78,6 +84,7 @@ ap.add_argument("--seed", type=int, default=1); ap.add_argument("--denoise", typ
 ap.add_argument("--cn", type=float, default=0.6, help="tile ControlNet strength")
 ap.add_argument("--cn-end", type=float, default=0.8, help="tile ControlNet end percent")
 ap.add_argument("--travellers", nargs=2, metavar=("ZOOM_PNG", "BLOCKOUT_DIR"))
+ap.add_argument("--prompt", default="eagle", choices=sorted(PROMPTS), help="tile prompt preset")
 ap.add_argument("--save-tiles", help="also save the tile pass alone (before any paste)")
 ap.add_argument("--tiles", help="reuse a saved tile pass instead of running it")
 a = ap.parse_args(); CN_END = a.cn_end
@@ -92,7 +99,7 @@ else:
     for y in starts(H):
         for x in starts(W):
             big.crop((x, y, x + TILE, y + TILE)).save(tmp)
-            out = run(graph(upload(tmp), a.seed, a.denoise, a.cn))
+            out = run(graph(upload(tmp), a.seed, a.denoise, a.cn, PROMPTS[a.prompt]))
             wgt = feather(TILE, TILE, OVERLAP / 2)
             acc[y:y + TILE, x:x + TILE] += np.asarray(out, float) * wgt; wsum[y:y + TILE, x:x + TILE] += wgt
             print("tile %d,%d (%.0fs)" % (x, y, time.time() - t0), flush=True)
@@ -117,7 +124,7 @@ if a.travellers:   # re-paste the travellers from their 21x repaint, now at 2x: 
 
 res.save(a.out)
 json.dump(dict(panel=os.path.basename(a.panel), scale=2, tile=TILE, overlap=OVERLAP, seed=a.seed, denoise=a.denoise,
-               tile_cn=a.cn, tile_cn_end=a.cn_end, ckpt=CKPT, loras={"ink": 0.7, "grim": 0.3}, positive=STYLE + ", " + POS, negative=NEG + ", " + NEG_X,
+               tile_cn=a.cn, tile_cn_end=a.cn_end, ckpt=CKPT, loras={"ink": 0.7, "grim": 0.3}, positive=STYLE + ", " + PROMPTS[a.prompt], negative=NEG + ", " + NEG_X,
                travellers=a.travellers),
           open(os.path.splitext(a.out)[0] + "-settings.json", "w"), indent=1)
 print("saved", a.out, "%dx%d" % (W, H))

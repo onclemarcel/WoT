@@ -42,6 +42,18 @@ Setup: ComfyUI Desktop on an RTX 3060 6 GB. Models: RealVisXL 5.0 Lightning (7 s
 | 25 | 2026-12-30 | Block-out in Blender | `blockout.Scene.to_obj`, `al_thor_farm.py obj`, `blender/blockout_to_blend.py` | the scene | `../locations/al-thor-farm/blockout/cameras.json` | `../locations/al-thor-farm/blockout/al-thor-farm.blend` | 17 editable objects, both cameras; depth matches the numpy render (mean diff 2/255), zoomed window pixel-exact; 14 s for import, save and four renders |
 | 26 | 2026-12-30 | 2x upscale of the eagle panel (2688 x 1536) | `upscale_tiles.py` | `p01b-eagle-best.png` + the travellers' 21x repaint | `p01b-eagle-best-2x-settings.json` | `p01b-eagle-best-2x.png` (**kept**) | Lanczos, then six 1024 px tiles (overlap 192) with the tile ControlNet. Denoise 0.35 and 0.55 (guide 0.6 to the end) added nothing; 0.6 with a weaker or shorter guide redrew the view side-on. 0.6 / guide 0.6 to 0.8: crisp crowns and branches, no seams, layout kept, the field rings gone. The travellers re-pasted from their zoom: solid objects only, their shadows darkening the new road |
 
+## Panel 1: the panorama, the wind's path (Dec 30 storyboard)
+
+| # | Date | Goal | Script | Inputs | Settings | Best output | Verdict |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 27 | 2026-12-30 | Prompt only, 1536 x 640 | `render_blockout.py panorama -` | the text | (overwritten by #30) | | Handsome but mountains everywhere, the "sand hills" became snowfields, no forest |
+| 28 | 2026-12-30 | Block-out: bands parallel to the range, seen from the south | `scenes/westwood_panorama.py` | the text; the maps in `books_local_only/pics` (positions only) | the scene script | `../locations/westwood-panorama/blockout/` (**kept**) | Five layouts until the order read left to right: range wall, Sand Hills, Westwood |
+| 29 | 2026-12-30 | Render from depth + edges | `render_blockout.py panorama` | #28 | | | Colour and layout right; the forest, flat in the depth map, drawn as more plain or dark hills |
+| 30 | 2026-12-30 | img2img from a rough colour painting (`panorama-paint.png`, denoise 0.82); camera lowered near the forest; thinned crown outlines | same, seeds 1–4 | #28 | `settings-p01a-panorama.json` | `p01a-panorama-s4.png` (**kept**) | Range, hills and a forest edge; still pine-dotted hills on the right; peaks clear |
+| 31 | 2026-12-30 | Westwood region: forest prompt; then no edges; then the eagle panel's canopy through IP-Adapter (style transfer 0.7) | `repaint_blockout_region.py panorama-wood` | #30 + `ref-westwood-canopy.png` | `panorama-region/settings-panorama-wood.json` | `panorama-region/...-panorama-wood-s1.png` (**kept**) | Burnt rows of trunks, then pines, then a dense bare forest of rounded crowns: s1 |
+| 32 | 2026-12-30 | Cloud caps: a band mask from the block-out missed the painted peaks; caps placed by hand as painted ellipses, no ControlNet, denoise 0.6 | `panorama-peaks` | #31 | `panorama-region/settings-panorama-peaks.json` | `p01a-panorama-best.png` (**kept**) | s2: the range wrapped in wind-torn cloud |
+| 33 | 2026-12-30 | 2x upscale | `upscale_tiles.py --prompt panorama` | #32 | `p01a-panorama-best-2x-settings.json` | `p01a-panorama-best-2x.png` (**kept**) | 3072 x 1280, eight tiles; the clouds sit better on the peaks |
+
 ## Lessons
 
 - SDXL mixes attributes between two people in one prompt: generate the layout first, then repaint each person in his own crop.
@@ -64,3 +76,7 @@ Setup: ComfyUI Desktop on an RTX 3060 6 GB. Models: RealVisXL 5.0 Lightning (7 s
 - Paste a zoomed repaint with a mask tight to the objects and their shadows, or the repainted ground leaves a halo.
 - Tiled upscale with the union ControlNet in "tile" mode: below denoise 0.6 Cheyenne adds no detail; the tile guide must stay strong (0.6, to 80% of the steps) or a view from above turns into a side-on landscape. Keep the tile prompt generic.
 - After any pass that changes the ground, re-paste small objects from their zoomed repaint without their old ground, and darken their shadows on the new one.
+- A prompt alone cannot place things left, middle and right: block out the layout, even for a landscape.
+- A far forest is flat in a depth map and comes out as sand or hills: start from a rough colour painting (img2img), and give the region a reference of the forest's texture through IP-Adapter (style transfer). In this ink style, "forest" alone is drawn as dark pines.
+- Crown outlines only help where crowns are several pixels wide; at grazing angles, thin them in screen space or they fill the edge map solid.
+- Once the painting drifts from the block-out, block-out masks miss: place masks by hand on the painted picture (ellipses), and paint the guide (cloud caps) into them.

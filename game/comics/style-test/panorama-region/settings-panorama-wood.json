@@ -1,0 +1,166 @@
+[
+ {
+  "region": "panorama-wood",
+  "seed": 1,
+  "base": "p01a-panorama-s4.png",
+  "view": "panorama",
+  "box": [
+   700,
+   150,
+   1536,
+   640
+  ],
+  "size": [
+   1024,
+   600
+  ],
+  "denoise": 0.9,
+  "grim": 0.3,
+  "grow": 25,
+  "depth_cn": [
+   0.3,
+   0.4
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ref": "locations/westwood-panorama/ref-westwood-canopy.png",
+  "ref_w": [
+   0.7,
+   "style transfer",
+   1.0
+  ],
+  "pos": "seen from far away and above, (an endless sea of densely packed bare treetops covering rolling land:1.4), a vast tangled forest of leafless grey and brown trees, the canopy like grey-brown fur, a few dark pines, mist between the ridges, stretching to the horizon, early spring that feels like winter, pale weak light",
+  "neg": "hills of sand, desert, bare hillside, burnt forest, dead trees in rows, single trees, tree trunks, snow, green leaves, autumn colours, people, animals, buildings, road, river, giant tree",
+  "paint": null,
+  "mats": [
+   "crown"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from far away and above, (an endless sea of densely packed bare treetops covering rolling land:1.4), a vast tangled forest of leafless grey and brown trees, the canopy like grey-brown fur, a few dark pines, mist between the ridges, stretching to the horizon, early spring that feels like winter, pale weak light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, hills of sand, desert, bare hillside, burnt forest, dead trees in rows, single trees, tree trunks, snow, green leaves, autumn colours, people, animals, buildings, road, river, giant tree"
+ },
+ {
+  "region": "panorama-wood",
+  "seed": 2,
+  "base": "p01a-panorama-s4.png",
+  "view": "panorama",
+  "box": [
+   700,
+   150,
+   1536,
+   640
+  ],
+  "size": [
+   1024,
+   600
+  ],
+  "denoise": 0.9,
+  "grim": 0.3,
+  "grow": 25,
+  "depth_cn": [
+   0.3,
+   0.4
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ref": "locations/westwood-panorama/ref-westwood-canopy.png",
+  "ref_w": [
+   0.7,
+   "style transfer",
+   1.0
+  ],
+  "pos": "seen from far away and above, (an endless sea of densely packed bare treetops covering rolling land:1.4), a vast tangled forest of leafless grey and brown trees, the canopy like grey-brown fur, a few dark pines, mist between the ridges, stretching to the horizon, early spring that feels like winter, pale weak light",
+  "neg": "hills of sand, desert, bare hillside, burnt forest, dead trees in rows, single trees, tree trunks, snow, green leaves, autumn colours, people, animals, buildings, road, river, giant tree",
+  "paint": null,
+  "mats": [
+   "crown"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from far away and above, (an endless sea of densely packed bare treetops covering rolling land:1.4), a vast tangled forest of leafless grey and brown trees, the canopy like grey-brown fur, a few dark pines, mist between the ridges, stretching to the horizon, early spring that feels like winter, pale weak light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, hills of sand, desert, bare hillside, burnt forest, dead trees in rows, single trees, tree trunks, snow, green leaves, autumn colours, people, animals, buildings, road, river, giant tree"
+ },
+ {
+  "region": "panorama-wood",
+  "seed": 3,
+  "base": "p01a-panorama-s4.png",
+  "view": "panorama",
+  "box": [
+   700,
+   150,
+   1536,
+   640
+  ],
+  "size": [
+   1024,
+   600
+  ],
+  "denoise": 0.9,
+  "grim": 0.3,
+  "grow": 25,
+  "depth_cn": [
+   0.3,
+   0.4
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ref": "locations/westwood-panorama/ref-westwood-canopy.png",
+  "ref_w": [
+   0.7,
+   "style transfer",
+   1.0
+  ],
+  "pos": "seen from far away and above, (an endless sea of densely packed bare treetops covering rolling land:1.4), a vast tangled forest of leafless grey and brown trees, the canopy like grey-brown fur, a few dark pines, mist between the ridges, stretching to the horizon, early spring that feels like winter, pale weak light",
+  "neg": "hills of sand, desert, bare hillside, burnt forest, dead trees in rows, single trees, tree trunks, snow, green leaves, autumn colours, people, animals, buildings, road, river, giant tree",
+  "paint": null,
+  "mats": [
+   "crown"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from far away and above, (an endless sea of densely packed bare treetops covering rolling land:1.4), a vast tangled forest of leafless grey and brown trees, the canopy like grey-brown fur, a few dark pines, mist between the ridges, stretching to the horizon, early spring that feels like winter, pale weak light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, hills of sand, desert, bare hillside, burnt forest, dead trees in rows, single trees, tree trunks, snow, green leaves, autumn colours, people, animals, buildings, road, river, giant tree"
+ },
+ {
+  "region": "panorama-wood",
+  "seed": 4,
+  "base": "p01a-panorama-s4.png",
+  "view": "panorama",
+  "box": [
+   700,
+   150,
+   1536,
+   640
+  ],
+  "size": [
+   1024,
+   600
+  ],
+  "denoise": 0.9,
+  "grim": 0.3,
+  "grow": 25,
+  "depth_cn": [
+   0.3,
+   0.4
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ref": "locations/westwood-panorama/ref-westwood-canopy.png",
+  "ref_w": [
+   0.7,
+   "style transfer",
+   1.0
+  ],
+  "pos": "seen from far away and above, (an endless sea of densely packed bare treetops covering rolling land:1.4), a vast tangled forest of leafless grey and brown trees, the canopy like grey-brown fur, a few dark pines, mist between the ridges, stretching to the horizon, early spring that feels like winter, pale weak light",
+  "neg": "hills of sand, desert, bare hillside, burnt forest, dead trees in rows, single trees, tree trunks, snow, green leaves, autumn colours, people, animals, buildings, road, river, giant tree",
+  "paint": null,
+  "mats": [
+   "crown"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from far away and above, (an endless sea of densely packed bare treetops covering rolling land:1.4), a vast tangled forest of leafless grey and brown trees, the canopy like grey-brown fur, a few dark pines, mist between the ridges, stretching to the horizon, early spring that feels like winter, pale weak light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, hills of sand, desert, bare hillside, burnt forest, dead trees in rows, single trees, tree trunks, snow, green leaves, autumn colours, people, animals, buildings, road, river, giant tree"
+ }
+]

@@ -1,4 +1,5 @@
 """Render a panel from a block-out: depth + edges from tools/scenes/*.py through the union ControlNet, Cheyenne + c-mix.
+A shot without depth/edges is rendered from its prompt alone (blockout_dir is then ignored: pass "-").
 Usage: python render_blockout.py <shot> <blockout_dir> <out_dir> [seed ...]   (shots are listed in SHOTS)"""
 import json, sys, os, time, uuid, urllib.request, urllib.parse
 
@@ -11,6 +12,21 @@ NEG = ("text, letters, watermark, signature, logo, cartoon, anime, manga, chibi,
        "oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, "
        "horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground")
 SHOTS = {
+ # panel 1, the cold open: the wind's path from the Mountains of Mist (west, left) over the Sand Hills to the Westwood
+ # (east, right); Ch. 1, first paragraph. Prompt only.
+ "panorama": dict(prefix="p01a-panorama", w=1536, h=640, grim=0.3,
+   depth="panorama-depth.png", edges="panorama-edges.png", depth_cn=(0.5, 0.5), edges_cn=(0.25, 0.35),
+   init="panorama-paint.png", denoise=0.82,
+   pos=("vast wide panoramic landscape seen from high and far away, (a long range of high dark mountains on the left, their "
+        "peaks lost in heavy grey cloud:1.3), streaks of snow on the highest slopes only, (in the middle wide bare rolling hills "
+        "of pale ochre sand and dry brown grass:1.2), old terraces of a long-vanished sea shore, (on the right a dense tangled "
+        "forest of leafless grey and brown trees stretching away to the horizon:1.2), a few dark pines, (a strong cold wind "
+        "blowing from left to right:1.2), long streaming clouds, sand blowing off the hilltops in thin veils, early spring "
+        "that feels like winter, a pale weak sun low on the right, crisp dark light, cold grey sky"),
+   neg=("text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, "
+        "people, animals, horse, birds, buildings, town, village, castle, road, path, river, lake, sea, ocean, water, beach, "
+        "desert, cactus, palm trees, green leaves, green grass, summer, autumn colours, sunset, orange sky, volcano, "
+        "snowfield, snowy ground, white ground, snow-covered hills, tree in the foreground")),
  "eagle": dict(prefix="p01b-eagle", w=1344, h=768, depth="eagle-depth.png", edges="eagle-edges.png",
    depth_cn=(0.6, 0.6), edges_cn=(0.45, 0.55),
    pos=("aerial view from high above, bird's eye view, (a vast dense forest of countless leafless grey treetops covering the land:1.3), "
@@ -34,37 +50,48 @@ def post(data):
     try: return json.load(urllib.request.urlopen(req))
     except urllib.error.HTTPError as e: sys.exit("rejected: " + e.read().decode()[:2000])
 
-def graph(sh, depth, edges, seed):
-    return {
+def graph(sh, depth, edges, seed, init=None):
+    g = {
      "1": {"class_type": "CheckpointLoaderSimple", "inputs": {"ckpt_name": CKPT}},
      "2": {"class_type": "LoraLoader", "inputs": {"model": ["1", 0], "clip": ["1", 1], "lora_name": INK, "strength_model": 0.7, "strength_clip": 0.7}},
      "3": {"class_type": "LoraLoader", "inputs": {"model": ["2", 0], "clip": ["2", 1], "lora_name": GRIM, "strength_model": sh.get("grim", 0.5), "strength_clip": sh.get("grim", 0.5)}},
      "4": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 1], "text": STYLE + ", " + sh["pos"]}},
-     "5": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 1], "text": NEG}},
-     "10": {"class_type": "LoadImage", "inputs": {"image": depth}},
-     "11": {"class_type": "LoadImage", "inputs": {"image": edges}},
-     "12": {"class_type": "ControlNetLoader", "inputs": {"control_net_name": CN}},
-     "13": {"class_type": "SetUnionControlNetType", "inputs": {"control_net": ["12", 0], "type": "depth"}},
-     "14": {"class_type": "SetUnionControlNetType", "inputs": {"control_net": ["12", 0], "type": "canny/lineart/anime_lineart/mlsd"}},
-     "15": {"class_type": "ControlNetApplyAdvanced", "inputs": {"positive": ["4", 0], "negative": ["5", 0], "control_net": ["13", 0],
-            "image": ["10", 0], "strength": sh["depth_cn"][0], "start_percent": 0.0, "end_percent": sh["depth_cn"][1], "vae": ["1", 2]}},
-     "16": {"class_type": "ControlNetApplyAdvanced", "inputs": {"positive": ["15", 0], "negative": ["15", 1], "control_net": ["14", 0],
-            "image": ["11", 0], "strength": sh["edges_cn"][0], "start_percent": 0.0, "end_percent": sh["edges_cn"][1], "vae": ["1", 2]}},
+     "5": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 1], "text": sh.get("neg", NEG)}},
      "6": {"class_type": "EmptyLatentImage", "inputs": {"width": sh["w"], "height": sh["h"], "batch_size": 1}},
-     "7": {"class_type": "KSampler", "inputs": {"model": ["3", 0], "positive": ["16", 0], "negative": ["16", 1], "latent_image": ["6", 0],
+     "7": {"class_type": "KSampler", "inputs": {"model": ["3", 0], "positive": ["4", 0], "negative": ["5", 0], "latent_image": ["6", 0],
            "seed": seed, "steps": 28, "cfg": 5.5, "sampler_name": "dpmpp_2m", "scheduler": "karras", "denoise": 1.0}},
      "8": {"class_type": "VAEDecode", "inputs": {"samples": ["7", 0], "vae": ["1", 2]}},
      "9": {"class_type": "SaveImage", "inputs": {"images": ["8", 0], "filename_prefix": "wot_blockout"}},
     }
+    if sh.get("init"):   # start from a rough colour painting instead of noise
+        g["30"] = {"class_type": "LoadImage", "inputs": {"image": init}}
+        g["31"] = {"class_type": "VAEEncode", "inputs": {"pixels": ["30", 0], "vae": ["1", 2]}}
+        g["7"]["inputs"]["latent_image"] = ["31", 0]; g["7"]["inputs"]["denoise"] = sh["denoise"]; del g["6"]
+    if depth:   # guided by the block-out: depth, then edges, chained ControlNets
+        g.update({
+         "10": {"class_type": "LoadImage", "inputs": {"image": depth}},
+         "11": {"class_type": "LoadImage", "inputs": {"image": edges}},
+         "12": {"class_type": "ControlNetLoader", "inputs": {"control_net_name": CN}},
+         "13": {"class_type": "SetUnionControlNetType", "inputs": {"control_net": ["12", 0], "type": "depth"}},
+         "14": {"class_type": "SetUnionControlNetType", "inputs": {"control_net": ["12", 0], "type": "canny/lineart/anime_lineart/mlsd"}},
+         "15": {"class_type": "ControlNetApplyAdvanced", "inputs": {"positive": ["4", 0], "negative": ["5", 0], "control_net": ["13", 0],
+                "image": ["10", 0], "strength": sh["depth_cn"][0], "start_percent": 0.0, "end_percent": sh["depth_cn"][1], "vae": ["1", 2]}},
+         "16": {"class_type": "ControlNetApplyAdvanced", "inputs": {"positive": ["15", 0], "negative": ["15", 1], "control_net": ["14", 0],
+                "image": ["11", 0], "strength": sh["edges_cn"][0], "start_percent": 0.0, "end_percent": sh["edges_cn"][1], "vae": ["1", 2]}},
+        })
+        g["7"]["inputs"]["positive"] = ["16", 0]; g["7"]["inputs"]["negative"] = ["16", 1]
+    return g
 
 def main():
     shot, bdir, out = sys.argv[1], sys.argv[2], sys.argv[3]
     seeds = [int(x) for x in sys.argv[4:]] or [5555, 1001]
     sh = SHOTS[shot]; os.makedirs(out, exist_ok=True)
-    d, e = upload(os.path.join(bdir, sh["depth"])), upload(os.path.join(bdir, sh["edges"]))
+    d = e = None
+    if sh.get("depth"): d, e = upload(os.path.join(bdir, sh["depth"])), upload(os.path.join(bdir, sh["edges"]))
+    ini = upload(os.path.join(bdir, sh["init"])) if sh.get("init") else None
     client = str(uuid.uuid4()); jobs = []
     for seed in seeds:
-        jobs.append((post({"prompt": graph(sh, d, e, seed), "client_id": client})["prompt_id"], seed))
+        jobs.append((post({"prompt": graph(sh, d, e, seed, ini), "client_id": client})["prompt_id"], seed))
     t0 = time.time(); log = []
     for pid, seed in jobs:
         while True:
@@ -78,8 +105,8 @@ def main():
         open(os.path.join(out, fn), "wb").write(urllib.request.urlopen(HOST + "/view?" + q).read())
         print("saved %s (%.0fs)" % (fn, time.time() - t0), flush=True)
         log.append(dict(file=fn, shot=shot, seed=seed, checkpoint=CKPT, steps=28, cfg=5.5, sampler="dpmpp_2m karras",
-                        loras={"ink": 0.7, "grim": sh.get("grim", 0.5)}, depth=sh["depth"], depth_cn=sh["depth_cn"], edges=sh["edges"],
-                        edges_cn=sh["edges_cn"], positive=STYLE + ", " + sh["pos"], negative=NEG))
+                        loras={"ink": 0.7, "grim": sh.get("grim", 0.5)}, depth=sh.get("depth"), depth_cn=sh.get("depth_cn"), edges=sh.get("edges"),
+                        edges_cn=sh.get("edges_cn"), init=sh.get("init"), denoise=sh.get("denoise", 1.0), positive=STYLE + ", " + sh["pos"], negative=sh.get("neg", NEG)))
     json.dump(log, open(os.path.join(out, f"settings-{sh['prefix']}.json"), "w"), indent=1)
     print("done")
 
