@@ -1,0 +1,138 @@
+[
+ {
+  "file": "tam-body-s11.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "tam",
+  "sheet": "body",
+  "seed": 11,
+  "size": "1536x640",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character reference sheet, the same man shown three times side by side, full body, front view, three-quarter view, side view, standing in a neutral pose, plain pale parchment background, a stocky middle-aged farmer of about fifty, thick chest, broad shoulders, broad square face, sun-roughened lined cheeks, (short grizzled gray hair with a sprinkling of black:1.2), clean-shaven, calm steady expression, undyed linen shirt, dark brown wool coat, brown wool cloak, breeches, worn boots, a broad-bladed spear used as a walking staff",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, long hair, long beard, hood up, armor, wizard, frail old man, tall, sword"
+ },
+ {
+  "file": "tam-body-s22.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "tam",
+  "sheet": "body",
+  "seed": 22,
+  "size": "1536x640",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character reference sheet, the same man shown three times side by side, full body, front view, three-quarter view, side view, standing in a neutral pose, plain pale parchment background, a stocky middle-aged farmer of about fifty, thick chest, broad shoulders, broad square face, sun-roughened lined cheeks, (short grizzled gray hair with a sprinkling of black:1.2), clean-shaven, calm steady expression, undyed linen shirt, dark brown wool coat, brown wool cloak, breeches, worn boots, a broad-bladed spear used as a walking staff",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, long hair, long beard, hood up, armor, wizard, frail old man, tall, sword"
+ },
+ {
+  "file": "tam-body-s33.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "tam",
+  "sheet": "body",
+  "seed": 33,
+  "size": "1536x640",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character reference sheet, the same man shown three times side by side, full body, front view, three-quarter view, side view, standing in a neutral pose, plain pale parchment background, a stocky middle-aged farmer of about fifty, thick chest, broad shoulders, broad square face, sun-roughened lined cheeks, (short grizzled gray hair with a sprinkling of black:1.2), clean-shaven, calm steady expression, undyed linen shirt, dark brown wool coat, brown wool cloak, breeches, worn boots, a broad-bladed spear used as a walking staff",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, long hair, long beard, hood up, armor, wizard, frail old man, tall, sword"
+ },
+ {
+  "file": "tam-body-s44.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "tam",
+  "sheet": "body",
+  "seed": 44,
+  "size": "1536x640",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character reference sheet, the same man shown three times side by side, full body, front view, three-quarter view, side view, standing in a neutral pose, plain pale parchment background, a stocky middle-aged farmer of about fifty, thick chest, broad shoulders, broad square face, sun-roughened lined cheeks, (short grizzled gray hair with a sprinkling of black:1.2), clean-shaven, calm steady expression, undyed linen shirt, dark brown wool coat, brown wool cloak, breeches, worn boots, a broad-bladed spear used as a walking staff",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, long hair, long beard, hood up, armor, wizard, frail old man, tall, sword"
+ },
+ {
+  "file": "tam-head-s11.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "tam",
+  "sheet": "head",
+  "seed": 11,
+  "size": "1344x768",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character portrait study sheet, head and shoulders of the same man shown three times, front view, three-quarter view, profile view, plain pale parchment background, a stocky middle-aged farmer of about fifty, thick chest, broad shoulders, broad square face, sun-roughened lined cheeks, (short grizzled gray hair with a sprinkling of black:1.2), clean-shaven, calm steady expression, undyed linen shirt, dark brown wool coat, brown wool cloak, breeches, worn boots, a broad-bladed spear used as a walking staff",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, long hair, long beard, hood up, armor, wizard, frail old man, tall, sword"
+ },
+ {
+  "file": "tam-head-s22.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "tam",
+  "sheet": "head",
+  "seed": 22,
+  "size": "1344x768",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character portrait study sheet, head and shoulders of the same man shown three times, front view, three-quarter view, profile view, plain pale parchment background, a stocky middle-aged farmer of about fifty, thick chest, broad shoulders, broad square face, sun-roughened lined cheeks, (short grizzled gray hair with a sprinkling of black:1.2), clean-shaven, calm steady expression, undyed linen shirt, dark brown wool coat, brown wool cloak, breeches, worn boots, a broad-bladed spear used as a walking staff",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, long hair, long beard, hood up, armor, wizard, frail old man, tall, sword"
+ },
+ {
+  "file": "tam-head-s33.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "tam",
+  "sheet": "head",
+  "seed": 33,
+  "size": "1344x768",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character portrait study sheet, head and shoulders of the same man shown three times, front view, three-quarter view, profile view, plain pale parchment background, a stocky middle-aged farmer of about fifty, thick chest, broad shoulders, broad square face, sun-roughened lined cheeks, (short grizzled gray hair with a sprinkling of black:1.2), clean-shaven, calm steady expression, undyed linen shirt, dark brown wool coat, brown wool cloak, breeches, worn boots, a broad-bladed spear used as a walking staff",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, long hair, long beard, hood up, armor, wizard, frail old man, tall, sword"
+ },
+ {
+  "file": "tam-head-s44.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "tam",
+  "sheet": "head",
+  "seed": 44,
+  "size": "1344x768",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character portrait study sheet, head and shoulders of the same man shown three times, front view, three-quarter view, profile view, plain pale parchment background, a stocky middle-aged farmer of about fifty, thick chest, broad shoulders, broad square face, sun-roughened lined cheeks, (short grizzled gray hair with a sprinkling of black:1.2), clean-shaven, calm steady expression, undyed linen shirt, dark brown wool coat, brown wool cloak, breeches, worn boots, a broad-bladed spear used as a walking staff",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, long hair, long beard, hood up, armor, wizard, frail old man, tall, sword"
+ }
+]

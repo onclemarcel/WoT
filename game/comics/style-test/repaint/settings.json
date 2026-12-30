@@ -1,0 +1,162 @@
+[
+ {
+  "file": "rand-d65-s1.png",
+  "figure": "rand",
+  "denoise": 0.65,
+  "seed": 1,
+  "ipa_body": 0.5,
+  "ipa_face": 0.75,
+  "refs": [
+   "rand/ref/rand-body.png",
+   "rand/ref/rand-face.png"
+  ],
+  "box": [
+   110,
+   205,
+   450,
+   702
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a tall young man walking on a muddy forest road beside a brown horse, holding the reins, three-quarter view, a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, earth-brown wool hooded cloak blown back by the wind, hood down, gray-green wool tunic belted at the waist, laced undyed linen shirt, quiver of arrows at the hip, holding a plain wooden longbow, misty bare winter forest",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, rider, horseback, sword, trench coat, collared shirt, lapels, buttons, trousers, jacket, robin hood, bright green, old man, gray hair, white hair, beard, stubble, mustache, mature face, wrinkles, hood up, staff, walking stick, red clothing, maroon, ginger, bright orange hair, bulky, muscular"
+ },
+ {
+  "file": "rand-d65-s2.png",
+  "figure": "rand",
+  "denoise": 0.65,
+  "seed": 2,
+  "ipa_body": 0.5,
+  "ipa_face": 0.75,
+  "refs": [
+   "rand/ref/rand-body.png",
+   "rand/ref/rand-face.png"
+  ],
+  "box": [
+   110,
+   205,
+   450,
+   702
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a tall young man walking on a muddy forest road beside a brown horse, holding the reins, three-quarter view, a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, earth-brown wool hooded cloak blown back by the wind, hood down, gray-green wool tunic belted at the waist, laced undyed linen shirt, quiver of arrows at the hip, holding a plain wooden longbow, misty bare winter forest",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, rider, horseback, sword, trench coat, collared shirt, lapels, buttons, trousers, jacket, robin hood, bright green, old man, gray hair, white hair, beard, stubble, mustache, mature face, wrinkles, hood up, staff, walking stick, red clothing, maroon, ginger, bright orange hair, bulky, muscular"
+ },
+ {
+  "file": "rand-d80-s1.png",
+  "figure": "rand",
+  "denoise": 0.8,
+  "seed": 1,
+  "ipa_body": 0.5,
+  "ipa_face": 0.75,
+  "refs": [
+   "rand/ref/rand-body.png",
+   "rand/ref/rand-face.png"
+  ],
+  "box": [
+   110,
+   205,
+   450,
+   702
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a tall young man walking on a muddy forest road beside a brown horse, holding the reins, three-quarter view, a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, earth-brown wool hooded cloak blown back by the wind, hood down, gray-green wool tunic belted at the waist, laced undyed linen shirt, quiver of arrows at the hip, holding a plain wooden longbow, misty bare winter forest",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, rider, horseback, sword, trench coat, collared shirt, lapels, buttons, trousers, jacket, robin hood, bright green, old man, gray hair, white hair, beard, stubble, mustache, mature face, wrinkles, hood up, staff, walking stick, red clothing, maroon, ginger, bright orange hair, bulky, muscular"
+ },
+ {
+  "file": "rand-d80-s2.png",
+  "figure": "rand",
+  "denoise": 0.8,
+  "seed": 2,
+  "ipa_body": 0.5,
+  "ipa_face": 0.75,
+  "refs": [
+   "rand/ref/rand-body.png",
+   "rand/ref/rand-face.png"
+  ],
+  "box": [
+   110,
+   205,
+   450,
+   702
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a tall young man walking on a muddy forest road beside a brown horse, holding the reins, three-quarter view, a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, earth-brown wool hooded cloak blown back by the wind, hood down, gray-green wool tunic belted at the waist, laced undyed linen shirt, quiver of arrows at the hip, holding a plain wooden longbow, misty bare winter forest",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, rider, horseback, sword, trench coat, collared shirt, lapels, buttons, trousers, jacket, robin hood, bright green, old man, gray hair, white hair, beard, stubble, mustache, mature face, wrinkles, hood up, staff, walking stick, red clothing, maroon, ginger, bright orange hair, bulky, muscular"
+ },
+ {
+  "file": "tam-d65-s1.png",
+  "figure": "tam",
+  "denoise": 0.65,
+  "seed": 1,
+  "ipa_body": 0.5,
+  "ipa_face": 0.75,
+  "refs": [
+   "tam/ref/tam-body.png",
+   "tam/ref/tam-face.png"
+  ],
+  "box": [
+   470,
+   225,
+   730,
+   605
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a stocky middle-aged man walking behind a brown horse on a forest road, three-quarter view, a stocky middle-aged farmer of about fifty, thick chest, broad shoulders, upright soldier's bearing, straight back, broad square face, sun-roughened lined cheeks, (short grizzled gray hair with a sprinkling of black:1.2), short gray stubble, calm steady expression, brown wool cloak flapping in the wind, hood down, dark brown wool tunic, laced linen shirt, holding a tall wooden spear with a broad iron head upright as a walking staff, misty bare winter forest",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, rider, horseback, sword, trench coat, collared shirt, lapels, buttons, trousers, jacket, robin hood, bright green, hood up, hooded, young man, woman, long hair, long beard, wizard, frail old man, fat, sickle, scythe, knife, axe"
+ },
+ {
+  "file": "tam-d65-s2.png",
+  "figure": "tam",
+  "denoise": 0.65,
+  "seed": 2,
+  "ipa_body": 0.5,
+  "ipa_face": 0.75,
+  "refs": [
+   "tam/ref/tam-body.png",
+   "tam/ref/tam-face.png"
+  ],
+  "box": [
+   470,
+   225,
+   730,
+   605
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a stocky middle-aged man walking behind a brown horse on a forest road, three-quarter view, a stocky middle-aged farmer of about fifty, thick chest, broad shoulders, upright soldier's bearing, straight back, broad square face, sun-roughened lined cheeks, (short grizzled gray hair with a sprinkling of black:1.2), short gray stubble, calm steady expression, brown wool cloak flapping in the wind, hood down, dark brown wool tunic, laced linen shirt, holding a tall wooden spear with a broad iron head upright as a walking staff, misty bare winter forest",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, rider, horseback, sword, trench coat, collared shirt, lapels, buttons, trousers, jacket, robin hood, bright green, hood up, hooded, young man, woman, long hair, long beard, wizard, frail old man, fat, sickle, scythe, knife, axe"
+ },
+ {
+  "file": "tam-d80-s1.png",
+  "figure": "tam",
+  "denoise": 0.8,
+  "seed": 1,
+  "ipa_body": 0.5,
+  "ipa_face": 0.75,
+  "refs": [
+   "tam/ref/tam-body.png",
+   "tam/ref/tam-face.png"
+  ],
+  "box": [
+   470,
+   225,
+   730,
+   605
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a stocky middle-aged man walking behind a brown horse on a forest road, three-quarter view, a stocky middle-aged farmer of about fifty, thick chest, broad shoulders, upright soldier's bearing, straight back, broad square face, sun-roughened lined cheeks, (short grizzled gray hair with a sprinkling of black:1.2), short gray stubble, calm steady expression, brown wool cloak flapping in the wind, hood down, dark brown wool tunic, laced linen shirt, holding a tall wooden spear with a broad iron head upright as a walking staff, misty bare winter forest",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, rider, horseback, sword, trench coat, collared shirt, lapels, buttons, trousers, jacket, robin hood, bright green, hood up, hooded, young man, woman, long hair, long beard, wizard, frail old man, fat, sickle, scythe, knife, axe"
+ },
+ {
+  "file": "tam-d80-s2.png",
+  "figure": "tam",
+  "denoise": 0.8,
+  "seed": 2,
+  "ipa_body": 0.5,
+  "ipa_face": 0.75,
+  "refs": [
+   "tam/ref/tam-body.png",
+   "tam/ref/tam-face.png"
+  ],
+  "box": [
+   470,
+   225,
+   730,
+   605
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a stocky middle-aged man walking behind a brown horse on a forest road, three-quarter view, a stocky middle-aged farmer of about fifty, thick chest, broad shoulders, upright soldier's bearing, straight back, broad square face, sun-roughened lined cheeks, (short grizzled gray hair with a sprinkling of black:1.2), short gray stubble, calm steady expression, brown wool cloak flapping in the wind, hood down, dark brown wool tunic, laced linen shirt, holding a tall wooden spear with a broad iron head upright as a walking staff, misty bare winter forest",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, rider, horseback, sword, trench coat, collared shirt, lapels, buttons, trousers, jacket, robin hood, bright green, hood up, hooded, young man, woman, long hair, long beard, wizard, frail old man, fat, sickle, scythe, knife, axe"
+ }
+]

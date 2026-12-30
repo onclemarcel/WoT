@@ -14,7 +14,7 @@ This repo mirrors a set of linked Claude Docs ("cards") that study how *The Whee
 
 - **Facts from the pasted text vs memory.** Everything the pasted chapters show is checked against them. Anything from later books is from memory and must be flagged in the card's Sources section, naming the details most worth confirming.
 - **Never spoil beyond what's useful, never invent.** Mark uncertain readings as readings ("often read as", "the text never says").
-- **Quotes stay short** (a few words to a sentence); everything else is paraphrase. The full chapter text is **not** stored in the repo or the cards (copyright); if exact wording is needed later, ask the user to paste the chapter again.
+- **Quotes stay short** (a few words to a sentence); everything else is paraphrase. The full chapter text is **not** stored in the repo or the cards (copyright). A local copy of the books is in `books_local_only/`, ignored by git: never commit, push or quote it at length. Read a chapter from `books_local_only/text/<book>/chNN-slug.txt` (UTF-8, one paragraph per line; `text/index.md` lists every file with its word count; `clean.txt` is the whole text in one file, for searching across books). Folders run from `b00a` (The Strike at Shayol Ghul) and `b00b` (New Spring) through `b10-crossroads-of-twilight`; Books 11–14 are not in the copy. The drop caps were lost, so most chapters start with their first letter missing. `split_books.py` rebuilds `text/` from `clean.txt`.
 - **Style:** plain words, short sentences, a lead sentence that states the point, tables for anything compared across items. No emoji.
 
 ## Card layouts
@@ -150,5 +150,5 @@ Add a row here for every new card. The doc link is `https://claude.ai/code/artif
 ## State of the study
 
 - Book 1, Chapters 1–22 have cards, and an arc card sums up Chapters 1–10 (Leaving Emond's Field). The party split in Chapter 20. Next: Chapter 23.
-- Game: `game/design.md` is the design document for a private game built on the cards. The user comments it in Docs; update it there, then export.
+- Game: `game/design.md` is the design document for a private game built on the cards. The user comments it in Docs; update it there, then export. Comic-style interludes are being tested in `game/comics/` (repo-only drafts): `ch01-opening.md` is a storyboard checked against the text, `ch01-opening.html` a clickable mock-up. Images are made with ComfyUI (local API): `characters/<name>/look.md` holds each character's prompt block and `ref/` his reference images; `tools/` holds the scripts; `style-test/LOG.md` logs every pass (script, settings JSON, verdict, lessons). Keep only key images in the repo; candidates can be remade from script + settings. Art direction: dark, painterly or ink-and-wash, in the spirit of the Witcher games; no cartoon, superhero or manga look.
 - Open ideas: cards for Whitebridge (when someone arrives there), Tinkers, Cairhien; an arc card for Winternight; the Tales card grows with each chapter.

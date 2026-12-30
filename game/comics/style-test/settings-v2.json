@@ -1,0 +1,80 @@
+[
+ {
+  "file": "p02-c-mix-v2-s1001.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "lora_ink": 0.7,
+  "lora_grim": 0.5,
+  "seed": 1001,
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "size": "1216x832",
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (two men walking on foot:1.3) beside (one shaggy brown mare:1.2) pulling a small two-wheeled cart loaded with (wooden barrels:1.3), muddy rock-strewn forest track, bare winter trees, brown brambles, (small patches of old snow in the shade:1.1), (an older stocky grey-haired man with a broad face:1.3) in a brown cloak holding a long spear as a walking staff, (a very tall young man with reddish hair:1.2) in an earth-brown wool cloak blown by the wind, (holding a longbow with an arrow nocked:1.2), quiver at his hip, side view, pale low sun, cold light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, plate armor, glowing, oversaturated, 3d render, rider, horseback, riding, second horse, logs, firewood, snowfield, deep snow, sword"
+ },
+ {
+  "file": "p02-c-mix-v2-s2024.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "lora_ink": 0.7,
+  "lora_grim": 0.5,
+  "seed": 2024,
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "size": "1216x832",
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (two men walking on foot:1.3) beside (one shaggy brown mare:1.2) pulling a small two-wheeled cart loaded with (wooden barrels:1.3), muddy rock-strewn forest track, bare winter trees, brown brambles, (small patches of old snow in the shade:1.1), (an older stocky grey-haired man with a broad face:1.3) in a brown cloak holding a long spear as a walking staff, (a very tall young man with reddish hair:1.2) in an earth-brown wool cloak blown by the wind, (holding a longbow with an arrow nocked:1.2), quiver at his hip, side view, pale low sun, cold light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, plate armor, glowing, oversaturated, 3d render, rider, horseback, riding, second horse, logs, firewood, snowfield, deep snow, sword"
+ },
+ {
+  "file": "p02-c-mix-v2-s3141.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "lora_ink": 0.7,
+  "lora_grim": 0.5,
+  "seed": 3141,
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "size": "1216x832",
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (two men walking on foot:1.3) beside (one shaggy brown mare:1.2) pulling a small two-wheeled cart loaded with (wooden barrels:1.3), muddy rock-strewn forest track, bare winter trees, brown brambles, (small patches of old snow in the shade:1.1), (an older stocky grey-haired man with a broad face:1.3) in a brown cloak holding a long spear as a walking staff, (a very tall young man with reddish hair:1.2) in an earth-brown wool cloak blown by the wind, (holding a longbow with an arrow nocked:1.2), quiver at his hip, side view, pale low sun, cold light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, plate armor, glowing, oversaturated, 3d render, rider, horseback, riding, second horse, logs, firewood, snowfield, deep snow, sword"
+ },
+ {
+  "file": "p02-c-mix-v2-s4242.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "lora_ink": 0.7,
+  "lora_grim": 0.5,
+  "seed": 4242,
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "size": "1216x832",
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (two men walking on foot:1.3) beside (one shaggy brown mare:1.2) pulling a small two-wheeled cart loaded with (wooden barrels:1.3), muddy rock-strewn forest track, bare winter trees, brown brambles, (small patches of old snow in the shade:1.1), (an older stocky grey-haired man with a broad face:1.3) in a brown cloak holding a long spear as a walking staff, (a very tall young man with reddish hair:1.2) in an earth-brown wool cloak blown by the wind, (holding a longbow with an arrow nocked:1.2), quiver at his hip, side view, pale low sun, cold light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, plate armor, glowing, oversaturated, 3d render, rider, horseback, riding, second horse, logs, firewood, snowfield, deep snow, sword"
+ },
+ {
+  "file": "p02-c-mix-v2-s5555.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "lora_ink": 0.7,
+  "lora_grim": 0.5,
+  "seed": 5555,
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "size": "1216x832",
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (two men walking on foot:1.3) beside (one shaggy brown mare:1.2) pulling a small two-wheeled cart loaded with (wooden barrels:1.3), muddy rock-strewn forest track, bare winter trees, brown brambles, (small patches of old snow in the shade:1.1), (an older stocky grey-haired man with a broad face:1.3) in a brown cloak holding a long spear as a walking staff, (a very tall young man with reddish hair:1.2) in an earth-brown wool cloak blown by the wind, (holding a longbow with an arrow nocked:1.2), quiver at his hip, side view, pale low sun, cold light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, plate armor, glowing, oversaturated, 3d render, rider, horseback, riding, second horse, logs, firewood, snowfield, deep snow, sword"
+ },
+ {
+  "file": "p02-c-mix-v2-s7777.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "lora_ink": 0.7,
+  "lora_grim": 0.5,
+  "seed": 7777,
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "size": "1216x832",
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (two men walking on foot:1.3) beside (one shaggy brown mare:1.2) pulling a small two-wheeled cart loaded with (wooden barrels:1.3), muddy rock-strewn forest track, bare winter trees, brown brambles, (small patches of old snow in the shade:1.1), (an older stocky grey-haired man with a broad face:1.3) in a brown cloak holding a long spear as a walking staff, (a very tall young man with reddish hair:1.2) in an earth-brown wool cloak blown by the wind, (holding a longbow with an arrow nocked:1.2), quiver at his hip, side view, pale low sun, cold light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, plate armor, glowing, oversaturated, 3d render, rider, horseback, riding, second horse, logs, firewood, snowfield, deep snow, sword"
+ }
+]

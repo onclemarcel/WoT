@@ -1,0 +1,116 @@
+[
+ {
+  "file": "p02-depth-cn50-s1001.png",
+  "cn_strength": 0.5,
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "seed": 1001,
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.5
+  },
+  "controlnet": "controlnet-union-sdxl-promax.safetensors",
+  "cn_type": "depth",
+  "cn_end": 0.5,
+  "sketch": "p02-depth-map.png",
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, high angle wide shot, small distant figures in a vast bare winter forest, a long empty rock-strewn muddy road winding away into the fog, lonely, desolate, late winter, (one shaggy brown mare:1.2) pulling a small cart with wooden barrels, an older grey-haired man with a long spear walking on the far side of the mare, a very tall young man with reddish hair in an earth-brown cloak walking beside the mare holding a longbow, small patches of old snow in the shade, brown brambles, pale low sun, cold light, medieval",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, plate armor, glowing, oversaturated, 3d render, second horse, rider, horseback, logs, firewood, deep snow, sword, crowd, extra people, close-up, portrait"
+ },
+ {
+  "file": "p02-depth-cn50-s5555.png",
+  "cn_strength": 0.5,
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "seed": 5555,
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.5
+  },
+  "controlnet": "controlnet-union-sdxl-promax.safetensors",
+  "cn_type": "depth",
+  "cn_end": 0.5,
+  "sketch": "p02-depth-map.png",
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, high angle wide shot, small distant figures in a vast bare winter forest, a long empty rock-strewn muddy road winding away into the fog, lonely, desolate, late winter, (one shaggy brown mare:1.2) pulling a small cart with wooden barrels, an older grey-haired man with a long spear walking on the far side of the mare, a very tall young man with reddish hair in an earth-brown cloak walking beside the mare holding a longbow, small patches of old snow in the shade, brown brambles, pale low sun, cold light, medieval",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, plate armor, glowing, oversaturated, 3d render, second horse, rider, horseback, logs, firewood, deep snow, sword, crowd, extra people, close-up, portrait"
+ },
+ {
+  "file": "p02-depth-cn50-s3141.png",
+  "cn_strength": 0.5,
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "seed": 3141,
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.5
+  },
+  "controlnet": "controlnet-union-sdxl-promax.safetensors",
+  "cn_type": "depth",
+  "cn_end": 0.5,
+  "sketch": "p02-depth-map.png",
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, high angle wide shot, small distant figures in a vast bare winter forest, a long empty rock-strewn muddy road winding away into the fog, lonely, desolate, late winter, (one shaggy brown mare:1.2) pulling a small cart with wooden barrels, an older grey-haired man with a long spear walking on the far side of the mare, a very tall young man with reddish hair in an earth-brown cloak walking beside the mare holding a longbow, small patches of old snow in the shade, brown brambles, pale low sun, cold light, medieval",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, plate armor, glowing, oversaturated, 3d render, second horse, rider, horseback, logs, firewood, deep snow, sword, crowd, extra people, close-up, portrait"
+ },
+ {
+  "file": "p02-depth-cn50-s2024.png",
+  "cn_strength": 0.5,
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "seed": 2024,
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.5
+  },
+  "controlnet": "controlnet-union-sdxl-promax.safetensors",
+  "cn_type": "depth",
+  "cn_end": 0.5,
+  "sketch": "p02-depth-map.png",
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, high angle wide shot, small distant figures in a vast bare winter forest, a long empty rock-strewn muddy road winding away into the fog, lonely, desolate, late winter, (one shaggy brown mare:1.2) pulling a small cart with wooden barrels, an older grey-haired man with a long spear walking on the far side of the mare, a very tall young man with reddish hair in an earth-brown cloak walking beside the mare holding a longbow, small patches of old snow in the shade, brown brambles, pale low sun, cold light, medieval",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, plate armor, glowing, oversaturated, 3d render, second horse, rider, horseback, logs, firewood, deep snow, sword, crowd, extra people, close-up, portrait"
+ },
+ {
+  "file": "p02-depth-cn40-s1001.png",
+  "cn_strength": 0.4,
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "seed": 1001,
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.5
+  },
+  "controlnet": "controlnet-union-sdxl-promax.safetensors",
+  "cn_type": "depth",
+  "cn_end": 0.5,
+  "sketch": "p02-depth-map.png",
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, high angle wide shot, small distant figures in a vast bare winter forest, a long empty rock-strewn muddy road winding away into the fog, lonely, desolate, late winter, (one shaggy brown mare:1.2) pulling a small cart with wooden barrels, an older grey-haired man with a long spear walking on the far side of the mare, a very tall young man with reddish hair in an earth-brown cloak walking beside the mare holding a longbow, small patches of old snow in the shade, brown brambles, pale low sun, cold light, medieval",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, plate armor, glowing, oversaturated, 3d render, second horse, rider, horseback, logs, firewood, deep snow, sword, crowd, extra people, close-up, portrait"
+ },
+ {
+  "file": "p02-depth-cn40-s5555.png",
+  "cn_strength": 0.4,
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "seed": 5555,
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.5
+  },
+  "controlnet": "controlnet-union-sdxl-promax.safetensors",
+  "cn_type": "depth",
+  "cn_end": 0.5,
+  "sketch": "p02-depth-map.png",
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, high angle wide shot, small distant figures in a vast bare winter forest, a long empty rock-strewn muddy road winding away into the fog, lonely, desolate, late winter, (one shaggy brown mare:1.2) pulling a small cart with wooden barrels, an older grey-haired man with a long spear walking on the far side of the mare, a very tall young man with reddish hair in an earth-brown cloak walking beside the mare holding a longbow, small patches of old snow in the shade, brown brambles, pale low sun, cold light, medieval",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, plate armor, glowing, oversaturated, 3d render, second horse, rider, horseback, logs, firewood, deep snow, sword, crowd, extra people, close-up, portrait"
+ }
+]

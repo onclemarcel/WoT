@@ -1,0 +1,138 @@
+[
+ {
+  "file": "rand-body-s11.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "rand",
+  "sheet": "body",
+  "seed": 11,
+  "size": "1536x640",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character reference sheet, the same man shown three times side by side, full body, front view, three-quarter view, side view, standing in a neutral pose, plain pale parchment background, a very tall lanky young man of about nineteen, broad shoulders, long limbs, (dark auburn hair with a reddish tinge:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, plain honest face, plain undyed linen shirt, simple gray-green wool coat, earth-brown wool hooded cloak, dark breeches, worn leather boots, leather belt with a quiver of arrows at the hip, plain wooden longbow",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, bright orange hair, ginger, beard, armor, sword, fine clothes"
+ },
+ {
+  "file": "rand-body-s22.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "rand",
+  "sheet": "body",
+  "seed": 22,
+  "size": "1536x640",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character reference sheet, the same man shown three times side by side, full body, front view, three-quarter view, side view, standing in a neutral pose, plain pale parchment background, a very tall lanky young man of about nineteen, broad shoulders, long limbs, (dark auburn hair with a reddish tinge:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, plain honest face, plain undyed linen shirt, simple gray-green wool coat, earth-brown wool hooded cloak, dark breeches, worn leather boots, leather belt with a quiver of arrows at the hip, plain wooden longbow",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, bright orange hair, ginger, beard, armor, sword, fine clothes"
+ },
+ {
+  "file": "rand-body-s33.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "rand",
+  "sheet": "body",
+  "seed": 33,
+  "size": "1536x640",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character reference sheet, the same man shown three times side by side, full body, front view, three-quarter view, side view, standing in a neutral pose, plain pale parchment background, a very tall lanky young man of about nineteen, broad shoulders, long limbs, (dark auburn hair with a reddish tinge:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, plain honest face, plain undyed linen shirt, simple gray-green wool coat, earth-brown wool hooded cloak, dark breeches, worn leather boots, leather belt with a quiver of arrows at the hip, plain wooden longbow",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, bright orange hair, ginger, beard, armor, sword, fine clothes"
+ },
+ {
+  "file": "rand-body-s44.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "rand",
+  "sheet": "body",
+  "seed": 44,
+  "size": "1536x640",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character reference sheet, the same man shown three times side by side, full body, front view, three-quarter view, side view, standing in a neutral pose, plain pale parchment background, a very tall lanky young man of about nineteen, broad shoulders, long limbs, (dark auburn hair with a reddish tinge:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, plain honest face, plain undyed linen shirt, simple gray-green wool coat, earth-brown wool hooded cloak, dark breeches, worn leather boots, leather belt with a quiver of arrows at the hip, plain wooden longbow",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, bright orange hair, ginger, beard, armor, sword, fine clothes"
+ },
+ {
+  "file": "rand-head-s11.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "rand",
+  "sheet": "head",
+  "seed": 11,
+  "size": "1344x768",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character portrait study sheet, head and shoulders of the same man shown three times, front view, three-quarter view, profile view, plain pale parchment background, a very tall lanky young man of about nineteen, broad shoulders, long limbs, (dark auburn hair with a reddish tinge:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, plain honest face, plain undyed linen shirt, simple gray-green wool coat, earth-brown wool hooded cloak, dark breeches, worn leather boots, leather belt with a quiver of arrows at the hip, plain wooden longbow",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, bright orange hair, ginger, beard, armor, sword, fine clothes"
+ },
+ {
+  "file": "rand-head-s22.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "rand",
+  "sheet": "head",
+  "seed": 22,
+  "size": "1344x768",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character portrait study sheet, head and shoulders of the same man shown three times, front view, three-quarter view, profile view, plain pale parchment background, a very tall lanky young man of about nineteen, broad shoulders, long limbs, (dark auburn hair with a reddish tinge:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, plain honest face, plain undyed linen shirt, simple gray-green wool coat, earth-brown wool hooded cloak, dark breeches, worn leather boots, leather belt with a quiver of arrows at the hip, plain wooden longbow",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, bright orange hair, ginger, beard, armor, sword, fine clothes"
+ },
+ {
+  "file": "rand-head-s33.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "rand",
+  "sheet": "head",
+  "seed": 33,
+  "size": "1344x768",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character portrait study sheet, head and shoulders of the same man shown three times, front view, three-quarter view, profile view, plain pale parchment background, a very tall lanky young man of about nineteen, broad shoulders, long limbs, (dark auburn hair with a reddish tinge:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, plain honest face, plain undyed linen shirt, simple gray-green wool coat, earth-brown wool hooded cloak, dark breeches, worn leather boots, leather belt with a quiver of arrows at the hip, plain wooden longbow",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, bright orange hair, ginger, beard, armor, sword, fine clothes"
+ },
+ {
+  "file": "rand-head-s44.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "rand",
+  "sheet": "head",
+  "seed": 44,
+  "size": "1344x768",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character portrait study sheet, head and shoulders of the same man shown three times, front view, three-quarter view, profile view, plain pale parchment background, a very tall lanky young man of about nineteen, broad shoulders, long limbs, (dark auburn hair with a reddish tinge:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, plain honest face, plain undyed linen shirt, simple gray-green wool coat, earth-brown wool hooded cloak, dark breeches, worn leather boots, leather belt with a quiver of arrows at the hip, plain wooden longbow",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, bright orange hair, ginger, beard, armor, sword, fine clothes"
+ }
+]

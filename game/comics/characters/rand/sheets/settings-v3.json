@@ -1,0 +1,70 @@
+[
+ {
+  "file": "rand-body-v3-s22.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "rand",
+  "sheet": "body",
+  "seed": 22,
+  "size": "1536x640",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character reference sheet, the same man shown three times side by side, full body, front view, three-quarter view, side view, standing in a neutral pose, plain pale parchment background, a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, medieval peasant clothing, long-sleeved knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, holding a plain unstrung wooden longbow taller than his shoulder",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, red clothing, red vest, red tunic, maroon, burgundy, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, armor, sword, fine clothes, bulky, muscular, trench coat, collared shirt, lapels, buttons, trousers, jacket, hands in pockets, bright green, robin hood"
+ },
+ {
+  "file": "rand-body-v3-s11.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "rand",
+  "sheet": "body",
+  "seed": 11,
+  "size": "1536x640",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, character reference sheet, the same man shown three times side by side, full body, front view, three-quarter view, side view, standing in a neutral pose, plain pale parchment background, a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, medieval peasant clothing, long-sleeved knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, holding a plain unstrung wooden longbow taller than his shoulder",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, red clothing, red vest, red tunic, maroon, burgundy, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, armor, sword, fine clothes, bulky, muscular, trench coat, collared shirt, lapels, buttons, trousers, jacket, hands in pockets, bright green, robin hood"
+ },
+ {
+  "file": "rand-head-v3-s22.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "rand",
+  "sheet": "head",
+  "seed": 22,
+  "size": "1344x768",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, close-up portrait study sheet, head and shoulders only, the face of the same man shown three times, front view, three-quarter view, profile view, plain pale parchment background, a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, medieval peasant clothing, long-sleeved knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, holding a plain unstrung wooden longbow taller than his shoulder",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, red clothing, red vest, red tunic, maroon, burgundy, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, armor, sword, fine clothes, bulky, muscular, trench coat, collared shirt, lapels, buttons, trousers, jacket, hands in pockets, bright green, robin hood"
+ },
+ {
+  "file": "rand-head-v3-s77.png",
+  "checkpoint": "RealVisXL_V5.0_Lightning_fp16.safetensors",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.3
+  },
+  "steps": 7,
+  "cfg": 1.8,
+  "sampler": "dpmpp_sde karras",
+  "character": "rand",
+  "sheet": "head",
+  "seed": 77,
+  "size": "1344x768",
+  "positive": "artinkwatercolor, drkms, ink and watercolor illustration, muted earth palette, close-up portrait study sheet, head and shoulders only, the face of the same man shown three times, front view, three-quarter view, profile view, plain pale parchment background, a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, medieval peasant clothing, long-sleeved knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, holding a plain unstrung wooden longbow taller than his shoulder",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, scenery, landscape, cropped, different people, woman, red clothing, red vest, red tunic, maroon, burgundy, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, armor, sword, fine clothes, bulky, muscular, trench coat, collared shirt, lapels, buttons, trousers, jacket, hands in pockets, bright green, robin hood"
+ }
+]

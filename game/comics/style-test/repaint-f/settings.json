@@ -1,0 +1,62 @@
+[
+ {
+  "file": "mare-s2.png",
+  "region": "mare",
+  "seed": 2,
+  "box": [
+   395,
+   285,
+   795,
+   705
+  ],
+  "denoise": 0.72,
+  "cn_type": "depth",
+  "cn": [
+   0.65,
+   0.7
+  ],
+  "paint": null,
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, a large sturdy shaggy brown draft mare walking on a muddy forest road, side view, deep heavy barrel body, (short thick strong legs with shaggy fetlocks:1.25), big hooves, exactly four legs, leather harness, behind her the dark wool breeches and boots of a man walking on her far side, misty winter forest",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, 3d render, oversaturated, white background, white paper, vignette, halo, blurry, racehorse, thoroughbred, long thin legs, extra legs, five legs, pale legs, ghostly legs, deformed horse, foal",
+  "base": "p02-repaint-d70-s2.png"
+ },
+ {
+  "file": "cart-s2.png",
+  "region": "cart",
+  "seed": 2,
+  "box": [
+   752,
+   280,
+   992,
+   560
+  ],
+  "denoise": 0.85,
+  "cn_type": "canny/lineart/anime_lineart/mlsd",
+  "cn": [
+   0.6,
+   0.65
+  ],
+  "paint": null,
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, a small two-wheeled wooden farm cart with one large spoked wheel, loaded with (a neat pyramid of wooden barrels lying on their sides:1.3), dark oak staves, iron hoops, two small brandy casks on top, on a muddy forest road, misty winter forest",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, 3d render, oversaturated, white background, white paper, vignette, halo, blurry, sacks, bundles, cloth, tarp, logs, four wheels, wagon, people",
+  "base": "p02-repaint-d70-s2.png"
+ },
+ {
+  "file": "tamlegs-s1.png",
+  "region": "tamlegs",
+  "seed": 1,
+  "box": [
+   520,
+   420,
+   700,
+   680
+  ],
+  "denoise": 0.95,
+  "cn_type": null,
+  "cn": null,
+  "paint": [],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, an empty muddy forest road, wet ruts and puddles, pale fog, bare brown undergrowth in the distance",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, 3d render, oversaturated, white background, white paper, vignette, halo, blurry, horse, animal, legs, feet, boots, hooves, person, stilts, poles",
+  "base": "p02-repaint-d70-s2.png"
+ }
+]
