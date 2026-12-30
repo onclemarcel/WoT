@@ -40,6 +40,7 @@ Setup: ComfyUI Desktop on an RTX 3060 6 GB. Models: RealVisXL 5.0 Lightning (7 s
 | 23 | 2026-12-30 | 21x zoom; ellipsoid mare and men; shadows kept out of the edges; the two men named apart, light cloaks | same, seeds 1–4 | same | same | | Bela a horse in every seed; Rand's round outline became a wheel until he got shoulders and a bow |
 | 24 | 2026-12-30 | Travellers moved onto the road's centre; tight paste mask (`paste_grow`) | same, seed 2 | same | same | `p01b-eagle-best.png` (**kept**) | Mare in harness, six-barrel cart, one man on each side, long morning shadows. At panel scale a small caravan on the road; a final 2x upscale would help |
 | 25 | 2026-12-30 | Block-out in Blender | `blockout.Scene.to_obj`, `al_thor_farm.py obj`, `blender/blockout_to_blend.py` | the scene | `../locations/al-thor-farm/blockout/cameras.json` | `../locations/al-thor-farm/blockout/al-thor-farm.blend` | 17 editable objects, both cameras; depth matches the numpy render (mean diff 2/255), zoomed window pixel-exact; 14 s for import, save and four renders |
+| 26 | 2026-12-30 | 2x upscale of the eagle panel (2688 x 1536) | `upscale_tiles.py` | `p01b-eagle-best.png` + the travellers' 21x repaint | `p01b-eagle-best-2x-settings.json` | `p01b-eagle-best-2x.png` (**kept**) | Lanczos, then six 1024 px tiles (overlap 192) with the tile ControlNet. Denoise 0.35 and 0.55 (guide 0.6 to the end) added nothing; 0.6 with a weaker or shorter guide redrew the view side-on. 0.6 / guide 0.6 to 0.8: crisp crowns and branches, no seams, layout kept, the field rings gone. The travellers re-pasted from their zoom: solid objects only, their shadows darkening the new road |
 
 ## Lessons
 
@@ -61,3 +62,5 @@ Setup: ComfyUI Desktop on an RTX 3060 6 GB. Models: RealVisXL 5.0 Lightning (7 s
 - From above, every box reads as a cart and every round outline as a wheel. Build animals and people from ellipsoids, give people shoulders.
 - Name each person apart in the prompt, with his place ("on the near side"); a dark hooded figure near the travellers reads as the rider: keep their cloaks light.
 - Paste a zoomed repaint with a mask tight to the objects and their shadows, or the repainted ground leaves a halo.
+- Tiled upscale with the union ControlNet in "tile" mode: below denoise 0.6 Cheyenne adds no detail; the tile guide must stay strong (0.6, to 80% of the steps) or a view from above turns into a side-on landscape. Keep the tile prompt generic.
+- After any pass that changes the ground, re-paste small objects from their zoomed repaint without their old ground, and darken their shadows on the new one.
