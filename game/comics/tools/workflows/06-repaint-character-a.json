@@ -1,0 +1,311 @@
+{
+ "1": {
+  "class_type": "CheckpointLoaderSimple",
+  "inputs": {
+   "ckpt_name": "RealVisXL_V5.0_Lightning_fp16.safetensors"
+  }
+ },
+ "2": {
+  "class_type": "LoraLoader",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "clip": [
+    "1",
+    1
+   ],
+   "lora_name": "art_watercolor_ink_sketch_v1.safetensors",
+   "strength_model": 0.7,
+   "strength_clip": 0.7
+  }
+ },
+ "3": {
+  "class_type": "LoraLoader",
+  "inputs": {
+   "model": [
+    "2",
+    0
+   ],
+   "clip": [
+    "2",
+    1
+   ],
+   "lora_name": "DarkGrimFantasyXL-000004.safetensors",
+   "strength_model": 0.5,
+   "strength_clip": 0.5
+  }
+ },
+ "20": {
+  "class_type": "CLIPVisionLoader",
+  "inputs": {
+   "clip_name": "CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors"
+  }
+ },
+ "21": {
+  "class_type": "IPAdapterModelLoader",
+  "inputs": {
+   "ipadapter_file": "ip-adapter-plus_sdxl_vit-h.safetensors"
+  }
+ },
+ "22": {
+  "class_type": "IPAdapterModelLoader",
+  "inputs": {
+   "ipadapter_file": "ip-adapter-plus-face_sdxl_vit-h.safetensors"
+  }
+ },
+ "23": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "rand-body.png"
+  },
+  "is_changed": [
+   "5e32d94eb06f97523dd5cf6b32ad01c65c2bf015041c6554e507fb01a4f2f151"
+  ]
+ },
+ "24": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "rand-face.png"
+  },
+  "is_changed": [
+   "8fde53632afd2ecf13267d0d8e5a4acdb1aef93c642e4e28eca7b74241401e79"
+  ]
+ },
+ "25": {
+  "class_type": "IPAdapterAdvanced",
+  "inputs": {
+   "model": [
+    "3",
+    0
+   ],
+   "ipadapter": [
+    "21",
+    0
+   ],
+   "image": [
+    "23",
+    0
+   ],
+   "clip_vision": [
+    "20",
+    0
+   ],
+   "weight": 0.5,
+   "weight_type": "linear",
+   "combine_embeds": "concat",
+   "start_at": 0.0,
+   "end_at": 1.0,
+   "embeds_scaling": "V only"
+  }
+ },
+ "26": {
+  "class_type": "IPAdapterAdvanced",
+  "inputs": {
+   "model": [
+    "25",
+    0
+   ],
+   "ipadapter": [
+    "22",
+    0
+   ],
+   "image": [
+    "24",
+    0
+   ],
+   "clip_vision": [
+    "20",
+    0
+   ],
+   "weight": 0.75,
+   "weight_type": "linear",
+   "combine_embeds": "concat",
+   "start_at": 0.0,
+   "end_at": 1.0,
+   "embeds_scaling": "V only"
+  }
+ },
+ "4": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "3",
+    1
+   ],
+   "text": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a tall young man walking on a muddy forest road beside a brown horse, holding the reins, three-quarter view, a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven, earth-brown wool hooded cloak blown back by the wind, hood down, gray-green wool tunic belted at the waist, laced undyed linen shirt, quiver of arrows at the hip, holding a plain wooden longbow, misty bare winter forest"
+  }
+ },
+ "5": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "3",
+    1
+   ],
+   "text": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, 3d render, oversaturated, rider, horseback, sword, trench coat, collared shirt, lapels, buttons, trousers, jacket, robin hood, bright green, old man, gray hair, white hair, beard, stubble, mustache, mature face, wrinkles, hood up, staff, walking stick, red clothing, maroon, ginger, bright orange hair, bulky, muscular"
+  }
+ },
+ "10": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "rand-crop.png"
+  },
+  "is_changed": [
+   "e25b0d9ea86085dd8f6ec17e08811c4053ed1b2b77c9ddd5f1a119b1a750c3cf"
+  ]
+ },
+ "11": {
+  "class_type": "LoadImageMask",
+  "inputs": {
+   "image": "rand-mask.png",
+   "channel": "red"
+  },
+  "is_changed": [
+   "79080439c5b12849881e10df1bff6d4cf5eaee4f8ccd3eb9760d05dce0305c18"
+  ]
+ },
+ "12": {
+  "class_type": "VAEEncode",
+  "inputs": {
+   "pixels": [
+    "10",
+    0
+   ],
+   "vae": [
+    "1",
+    2
+   ]
+  }
+ },
+ "13": {
+  "class_type": "SetLatentNoiseMask",
+  "inputs": {
+   "samples": [
+    "12",
+    0
+   ],
+   "mask": [
+    "11",
+    0
+   ]
+  }
+ },
+ "14": {
+  "class_type": "ImageBlur",
+  "inputs": {
+   "image": [
+    "10",
+    0
+   ],
+   "blur_radius": 9,
+   "sigma": 4.0
+  }
+ },
+ "15": {
+  "class_type": "Canny",
+  "inputs": {
+   "image": [
+    "14",
+    0
+   ],
+   "low_threshold": 0.12,
+   "high_threshold": 0.3
+  }
+ },
+ "16": {
+  "class_type": "ControlNetLoader",
+  "inputs": {
+   "control_net_name": "controlnet-union-sdxl-promax.safetensors"
+  }
+ },
+ "17": {
+  "class_type": "SetUnionControlNetType",
+  "inputs": {
+   "control_net": [
+    "16",
+    0
+   ],
+   "type": "canny/lineart/anime_lineart/mlsd"
+  }
+ },
+ "18": {
+  "class_type": "ControlNetApplyAdvanced",
+  "inputs": {
+   "positive": [
+    "4",
+    0
+   ],
+   "negative": [
+    "5",
+    0
+   ],
+   "control_net": [
+    "17",
+    0
+   ],
+   "image": [
+    "15",
+    0
+   ],
+   "strength": 0.45,
+   "start_percent": 0.0,
+   "end_percent": 0.6,
+   "vae": [
+    "1",
+    2
+   ]
+  }
+ },
+ "7": {
+  "class_type": "KSampler",
+  "inputs": {
+   "model": [
+    "26",
+    0
+   ],
+   "positive": [
+    "18",
+    0
+   ],
+   "negative": [
+    "18",
+    1
+   ],
+   "latent_image": [
+    "13",
+    0
+   ],
+   "seed": 1,
+   "steps": 7,
+   "cfg": 1.8,
+   "sampler_name": "dpmpp_sde",
+   "scheduler": "karras",
+   "denoise": 0.65
+  }
+ },
+ "8": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "7",
+    0
+   ],
+   "vae": [
+    "1",
+    2
+   ]
+  }
+ },
+ "9": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "8",
+    0
+   ],
+   "filename_prefix": "wot_repaint"
+  }
+ }
+}

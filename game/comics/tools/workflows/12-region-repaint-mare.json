@@ -1,0 +1,217 @@
+{
+ "1": {
+  "class_type": "CheckpointLoaderSimple",
+  "inputs": {
+   "ckpt_name": "RealVisXL_V5.0_Lightning_fp16.safetensors"
+  }
+ },
+ "2": {
+  "class_type": "LoraLoader",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "clip": [
+    "1",
+    1
+   ],
+   "lora_name": "art_watercolor_ink_sketch_v1.safetensors",
+   "strength_model": 0.7,
+   "strength_clip": 0.7
+  }
+ },
+ "3": {
+  "class_type": "LoraLoader",
+  "inputs": {
+   "model": [
+    "2",
+    0
+   ],
+   "clip": [
+    "2",
+    1
+   ],
+   "lora_name": "DarkGrimFantasyXL-000004.safetensors",
+   "strength_model": 0.5,
+   "strength_clip": 0.5
+  }
+ },
+ "27": {
+  "class_type": "DifferentialDiffusion",
+  "inputs": {
+   "model": [
+    "3",
+    0
+   ]
+  }
+ },
+ "4": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "3",
+    1
+   ],
+   "text": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, a large sturdy shaggy brown draft mare walking on a muddy forest road, side view, deep heavy barrel body, (short thick strong legs with shaggy fetlocks:1.25), big hooves, exactly four legs, leather harness, behind her the dark wool breeches and boots of a man walking on her far side, misty winter forest"
+  }
+ },
+ "5": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "3",
+    1
+   ],
+   "text": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, 3d render, oversaturated, white background, white paper, vignette, halo, blurry, racehorse, thoroughbred, long thin legs, extra legs, five legs, pale legs, ghostly legs, deformed horse, foal"
+  }
+ },
+ "10": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "mare-crop.png"
+  },
+  "is_changed": [
+   "d6b3e1ea2c99e9396ffa247cca4eac24f3dbb4f8b1360cce1126423023c9a67e"
+  ]
+ },
+ "11": {
+  "class_type": "LoadImageMask",
+  "inputs": {
+   "image": "mare-mask.png",
+   "channel": "red"
+  },
+  "is_changed": [
+   "84b721d006c3172410721bba6ec640e625e417698069964f5dcea28eb70275ca"
+  ]
+ },
+ "12": {
+  "class_type": "VAEEncode",
+  "inputs": {
+   "pixels": [
+    "10",
+    0
+   ],
+   "vae": [
+    "1",
+    2
+   ]
+  }
+ },
+ "13": {
+  "class_type": "SetLatentNoiseMask",
+  "inputs": {
+   "samples": [
+    "12",
+    0
+   ],
+   "mask": [
+    "11",
+    0
+   ]
+  }
+ },
+ "14": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "mare-guide.png"
+  },
+  "is_changed": [
+   "eba7afff817c2b8be52c5c4c5f7c9342b076d79d20bc9c7203db2e254646659f"
+  ]
+ },
+ "16": {
+  "class_type": "ControlNetLoader",
+  "inputs": {
+   "control_net_name": "controlnet-union-sdxl-promax.safetensors"
+  }
+ },
+ "17": {
+  "class_type": "SetUnionControlNetType",
+  "inputs": {
+   "control_net": [
+    "16",
+    0
+   ],
+   "type": "depth"
+  }
+ },
+ "18": {
+  "class_type": "ControlNetApplyAdvanced",
+  "inputs": {
+   "positive": [
+    "4",
+    0
+   ],
+   "negative": [
+    "5",
+    0
+   ],
+   "control_net": [
+    "17",
+    0
+   ],
+   "image": [
+    "14",
+    0
+   ],
+   "strength": 0.65,
+   "start_percent": 0.0,
+   "end_percent": 0.7,
+   "vae": [
+    "1",
+    2
+   ]
+  }
+ },
+ "7": {
+  "class_type": "KSampler",
+  "inputs": {
+   "model": [
+    "27",
+    0
+   ],
+   "positive": [
+    "18",
+    0
+   ],
+   "negative": [
+    "18",
+    1
+   ],
+   "latent_image": [
+    "13",
+    0
+   ],
+   "seed": 2,
+   "steps": 7,
+   "cfg": 1.8,
+   "sampler_name": "dpmpp_sde",
+   "scheduler": "karras",
+   "denoise": 0.72
+  }
+ },
+ "8": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "7",
+    0
+   ],
+   "vae": [
+    "1",
+    2
+   ]
+  }
+ },
+ "9": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "8",
+    0
+   ],
+   "filename_prefix": "wot_region"
+  }
+ }
+}

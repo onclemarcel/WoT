@@ -1,0 +1,171 @@
+{
+ "1": {
+  "class_type": "CheckpointLoaderSimple",
+  "inputs": {
+   "ckpt_name": "RealVisXL_V5.0_Lightning_fp16.safetensors"
+  }
+ },
+ "2": {
+  "class_type": "LoraLoader",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "clip": [
+    "1",
+    1
+   ],
+   "lora_name": "art_watercolor_ink_sketch_v1.safetensors",
+   "strength_model": 0.7,
+   "strength_clip": 0.7
+  }
+ },
+ "3": {
+  "class_type": "LoraLoader",
+  "inputs": {
+   "model": [
+    "2",
+    0
+   ],
+   "clip": [
+    "2",
+    1
+   ],
+   "lora_name": "DarkGrimFantasyXL-000004.safetensors",
+   "strength_model": 0.5,
+   "strength_clip": 0.5
+  }
+ },
+ "4": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "3",
+    1
+   ],
+   "text": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, high angle wide shot, small distant figures in a vast bare winter forest, a long empty rock-strewn muddy road winding away into the fog, lonely, desolate, late winter, (one shaggy brown mare:1.2) pulling a small cart with wooden barrels, an older grey-haired man with a long spear walking on the far side of the mare, a very tall young man with reddish hair in an earth-brown cloak walking beside the mare holding a longbow, small patches of old snow in the shade, brown brambles, pale low sun, cold light, medieval"
+  }
+ },
+ "5": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "3",
+    1
+   ],
+   "text": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, modern clothing, frock coat, waistcoat, 19th century, top hat, plate armor, glowing, oversaturated, 3d render, second horse, rider, horseback, logs, firewood, deep snow, sword, crowd, extra people, close-up, portrait"
+  }
+ },
+ "10": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "p02-depth-map.png"
+  },
+  "is_changed": [
+   "b9f942985a073877502c2bd5cc2d34bb579ab541e02f15a66db06ed351ef4f25"
+  ]
+ },
+ "11": {
+  "class_type": "ControlNetLoader",
+  "inputs": {
+   "control_net_name": "controlnet-union-sdxl-promax.safetensors"
+  }
+ },
+ "12": {
+  "class_type": "SetUnionControlNetType",
+  "inputs": {
+   "control_net": [
+    "11",
+    0
+   ],
+   "type": "depth"
+  }
+ },
+ "13": {
+  "class_type": "ControlNetApplyAdvanced",
+  "inputs": {
+   "positive": [
+    "4",
+    0
+   ],
+   "negative": [
+    "5",
+    0
+   ],
+   "control_net": [
+    "12",
+    0
+   ],
+   "image": [
+    "10",
+    0
+   ],
+   "strength": 0.5,
+   "start_percent": 0.0,
+   "end_percent": 0.5,
+   "vae": [
+    "1",
+    2
+   ]
+  }
+ },
+ "6": {
+  "class_type": "EmptyLatentImage",
+  "inputs": {
+   "width": 1216,
+   "height": 832,
+   "batch_size": 1
+  }
+ },
+ "7": {
+  "class_type": "KSampler",
+  "inputs": {
+   "model": [
+    "3",
+    0
+   ],
+   "positive": [
+    "13",
+    0
+   ],
+   "negative": [
+    "13",
+    1
+   ],
+   "latent_image": [
+    "6",
+    0
+   ],
+   "seed": 1001,
+   "steps": 7,
+   "cfg": 1.8,
+   "sampler_name": "dpmpp_sde",
+   "scheduler": "karras",
+   "denoise": 1.0
+  }
+ },
+ "8": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "7",
+    0
+   ],
+   "vae": [
+    "1",
+    2
+   ]
+  }
+ },
+ "9": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "8",
+    0
+   ],
+   "filename_prefix": "wot_depth"
+  }
+ }
+}

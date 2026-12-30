@@ -1,0 +1,217 @@
+{
+ "1": {
+  "class_type": "CheckpointLoaderSimple",
+  "inputs": {
+   "ckpt_name": "RealVisXL_V5.0_Lightning_fp16.safetensors"
+  }
+ },
+ "2": {
+  "class_type": "LoraLoader",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "clip": [
+    "1",
+    1
+   ],
+   "lora_name": "art_watercolor_ink_sketch_v1.safetensors",
+   "strength_model": 0.7,
+   "strength_clip": 0.7
+  }
+ },
+ "3": {
+  "class_type": "LoraLoader",
+  "inputs": {
+   "model": [
+    "2",
+    0
+   ],
+   "clip": [
+    "2",
+    1
+   ],
+   "lora_name": "DarkGrimFantasyXL-000004.safetensors",
+   "strength_model": 0.5,
+   "strength_clip": 0.5
+  }
+ },
+ "27": {
+  "class_type": "DifferentialDiffusion",
+  "inputs": {
+   "model": [
+    "3",
+    0
+   ]
+  }
+ },
+ "4": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "3",
+    1
+   ],
+   "text": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, a small two-wheeled wooden farm cart with one large spoked wheel, loaded with (a neat pyramid of wooden barrels lying on their sides:1.3), dark oak staves, iron hoops, two small brandy casks on top, on a muddy forest road, misty winter forest"
+  }
+ },
+ "5": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "3",
+    1
+   ],
+   "text": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, 3d render, oversaturated, white background, white paper, vignette, halo, blurry, sacks, bundles, cloth, tarp, logs, four wheels, wagon, people"
+  }
+ },
+ "10": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "cart-crop.png"
+  },
+  "is_changed": [
+   "5b922ad84d576afd678a1be32851012955bc8173319246eb2097a52473811b44"
+  ]
+ },
+ "11": {
+  "class_type": "LoadImageMask",
+  "inputs": {
+   "image": "cart-mask.png",
+   "channel": "red"
+  },
+  "is_changed": [
+   "313f05fe89e18e408a0bc53f95aa7b0a236aa1c65390bbab05cc5e79e119b22e"
+  ]
+ },
+ "12": {
+  "class_type": "VAEEncode",
+  "inputs": {
+   "pixels": [
+    "10",
+    0
+   ],
+   "vae": [
+    "1",
+    2
+   ]
+  }
+ },
+ "13": {
+  "class_type": "SetLatentNoiseMask",
+  "inputs": {
+   "samples": [
+    "12",
+    0
+   ],
+   "mask": [
+    "11",
+    0
+   ]
+  }
+ },
+ "14": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "cart-guide.png"
+  },
+  "is_changed": [
+   "c1a363ede8e7a2865f060a686df9a99cb6e6016e60594e4ea8d1eb87533c0aff"
+  ]
+ },
+ "16": {
+  "class_type": "ControlNetLoader",
+  "inputs": {
+   "control_net_name": "controlnet-union-sdxl-promax.safetensors"
+  }
+ },
+ "17": {
+  "class_type": "SetUnionControlNetType",
+  "inputs": {
+   "control_net": [
+    "16",
+    0
+   ],
+   "type": "canny/lineart/anime_lineart/mlsd"
+  }
+ },
+ "18": {
+  "class_type": "ControlNetApplyAdvanced",
+  "inputs": {
+   "positive": [
+    "4",
+    0
+   ],
+   "negative": [
+    "5",
+    0
+   ],
+   "control_net": [
+    "17",
+    0
+   ],
+   "image": [
+    "14",
+    0
+   ],
+   "strength": 0.6,
+   "start_percent": 0.0,
+   "end_percent": 0.65,
+   "vae": [
+    "1",
+    2
+   ]
+  }
+ },
+ "7": {
+  "class_type": "KSampler",
+  "inputs": {
+   "model": [
+    "27",
+    0
+   ],
+   "positive": [
+    "18",
+    0
+   ],
+   "negative": [
+    "18",
+    1
+   ],
+   "latent_image": [
+    "13",
+    0
+   ],
+   "seed": 2,
+   "steps": 7,
+   "cfg": 1.8,
+   "sampler_name": "dpmpp_sde",
+   "scheduler": "karras",
+   "denoise": 0.85
+  }
+ },
+ "8": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "7",
+    0
+   ],
+   "vae": [
+    "1",
+    2
+   ]
+  }
+ },
+ "9": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "8",
+    0
+   ],
+   "filename_prefix": "wot_region"
+  }
+ }
+}
