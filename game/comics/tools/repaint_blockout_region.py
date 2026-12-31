@@ -94,22 +94,64 @@ REGIONS = {
  # prompt, the "Seen small" colours for the guide. Hair colours are painted, not named: named, they swap. Pasted 48 px
  # right of the block-out spot, where the painted road of p03-road-s1 (Dec 31) runs
  "road-travellers": dict(view="roadtrav", zoom=True, box=(588, 460, 728, 572), size=(1120, 896), denoise=0.75, grim=0.3,
-   mats=["bela", "cart", "barrel", "rand", "tam", "wood", "iron", "shadow"], grow=17, tone=None, paste_grow=9,
-   shadow_darken=0.35, haze=0.22, depth_cn=(0.55, 0.6), edges_cn=(0.7, 0.8),
-   paint={"rand": (128, 104, 76), "tam": (100, 78, 56), "bela": (104, 74, 50), "cart": (118, 104, 86),
-          "wood": (92, 78, 62), "barrel": (96, 70, 46), "iron": (108, 110, 116)},
-   heads={"rand": ((128, 70, 44), 0.13), "tam": ((168, 166, 160), 0.13)},
-   # Bela first and weighted: led by the cart's wording ("spoked wheels"), her rump and Rand's quiver became wheels
-   pos=("seen from behind, walking away down a dirt road: (" + cards.block("bela", "Far block") + ", her brown rump, "
-        "back and lowered head beside the cart:1.2), pulling " + cards.block("tam-cart", "Identity") + ", loaded with "
-        + cards.block("tam-cart", "Load, Ch. 1") + "; (on the right, walking beside the mare, "
-        + cards.block("rand", "Far block") + ":1.1); on the left beyond the cart, half hidden by the barrels, "
-        + cards.block("tam", "Far block") + ", cold grey overcast morning, flat dull light, muted earth colours, "
-        "faint shadows on the road"),
+   # Dec 31, matched to panel 4: the cart along the road (yaw 6), the barrels lying, the hair in its own block-out
+   # materials (no more "heads"), Rand's long cloak and Tam's light one in panel 4's colours (cards updated)
+   mats=["bela", "bela_dark", "cart", "barrel", "rand", "tam", "wood", "iron", "skin", "hair_rand", "hair_tam", "shadow"], grow=17, tone=None, paste_grow=9,
+   shadow_darken=0.35, haze=0.22, depth_cn=(0.55, 0.6), edges_cn=(0.45, 0.6), paint_norm=True,
+   paint={"rand": (112, 80, 56), "tam": (140, 114, 86), "bela": (104, 74, 50), "cart": (118, 104, 86),
+          "wood": (92, 78, 62), "barrel": (96, 70, 46), "iron": (108, 110, 116), "skin": (150, 116, 92),
+          "hair_rand": (122, 62, 36), "hair_tam": (168, 166, 160), "bela_dark": (52, 38, 28)},
+   # Bela first and weighted: led by the cart's wording ("spoked wheels"), her rump and Rand's quiver became wheels.
+   # Dec 31: no wheel wording at all (the cart's wheels show edge-on from behind), and weaker edges: with the barrels'
+   # rounds and Tam's cloak in the guide, every oval became a cartwheel
+   pos=("seen from behind, walking away down a dirt road: (" + cards.block("bela", "Far block") + ", seen from behind, her broad brown "
+        "hindquarters between the shafts:1.2), pulling a small wooden farm cart with low plank sides and an open back, "
+        "weathered grey-brown wood, (" + cards.block("tam-cart", "Load, Ch. 1") + ":1.1); (on the right, walking beside "
+        "the cart, " + cards.block("rand", "Far block") + ":1.1); (on the left, walking beside the cart, "
+        + cards.block("tam", "Far block").replace(" grey-haired", "") + ":1.1), cold grey overcast morning, flat dull "
+        "light, muted earth colours, faint shadows on the road"),
    neg=("faces, looking at the viewer, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the "
         "horse, armor, black cloak, black robe, dark hooded figure, monk, glow, halo, rim light, golden light, warm "
-        "light, sunset, orange, saturated colours, white outline, man shaped like a barrel, two grey-haired men, extra wheels, wheel on the horse, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, "
+        "light, sunset, orange, saturated colours, white outline, man shaped like a barrel, hood up, hooded head, third man, person sitting on the cart, upright barrels, extra wheels, wheel on the horse, cartwheel, wheel on a man, round shield, barrel ends like wheels, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, "
         + cards.avoid("tam-cart") + ", " + cards.avoid("bela", drop=("tall",)))),
+
+ # panel 4: each man repainted at 2x over the base (p04-front-s14), with his card's identity and clothes and his body
+ # reference through IP-Adapter. In the base both men came out young and red-haired: the right one is Tam. The face,
+ # hair and cloak colours are painted from the block-out (skin and hair materials, Dec 31)
+ # (box up to the spear's blade; the reference at 0.45 copied its vest and dropped the cloak)
+ "front-tam": dict(view="front", box=(540, 330, 832, 1060), size=(448, 1120), denoise=0.8, grim=0.4,
+   mats=["tam", "skin", "hair_tam", "iron"], grow=41, depth_cn=(0.45, 0.55), edges_cn=(0.3, 0.5),
+   # his cloak a greyer, darker brown than the card's far colour: in Bela's brown it was drawn as a second horse
+   paint={"tam": (78, 68, 58), "skin": (150, 116, 92), "hair_tam": (168, 166, 160), "wood": (84, 64, 44), "iron": (92, 94, 98)},
+   ref="characters/tam/ref/tam-body.png", ref_w=(0.3, "linear", 0.6), neg_base=NEG.replace("horse, horses, cattle, animals, people, ", ""),
+   pos=("eye-level front view, walking toward the viewer on a forest dirt road beside a brown mare, "
+        "(" + cards.block("tam", "Identity") + ":1.2), "
+        + cards.block("tam", "Clothes, Ch. 1–4") + ", (a long brown wool cloak over his shoulders flapping out to the "
+        "side like a banner in the strong wind:1.3), (in his left hand a tall plain wooden spear held upright as a walking "
+        "staff, taller than he is, a broad leaf-shaped iron blade at the top:1.2), his face toward the viewer, cold grey "
+        "light, muted earth colours"),
+   neg=("young man, youth, red hair, auburn hair, ginger, woman, fur, animal pelt, barrel, hood, vest without cloak, short stick, sword, second horse, horse behind him, glow, glowing, light, lantern, "
+        + cards.avoid("tam"))),
+ "front-rand": dict(view="front", box=(30, 470, 310, 1060), size=(528, 1112), denoise=0.8, grim=0.4,
+   mats=["rand", "skin", "hair_rand", "wood"], grow=41, depth_cn=(0.45, 0.55), edges_cn=(0.25, 0.45),
+   paint={"rand": (128, 104, 76), "skin": (160, 124, 98), "hair_rand": (122, 62, 36), "wood": (92, 70, 48)},
+   ref="characters/rand/ref/rand-body.png", ref_w=(0.25, "linear", 0.6),   # (0.45 copied its vest and scarf, no cloak) neg_base=NEG.replace("horse, horses, cattle, animals, people, ", ""),
+   pos=("eye-level front view, walking toward the viewer on a forest dirt road, "
+        "(" + cards.block("rand", "Identity") + ":1.1), (hunched against the cold wind, one hand tugging at his chest a long "
+        "heavy earth-brown hooded wool cloak that falls below his knees and wraps around him:1.35), " + cards.block("rand", "Clothes, Ch. 1–4")
+        + ", (a long plain curved wooden longbow held low in his other hand:1.2), his face toward the viewer, cold grey "
+        "light, muted earth colours"),
+   neg=("grey hair, white hair, old man, forked stick, staff, walking stick, spear, short cape, capelet, scarf, vest, crossbow, white halo, glow, white background, pretty, delicate, feminine, "
+        + cards.avoid("rand"))),
+
+ # panel 4's hidden sign: the rider some 80 m back down the road, drawn 10x and pasted faint (haze toward the fog). The
+ # block-out speck is the mask and the guide; his look from characters/rider/look.md, the still cloak above all
+ "front-rider": dict(view="front", box=(274, 540, 374, 640), size=(1024, 1024), denoise=0.85, grim=0.4,
+   mats=["rider"], grow=9, depth_cn=(0.4, 0.5), edges_cn=(0.0, 0.0), paste_grow=5, haze=0.45,
+   paint={"rider": (26, 26, 28)},
+   pos=("far away on a misty forest dirt road, (" + cards.block("rider", "Identity") + ":1.2), standing still, facing "
+        "the viewer, half lost in thick grey fog, bare trees, cold flat grey light"),
+   neg=("glowing eyes, face, red, light, white horse, two riders, people walking, cart, " + cards.avoid("rider"))),
 
  # panel 3, rejected (the patches read as mist): "patches of old snow in deep shade" (storyboard). Guide patches in the hollows of
  # p03-road-s3, small and few: ink-wash turns any snow wording into a white snowfield
@@ -129,7 +171,7 @@ def graph(r, crop, mask, depth, edges, seed):
      "3": {"class_type": "LoraLoader", "inputs": {"model": ["2", 0], "clip": ["2", 1], "lora_name": GRIM, "strength_model": r["grim"], "strength_clip": r["grim"]}},
      "27": {"class_type": "DifferentialDiffusion", "inputs": {"model": ["43", 0] if r.get("ref") else ["3", 0]}},
      "4": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 1], "text": STYLE + ", " + r["pos"]}},
-     "5": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 1], "text": NEG + ", " + r["neg"]}},
+     "5": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 1], "text": r.get("neg_base", NEG) + ", " + r["neg"]}},
      "10": {"class_type": "LoadImage", "inputs": {"image": crop}},
      "11": {"class_type": "LoadImageMask", "inputs": {"image": mask, "channel": "red"}},
      "12": {"class_type": "VAEEncode", "inputs": {"pixels": ["10", 0], "vae": ["1", 2]}},
@@ -197,11 +239,15 @@ if r.get("zoom"):   # only the travellers' own outlines guide: the coarse terrai
     edges_im = ImageChops.multiply(edges_im, near)
 if r.get("paint"):  # a flat colour guide: their colours on the crop, and the cast shadows darkening the road
     a = np.asarray(crop, np.float32)
-    sh = np.asarray(Image.fromarray((sel(["shadow"]) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(2)), np.float32)[..., None] / 255
+    sh = np.asarray(fit(Image.fromarray((sel(["shadow"]) * 255).astype(np.uint8))).filter(ImageFilter.GaussianBlur(2)), np.float32)[..., None] / 255
     a = a * (1 - 0.5 * sh)
     for k, col in r["paint"].items():
-        mk = np.asarray(Image.fromarray((sel([k]) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.5)), np.float32)[..., None] / 255
-        shade = np.asarray(Image.open(gdir("clay")).convert("L"), np.float32)[..., None] / 160
+        mk = np.asarray(fit(Image.fromarray((sel([k]) * 255).astype(np.uint8))).filter(ImageFilter.GaussianBlur(1.5)), np.float32)[..., None] / 255
+        shade = np.asarray(fit(Image.open(gdir("clay")).convert("L")), np.float32)[..., None] / 160   # (fit: whole-panel regions)
+        if r.get("paint_norm"):   # light and shade around the card colour itself (each material's mean shade = 1): with
+            # a fixed divisor every dark clay colour became the same near-black brown
+            sk = shade[..., 0][np.asarray(fit(Image.fromarray((sel([k]) * 255).astype(np.uint8)))) > 127]
+            shade = np.clip(shade / max(sk.mean(), 1e-3) if sk.size else shade, 0.6, 1.3)
         a = a * (1 - mk) + np.clip(np.asarray(col, np.float32) * shade, 0, 255) * mk
     for k, (col, frac) in r.get("heads", {}).items():   # the top of a figure is its head: paint the hair there
         ys = np.nonzero(sel([k]).any(1))[0]; top = ys.min() + frac * (ys.max() - ys.min())
@@ -270,6 +316,6 @@ for seed in seeds:
     comp.save(os.path.join(out, f"{os.path.splitext(os.path.basename(base_p))[0]}-{name}-s{seed}.png"))
     print("saved %s (%.0fs)" % (os.path.basename(fn), time.time() - t0), flush=True)
     log.append(dict(region=name, seed=seed, base=os.path.basename(base_p), **{k: v for k, v in r.items() if k not in ("mats", "paint", "heads", "paint_dots", "dot_cones", "dot_sticks")}, paint_dots=r.get("paint_dots"), heads=r.get("heads"), paint=r.get("paint"),
-                    mats=r["mats"], positive=STYLE + ", " + r["pos"], negative=NEG + ", " + r["neg"]))
+                    mats=r["mats"], positive=STYLE + ", " + r["pos"], negative=r.get("neg_base", NEG) + ", " + r["neg"]))
 json.dump(log, open(os.path.join(out, f"settings-{name}.json"), "w"), indent=1)
 print("done")

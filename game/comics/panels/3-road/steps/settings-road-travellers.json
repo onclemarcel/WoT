@@ -1,0 +1,662 @@
+[
+ {
+  "region": "road-travellers",
+  "seed": 1,
+  "base": "p03-road-s1.png",
+  "view": "roadtrav",
+  "zoom": true,
+  "box": [
+   588,
+   460,
+   728,
+   572
+  ],
+  "size": [
+   1120,
+   896
+  ],
+  "denoise": 0.75,
+  "grim": 0.3,
+  "grow": 17,
+  "tone": null,
+  "paste_grow": 9,
+  "shadow_darken": 0.35,
+  "haze": 0.22,
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges_cn": [
+   0.45,
+   0.6
+  ],
+  "paint_norm": true,
+  "pos": "seen from behind, walking away down a dirt road: (a small shaggy brown farm mare in cart harness, head low, seen from behind, her broad brown hindquarters between the shafts:1.2), pulling a small wooden farm cart with low plank sides and an open back, weathered grey-brown wood, (eight small oak barrels of cider with iron hoops lying on their sides in the cart bed, two smaller dark brandy casks lying on top:1.1); (on the right, walking beside the cart, a tall lean young man in a long earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip:1.1); (on the left, walking beside the cart, a stocky broad-shouldered bareheaded man in a flapping light brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff:1.1), cold grey overcast morning, flat dull light, muted earth colours, faint shadows on the road",
+  "neg": "faces, looking at the viewer, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black robe, dark hooded figure, monk, glow, halo, rim light, golden light, warm light, sunset, orange, saturated colours, white outline, man shaped like a barrel, hood up, hooded head, third man, person sitting on the cart, upright barrels, extra wheels, wheel on the horse, cartwheel, wheel on a man, round shield, barrel ends like wheels, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, four wheels, wagon, covered wagon, canopy, seat, driver, man sitting on the cart, crates, sacks, large barrels, painted cart, ox, sleek, glossy coat, thoroughbred, racehorse, Arabian, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rand": [
+    112,
+    80,
+    56
+   ],
+   "tam": [
+    140,
+    114,
+    86
+   ],
+   "bela": [
+    104,
+    74,
+    50
+   ],
+   "cart": [
+    118,
+    104,
+    86
+   ],
+   "wood": [
+    92,
+    78,
+    62
+   ],
+   "barrel": [
+    96,
+    70,
+    46
+   ],
+   "iron": [
+    108,
+    110,
+    116
+   ],
+   "skin": [
+    150,
+    116,
+    92
+   ],
+   "hair_rand": [
+    122,
+    62,
+    36
+   ],
+   "hair_tam": [
+    168,
+    166,
+    160
+   ],
+   "bela_dark": [
+    52,
+    38,
+    28
+   ]
+  },
+  "mats": [
+   "bela",
+   "bela_dark",
+   "cart",
+   "barrel",
+   "rand",
+   "tam",
+   "wood",
+   "iron",
+   "skin",
+   "hair_rand",
+   "hair_tam",
+   "shadow"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from behind, walking away down a dirt road: (a small shaggy brown farm mare in cart harness, head low, seen from behind, her broad brown hindquarters between the shafts:1.2), pulling a small wooden farm cart with low plank sides and an open back, weathered grey-brown wood, (eight small oak barrels of cider with iron hoops lying on their sides in the cart bed, two smaller dark brandy casks lying on top:1.1); (on the right, walking beside the cart, a tall lean young man in a long earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip:1.1); (on the left, walking beside the cart, a stocky broad-shouldered bareheaded man in a flapping light brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff:1.1), cold grey overcast morning, flat dull light, muted earth colours, faint shadows on the road",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, faces, looking at the viewer, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black robe, dark hooded figure, monk, glow, halo, rim light, golden light, warm light, sunset, orange, saturated colours, white outline, man shaped like a barrel, hood up, hooded head, third man, person sitting on the cart, upright barrels, extra wheels, wheel on the horse, cartwheel, wheel on a man, round shield, barrel ends like wheels, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, four wheels, wagon, covered wagon, canopy, seat, driver, man sitting on the cart, crates, sacks, large barrels, painted cart, ox, sleek, glossy coat, thoroughbred, racehorse, Arabian, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs"
+ },
+ {
+  "region": "road-travellers",
+  "seed": 2,
+  "base": "p03-road-s1.png",
+  "view": "roadtrav",
+  "zoom": true,
+  "box": [
+   588,
+   460,
+   728,
+   572
+  ],
+  "size": [
+   1120,
+   896
+  ],
+  "denoise": 0.75,
+  "grim": 0.3,
+  "grow": 17,
+  "tone": null,
+  "paste_grow": 9,
+  "shadow_darken": 0.35,
+  "haze": 0.22,
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges_cn": [
+   0.45,
+   0.6
+  ],
+  "paint_norm": true,
+  "pos": "seen from behind, walking away down a dirt road: (a small shaggy brown farm mare in cart harness, head low, seen from behind, her broad brown hindquarters between the shafts:1.2), pulling a small wooden farm cart with low plank sides and an open back, weathered grey-brown wood, (eight small oak barrels of cider with iron hoops lying on their sides in the cart bed, two smaller dark brandy casks lying on top:1.1); (on the right, walking beside the cart, a tall lean young man in a long earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip:1.1); (on the left, walking beside the cart, a stocky broad-shouldered bareheaded man in a flapping light brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff:1.1), cold grey overcast morning, flat dull light, muted earth colours, faint shadows on the road",
+  "neg": "faces, looking at the viewer, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black robe, dark hooded figure, monk, glow, halo, rim light, golden light, warm light, sunset, orange, saturated colours, white outline, man shaped like a barrel, hood up, hooded head, third man, person sitting on the cart, upright barrels, extra wheels, wheel on the horse, cartwheel, wheel on a man, round shield, barrel ends like wheels, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, four wheels, wagon, covered wagon, canopy, seat, driver, man sitting on the cart, crates, sacks, large barrels, painted cart, ox, sleek, glossy coat, thoroughbred, racehorse, Arabian, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rand": [
+    112,
+    80,
+    56
+   ],
+   "tam": [
+    140,
+    114,
+    86
+   ],
+   "bela": [
+    104,
+    74,
+    50
+   ],
+   "cart": [
+    118,
+    104,
+    86
+   ],
+   "wood": [
+    92,
+    78,
+    62
+   ],
+   "barrel": [
+    96,
+    70,
+    46
+   ],
+   "iron": [
+    108,
+    110,
+    116
+   ],
+   "skin": [
+    150,
+    116,
+    92
+   ],
+   "hair_rand": [
+    122,
+    62,
+    36
+   ],
+   "hair_tam": [
+    168,
+    166,
+    160
+   ],
+   "bela_dark": [
+    52,
+    38,
+    28
+   ]
+  },
+  "mats": [
+   "bela",
+   "bela_dark",
+   "cart",
+   "barrel",
+   "rand",
+   "tam",
+   "wood",
+   "iron",
+   "skin",
+   "hair_rand",
+   "hair_tam",
+   "shadow"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from behind, walking away down a dirt road: (a small shaggy brown farm mare in cart harness, head low, seen from behind, her broad brown hindquarters between the shafts:1.2), pulling a small wooden farm cart with low plank sides and an open back, weathered grey-brown wood, (eight small oak barrels of cider with iron hoops lying on their sides in the cart bed, two smaller dark brandy casks lying on top:1.1); (on the right, walking beside the cart, a tall lean young man in a long earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip:1.1); (on the left, walking beside the cart, a stocky broad-shouldered bareheaded man in a flapping light brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff:1.1), cold grey overcast morning, flat dull light, muted earth colours, faint shadows on the road",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, faces, looking at the viewer, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black robe, dark hooded figure, monk, glow, halo, rim light, golden light, warm light, sunset, orange, saturated colours, white outline, man shaped like a barrel, hood up, hooded head, third man, person sitting on the cart, upright barrels, extra wheels, wheel on the horse, cartwheel, wheel on a man, round shield, barrel ends like wheels, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, four wheels, wagon, covered wagon, canopy, seat, driver, man sitting on the cart, crates, sacks, large barrels, painted cart, ox, sleek, glossy coat, thoroughbred, racehorse, Arabian, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs"
+ },
+ {
+  "region": "road-travellers",
+  "seed": 3,
+  "base": "p03-road-s1.png",
+  "view": "roadtrav",
+  "zoom": true,
+  "box": [
+   588,
+   460,
+   728,
+   572
+  ],
+  "size": [
+   1120,
+   896
+  ],
+  "denoise": 0.75,
+  "grim": 0.3,
+  "grow": 17,
+  "tone": null,
+  "paste_grow": 9,
+  "shadow_darken": 0.35,
+  "haze": 0.22,
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges_cn": [
+   0.45,
+   0.6
+  ],
+  "paint_norm": true,
+  "pos": "seen from behind, walking away down a dirt road: (a small shaggy brown farm mare in cart harness, head low, seen from behind, her broad brown hindquarters between the shafts:1.2), pulling a small wooden farm cart with low plank sides and an open back, weathered grey-brown wood, (eight small oak barrels of cider with iron hoops lying on their sides in the cart bed, two smaller dark brandy casks lying on top:1.1); (on the right, walking beside the cart, a tall lean young man in a long earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip:1.1); (on the left, walking beside the cart, a stocky broad-shouldered bareheaded man in a flapping light brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff:1.1), cold grey overcast morning, flat dull light, muted earth colours, faint shadows on the road",
+  "neg": "faces, looking at the viewer, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black robe, dark hooded figure, monk, glow, halo, rim light, golden light, warm light, sunset, orange, saturated colours, white outline, man shaped like a barrel, hood up, hooded head, third man, person sitting on the cart, upright barrels, extra wheels, wheel on the horse, cartwheel, wheel on a man, round shield, barrel ends like wheels, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, four wheels, wagon, covered wagon, canopy, seat, driver, man sitting on the cart, crates, sacks, large barrels, painted cart, ox, sleek, glossy coat, thoroughbred, racehorse, Arabian, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rand": [
+    112,
+    80,
+    56
+   ],
+   "tam": [
+    140,
+    114,
+    86
+   ],
+   "bela": [
+    104,
+    74,
+    50
+   ],
+   "cart": [
+    118,
+    104,
+    86
+   ],
+   "wood": [
+    92,
+    78,
+    62
+   ],
+   "barrel": [
+    96,
+    70,
+    46
+   ],
+   "iron": [
+    108,
+    110,
+    116
+   ],
+   "skin": [
+    150,
+    116,
+    92
+   ],
+   "hair_rand": [
+    122,
+    62,
+    36
+   ],
+   "hair_tam": [
+    168,
+    166,
+    160
+   ],
+   "bela_dark": [
+    52,
+    38,
+    28
+   ]
+  },
+  "mats": [
+   "bela",
+   "bela_dark",
+   "cart",
+   "barrel",
+   "rand",
+   "tam",
+   "wood",
+   "iron",
+   "skin",
+   "hair_rand",
+   "hair_tam",
+   "shadow"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from behind, walking away down a dirt road: (a small shaggy brown farm mare in cart harness, head low, seen from behind, her broad brown hindquarters between the shafts:1.2), pulling a small wooden farm cart with low plank sides and an open back, weathered grey-brown wood, (eight small oak barrels of cider with iron hoops lying on their sides in the cart bed, two smaller dark brandy casks lying on top:1.1); (on the right, walking beside the cart, a tall lean young man in a long earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip:1.1); (on the left, walking beside the cart, a stocky broad-shouldered bareheaded man in a flapping light brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff:1.1), cold grey overcast morning, flat dull light, muted earth colours, faint shadows on the road",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, faces, looking at the viewer, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black robe, dark hooded figure, monk, glow, halo, rim light, golden light, warm light, sunset, orange, saturated colours, white outline, man shaped like a barrel, hood up, hooded head, third man, person sitting on the cart, upright barrels, extra wheels, wheel on the horse, cartwheel, wheel on a man, round shield, barrel ends like wheels, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, four wheels, wagon, covered wagon, canopy, seat, driver, man sitting on the cart, crates, sacks, large barrels, painted cart, ox, sleek, glossy coat, thoroughbred, racehorse, Arabian, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs"
+ },
+ {
+  "region": "road-travellers",
+  "seed": 4,
+  "base": "p03-road-s1.png",
+  "view": "roadtrav",
+  "zoom": true,
+  "box": [
+   588,
+   460,
+   728,
+   572
+  ],
+  "size": [
+   1120,
+   896
+  ],
+  "denoise": 0.75,
+  "grim": 0.3,
+  "grow": 17,
+  "tone": null,
+  "paste_grow": 9,
+  "shadow_darken": 0.35,
+  "haze": 0.22,
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges_cn": [
+   0.45,
+   0.6
+  ],
+  "paint_norm": true,
+  "pos": "seen from behind, walking away down a dirt road: (a small shaggy brown farm mare in cart harness, head low, seen from behind, her broad brown hindquarters between the shafts:1.2), pulling a small wooden farm cart with low plank sides and an open back, weathered grey-brown wood, (eight small oak barrels of cider with iron hoops lying on their sides in the cart bed, two smaller dark brandy casks lying on top:1.1); (on the right, walking beside the cart, a tall lean young man in a long earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip:1.1); (on the left, walking beside the cart, a stocky broad-shouldered bareheaded man in a flapping light brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff:1.1), cold grey overcast morning, flat dull light, muted earth colours, faint shadows on the road",
+  "neg": "faces, looking at the viewer, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black robe, dark hooded figure, monk, glow, halo, rim light, golden light, warm light, sunset, orange, saturated colours, white outline, man shaped like a barrel, hood up, hooded head, third man, person sitting on the cart, upright barrels, extra wheels, wheel on the horse, cartwheel, wheel on a man, round shield, barrel ends like wheels, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, four wheels, wagon, covered wagon, canopy, seat, driver, man sitting on the cart, crates, sacks, large barrels, painted cart, ox, sleek, glossy coat, thoroughbred, racehorse, Arabian, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rand": [
+    112,
+    80,
+    56
+   ],
+   "tam": [
+    140,
+    114,
+    86
+   ],
+   "bela": [
+    104,
+    74,
+    50
+   ],
+   "cart": [
+    118,
+    104,
+    86
+   ],
+   "wood": [
+    92,
+    78,
+    62
+   ],
+   "barrel": [
+    96,
+    70,
+    46
+   ],
+   "iron": [
+    108,
+    110,
+    116
+   ],
+   "skin": [
+    150,
+    116,
+    92
+   ],
+   "hair_rand": [
+    122,
+    62,
+    36
+   ],
+   "hair_tam": [
+    168,
+    166,
+    160
+   ],
+   "bela_dark": [
+    52,
+    38,
+    28
+   ]
+  },
+  "mats": [
+   "bela",
+   "bela_dark",
+   "cart",
+   "barrel",
+   "rand",
+   "tam",
+   "wood",
+   "iron",
+   "skin",
+   "hair_rand",
+   "hair_tam",
+   "shadow"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from behind, walking away down a dirt road: (a small shaggy brown farm mare in cart harness, head low, seen from behind, her broad brown hindquarters between the shafts:1.2), pulling a small wooden farm cart with low plank sides and an open back, weathered grey-brown wood, (eight small oak barrels of cider with iron hoops lying on their sides in the cart bed, two smaller dark brandy casks lying on top:1.1); (on the right, walking beside the cart, a tall lean young man in a long earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip:1.1); (on the left, walking beside the cart, a stocky broad-shouldered bareheaded man in a flapping light brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff:1.1), cold grey overcast morning, flat dull light, muted earth colours, faint shadows on the road",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, faces, looking at the viewer, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black robe, dark hooded figure, monk, glow, halo, rim light, golden light, warm light, sunset, orange, saturated colours, white outline, man shaped like a barrel, hood up, hooded head, third man, person sitting on the cart, upright barrels, extra wheels, wheel on the horse, cartwheel, wheel on a man, round shield, barrel ends like wheels, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, four wheels, wagon, covered wagon, canopy, seat, driver, man sitting on the cart, crates, sacks, large barrels, painted cart, ox, sleek, glossy coat, thoroughbred, racehorse, Arabian, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs"
+ },
+ {
+  "region": "road-travellers",
+  "seed": 5,
+  "base": "p03-road-s1.png",
+  "view": "roadtrav",
+  "zoom": true,
+  "box": [
+   588,
+   460,
+   728,
+   572
+  ],
+  "size": [
+   1120,
+   896
+  ],
+  "denoise": 0.75,
+  "grim": 0.3,
+  "grow": 17,
+  "tone": null,
+  "paste_grow": 9,
+  "shadow_darken": 0.35,
+  "haze": 0.22,
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges_cn": [
+   0.45,
+   0.6
+  ],
+  "paint_norm": true,
+  "pos": "seen from behind, walking away down a dirt road: (a small shaggy brown farm mare in cart harness, head low, seen from behind, her broad brown hindquarters between the shafts:1.2), pulling a small wooden farm cart with low plank sides and an open back, weathered grey-brown wood, (eight small oak barrels of cider with iron hoops lying on their sides in the cart bed, two smaller dark brandy casks lying on top:1.1); (on the right, walking beside the cart, a tall lean young man in a long earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip:1.1); (on the left, walking beside the cart, a stocky broad-shouldered bareheaded man in a flapping light brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff:1.1), cold grey overcast morning, flat dull light, muted earth colours, faint shadows on the road",
+  "neg": "faces, looking at the viewer, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black robe, dark hooded figure, monk, glow, halo, rim light, golden light, warm light, sunset, orange, saturated colours, white outline, man shaped like a barrel, hood up, hooded head, third man, person sitting on the cart, upright barrels, extra wheels, wheel on the horse, cartwheel, wheel on a man, round shield, barrel ends like wheels, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, four wheels, wagon, covered wagon, canopy, seat, driver, man sitting on the cart, crates, sacks, large barrels, painted cart, ox, sleek, glossy coat, thoroughbred, racehorse, Arabian, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rand": [
+    112,
+    80,
+    56
+   ],
+   "tam": [
+    140,
+    114,
+    86
+   ],
+   "bela": [
+    104,
+    74,
+    50
+   ],
+   "cart": [
+    118,
+    104,
+    86
+   ],
+   "wood": [
+    92,
+    78,
+    62
+   ],
+   "barrel": [
+    96,
+    70,
+    46
+   ],
+   "iron": [
+    108,
+    110,
+    116
+   ],
+   "skin": [
+    150,
+    116,
+    92
+   ],
+   "hair_rand": [
+    122,
+    62,
+    36
+   ],
+   "hair_tam": [
+    168,
+    166,
+    160
+   ],
+   "bela_dark": [
+    52,
+    38,
+    28
+   ]
+  },
+  "mats": [
+   "bela",
+   "bela_dark",
+   "cart",
+   "barrel",
+   "rand",
+   "tam",
+   "wood",
+   "iron",
+   "skin",
+   "hair_rand",
+   "hair_tam",
+   "shadow"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from behind, walking away down a dirt road: (a small shaggy brown farm mare in cart harness, head low, seen from behind, her broad brown hindquarters between the shafts:1.2), pulling a small wooden farm cart with low plank sides and an open back, weathered grey-brown wood, (eight small oak barrels of cider with iron hoops lying on their sides in the cart bed, two smaller dark brandy casks lying on top:1.1); (on the right, walking beside the cart, a tall lean young man in a long earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip:1.1); (on the left, walking beside the cart, a stocky broad-shouldered bareheaded man in a flapping light brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff:1.1), cold grey overcast morning, flat dull light, muted earth colours, faint shadows on the road",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, faces, looking at the viewer, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black robe, dark hooded figure, monk, glow, halo, rim light, golden light, warm light, sunset, orange, saturated colours, white outline, man shaped like a barrel, hood up, hooded head, third man, person sitting on the cart, upright barrels, extra wheels, wheel on the horse, cartwheel, wheel on a man, round shield, barrel ends like wheels, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, four wheels, wagon, covered wagon, canopy, seat, driver, man sitting on the cart, crates, sacks, large barrels, painted cart, ox, sleek, glossy coat, thoroughbred, racehorse, Arabian, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs"
+ },
+ {
+  "region": "road-travellers",
+  "seed": 6,
+  "base": "p03-road-s1.png",
+  "view": "roadtrav",
+  "zoom": true,
+  "box": [
+   588,
+   460,
+   728,
+   572
+  ],
+  "size": [
+   1120,
+   896
+  ],
+  "denoise": 0.75,
+  "grim": 0.3,
+  "grow": 17,
+  "tone": null,
+  "paste_grow": 9,
+  "shadow_darken": 0.35,
+  "haze": 0.22,
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges_cn": [
+   0.45,
+   0.6
+  ],
+  "paint_norm": true,
+  "pos": "seen from behind, walking away down a dirt road: (a small shaggy brown farm mare in cart harness, head low, seen from behind, her broad brown hindquarters between the shafts:1.2), pulling a small wooden farm cart with low plank sides and an open back, weathered grey-brown wood, (eight small oak barrels of cider with iron hoops lying on their sides in the cart bed, two smaller dark brandy casks lying on top:1.1); (on the right, walking beside the cart, a tall lean young man in a long earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip:1.1); (on the left, walking beside the cart, a stocky broad-shouldered bareheaded man in a flapping light brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff:1.1), cold grey overcast morning, flat dull light, muted earth colours, faint shadows on the road",
+  "neg": "faces, looking at the viewer, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black robe, dark hooded figure, monk, glow, halo, rim light, golden light, warm light, sunset, orange, saturated colours, white outline, man shaped like a barrel, hood up, hooded head, third man, person sitting on the cart, upright barrels, extra wheels, wheel on the horse, cartwheel, wheel on a man, round shield, barrel ends like wheels, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, four wheels, wagon, covered wagon, canopy, seat, driver, man sitting on the cart, crates, sacks, large barrels, painted cart, ox, sleek, glossy coat, thoroughbred, racehorse, Arabian, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rand": [
+    112,
+    80,
+    56
+   ],
+   "tam": [
+    140,
+    114,
+    86
+   ],
+   "bela": [
+    104,
+    74,
+    50
+   ],
+   "cart": [
+    118,
+    104,
+    86
+   ],
+   "wood": [
+    92,
+    78,
+    62
+   ],
+   "barrel": [
+    96,
+    70,
+    46
+   ],
+   "iron": [
+    108,
+    110,
+    116
+   ],
+   "skin": [
+    150,
+    116,
+    92
+   ],
+   "hair_rand": [
+    122,
+    62,
+    36
+   ],
+   "hair_tam": [
+    168,
+    166,
+    160
+   ],
+   "bela_dark": [
+    52,
+    38,
+    28
+   ]
+  },
+  "mats": [
+   "bela",
+   "bela_dark",
+   "cart",
+   "barrel",
+   "rand",
+   "tam",
+   "wood",
+   "iron",
+   "skin",
+   "hair_rand",
+   "hair_tam",
+   "shadow"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from behind, walking away down a dirt road: (a small shaggy brown farm mare in cart harness, head low, seen from behind, her broad brown hindquarters between the shafts:1.2), pulling a small wooden farm cart with low plank sides and an open back, weathered grey-brown wood, (eight small oak barrels of cider with iron hoops lying on their sides in the cart bed, two smaller dark brandy casks lying on top:1.1); (on the right, walking beside the cart, a tall lean young man in a long earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip:1.1); (on the left, walking beside the cart, a stocky broad-shouldered bareheaded man in a flapping light brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff:1.1), cold grey overcast morning, flat dull light, muted earth colours, faint shadows on the road",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, faces, looking at the viewer, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black robe, dark hooded figure, monk, glow, halo, rim light, golden light, warm light, sunset, orange, saturated colours, white outline, man shaped like a barrel, hood up, hooded head, third man, person sitting on the cart, upright barrels, extra wheels, wheel on the horse, cartwheel, wheel on a man, round shield, barrel ends like wheels, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, four wheels, wagon, covered wagon, canopy, seat, driver, man sitting on the cart, crates, sacks, large barrels, painted cart, ox, sleek, glossy coat, thoroughbred, racehorse, Arabian, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs"
+ }
+]

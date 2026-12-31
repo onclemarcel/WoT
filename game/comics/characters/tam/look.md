@@ -48,16 +48,17 @@ Tam must not resemble any actor from the TV series or any published cover art.
 
 ## Seen small
 
-When Tam is under about 100 px tall, his outline is the spear: a tall staff with a broad iron blade on top, held upright beside a square, wide man. Without the blade, the staff passes to Rand's bow in the viewer's eye (style-test pass 39).
+When Tam is under about 100 px tall, his outline is the spear: a tall staff with a broad iron blade on top, held upright beside a square, wide man. Without the blade, the staff passes to Rand's bow in the viewer's eye (image log pass 39).
 
 | What must read | How |
 | --- | --- |
 | Square, wide, upright, average height | Block-out height 1.75 m, broad shoulders, straight back |
-| A brown cloak flapping out "like a banner" | Guide colour 100, 78, 56, streaming downwind from his shoulders |
+| A brown cloak flapping out "like a banner" | Streaming downwind from his shoulders. Guide colour 100, 78, 56 at first; panel 4 drew it a light tan brown, about 140, 114, 86, which panel 3 now follows: lighter than Rand's cloak and paler than Bela, so it is not read as part of the mare (Dec 31) |
+| Short grey hair, bareheaded | Hair guide 168, 166, 160 over the crown and the back of the head; never a hood (in panel 3 a brown head was read as a brown hood, Dec 31) |
 | The spear, upright, taller than he is, with a broad iron blade | A 2.2 m shaft and a pale grey leaf-shaped blade at the top, in the block-out |
 | Grizzled grey hair | Guide colour 168, 166, 160 on the head |
 
-- **Far block:** a stocky broad-shouldered grey-haired man in a flapping brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff
+- **Far block:** a stocky broad-shouldered bareheaded grey-haired man in a flapping light brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff
 
 ## Identity block for prompts
 

@@ -1,0 +1,134 @@
+[
+ {
+  "file": "p04-front-s13.png",
+  "shot": "front",
+  "seed": 13,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.4
+  },
+  "depth": "front-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "front-edges.png",
+  "edges_cn": [
+   0.3,
+   0.45
+  ],
+  "init": "front-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, eye-level front view of two men and a cart horse walking toward the viewer on a rock-strewn forest dirt road, (their faces toward the viewer:1.2), (in the middle a plain shaggy brown farm mare in worn leather cart harness with a padded collar, coming toward the viewer, head carried low:1.2), (on the left a tall lean young man of eighteen with short shaggy chestnut-auburn hair, hunched against the cold wind, tugging his long earth-brown hooded wool cloak tight around him:1.2), knee-length gray-green wool tunic, a plain wooden longbow in his other hand, a quiver at his hip, (on the right beyond the mare a stocky broad-shouldered man of fifty with short grizzled grey hair, upright, his brown wool cloak flapping in the wind like a banner:1.2), dark brown tunic, holding a tall wooden spear with a broad iron blade upright as a walking staff, behind them the empty road runs far back between leafless grey-brown trees, dark clumps of pines and a few pale dead trees into thick grey fog, dark brown forest floor of dead leaves, strong cold wind, early spring that feels like winter, crisp dark grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, back view, from behind, walking away, riding, man on horseback, saddle, rider in the foreground, crowd, extra people, child, woman, four wheels, wagon, canopy, driver, man sitting on the cart, red clothing, maroon, black hair, white hair on the young man, beard, long hair, hood up, armor, helmet, shield, crossbow, sword, pitchfork, lamp post, lantern, street lamp, barrel in the foreground, large wheel, sleek horse, glossy coat, white horse, black horse, extra legs, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ },
+ {
+  "file": "p04-front-s14.png",
+  "shot": "front",
+  "seed": 14,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.4
+  },
+  "depth": "front-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "front-edges.png",
+  "edges_cn": [
+   0.3,
+   0.45
+  ],
+  "init": "front-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, eye-level front view of two men and a cart horse walking toward the viewer on a rock-strewn forest dirt road, (their faces toward the viewer:1.2), (in the middle a plain shaggy brown farm mare in worn leather cart harness with a padded collar, coming toward the viewer, head carried low:1.2), (on the left a tall lean young man of eighteen with short shaggy chestnut-auburn hair, hunched against the cold wind, tugging his long earth-brown hooded wool cloak tight around him:1.2), knee-length gray-green wool tunic, a plain wooden longbow in his other hand, a quiver at his hip, (on the right beyond the mare a stocky broad-shouldered man of fifty with short grizzled grey hair, upright, his brown wool cloak flapping in the wind like a banner:1.2), dark brown tunic, holding a tall wooden spear with a broad iron blade upright as a walking staff, behind them the empty road runs far back between leafless grey-brown trees, dark clumps of pines and a few pale dead trees into thick grey fog, dark brown forest floor of dead leaves, strong cold wind, early spring that feels like winter, crisp dark grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, back view, from behind, walking away, riding, man on horseback, saddle, rider in the foreground, crowd, extra people, child, woman, four wheels, wagon, canopy, driver, man sitting on the cart, red clothing, maroon, black hair, white hair on the young man, beard, long hair, hood up, armor, helmet, shield, crossbow, sword, pitchfork, lamp post, lantern, street lamp, barrel in the foreground, large wheel, sleek horse, glossy coat, white horse, black horse, extra legs, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ },
+ {
+  "file": "p04-front-s15.png",
+  "shot": "front",
+  "seed": 15,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.4
+  },
+  "depth": "front-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "front-edges.png",
+  "edges_cn": [
+   0.3,
+   0.45
+  ],
+  "init": "front-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, eye-level front view of two men and a cart horse walking toward the viewer on a rock-strewn forest dirt road, (their faces toward the viewer:1.2), (in the middle a plain shaggy brown farm mare in worn leather cart harness with a padded collar, coming toward the viewer, head carried low:1.2), (on the left a tall lean young man of eighteen with short shaggy chestnut-auburn hair, hunched against the cold wind, tugging his long earth-brown hooded wool cloak tight around him:1.2), knee-length gray-green wool tunic, a plain wooden longbow in his other hand, a quiver at his hip, (on the right beyond the mare a stocky broad-shouldered man of fifty with short grizzled grey hair, upright, his brown wool cloak flapping in the wind like a banner:1.2), dark brown tunic, holding a tall wooden spear with a broad iron blade upright as a walking staff, behind them the empty road runs far back between leafless grey-brown trees, dark clumps of pines and a few pale dead trees into thick grey fog, dark brown forest floor of dead leaves, strong cold wind, early spring that feels like winter, crisp dark grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, back view, from behind, walking away, riding, man on horseback, saddle, rider in the foreground, crowd, extra people, child, woman, four wheels, wagon, canopy, driver, man sitting on the cart, red clothing, maroon, black hair, white hair on the young man, beard, long hair, hood up, armor, helmet, shield, crossbow, sword, pitchfork, lamp post, lantern, street lamp, barrel in the foreground, large wheel, sleek horse, glossy coat, white horse, black horse, extra legs, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ },
+ {
+  "file": "p04-front-s16.png",
+  "shot": "front",
+  "seed": 16,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.4
+  },
+  "depth": "front-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "front-edges.png",
+  "edges_cn": [
+   0.3,
+   0.45
+  ],
+  "init": "front-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, eye-level front view of two men and a cart horse walking toward the viewer on a rock-strewn forest dirt road, (their faces toward the viewer:1.2), (in the middle a plain shaggy brown farm mare in worn leather cart harness with a padded collar, coming toward the viewer, head carried low:1.2), (on the left a tall lean young man of eighteen with short shaggy chestnut-auburn hair, hunched against the cold wind, tugging his long earth-brown hooded wool cloak tight around him:1.2), knee-length gray-green wool tunic, a plain wooden longbow in his other hand, a quiver at his hip, (on the right beyond the mare a stocky broad-shouldered man of fifty with short grizzled grey hair, upright, his brown wool cloak flapping in the wind like a banner:1.2), dark brown tunic, holding a tall wooden spear with a broad iron blade upright as a walking staff, behind them the empty road runs far back between leafless grey-brown trees, dark clumps of pines and a few pale dead trees into thick grey fog, dark brown forest floor of dead leaves, strong cold wind, early spring that feels like winter, crisp dark grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, back view, from behind, walking away, riding, man on horseback, saddle, rider in the foreground, crowd, extra people, child, woman, four wheels, wagon, canopy, driver, man sitting on the cart, red clothing, maroon, black hair, white hair on the young man, beard, long hair, hood up, armor, helmet, shield, crossbow, sword, pitchfork, lamp post, lantern, street lamp, barrel in the foreground, large wheel, sleek horse, glossy coat, white horse, black horse, extra legs, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ }
+]

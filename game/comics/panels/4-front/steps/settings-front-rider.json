@@ -1,0 +1,182 @@
+[
+ {
+  "region": "front-rider",
+  "seed": 1,
+  "base": "p04-front-s14 + front-tam s9 + front-rand s5",
+  "view": "front",
+  "box": [
+   274,
+   540,
+   374,
+   640
+  ],
+  "size": [
+   1024,
+   1024
+  ],
+  "denoise": 0.85,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.4,
+   0.5
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "paste_grow": 5,
+  "haze": 0.45,
+  "pos": "far away on a misty forest dirt road, (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), standing still, facing the viewer, half lost in thick grey fog, bare trees, cold flat grey light",
+  "neg": "glowing eyes, face, red, light, white horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rider": [
+    26,
+    26,
+    28
+   ]
+  },
+  "mats": [
+   "rider"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, far away on a misty forest dirt road, (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), standing still, facing the viewer, half lost in thick grey fog, bare trees, cold flat grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, glowing eyes, face, red, light, white horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse"
+ },
+ {
+  "region": "front-rider",
+  "seed": 2,
+  "base": "p04-front-s14 + front-tam s9 + front-rand s5",
+  "view": "front",
+  "box": [
+   274,
+   540,
+   374,
+   640
+  ],
+  "size": [
+   1024,
+   1024
+  ],
+  "denoise": 0.85,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.4,
+   0.5
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "paste_grow": 5,
+  "haze": 0.45,
+  "pos": "far away on a misty forest dirt road, (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), standing still, facing the viewer, half lost in thick grey fog, bare trees, cold flat grey light",
+  "neg": "glowing eyes, face, red, light, white horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rider": [
+    26,
+    26,
+    28
+   ]
+  },
+  "mats": [
+   "rider"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, far away on a misty forest dirt road, (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), standing still, facing the viewer, half lost in thick grey fog, bare trees, cold flat grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, glowing eyes, face, red, light, white horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse"
+ },
+ {
+  "region": "front-rider",
+  "seed": 3,
+  "base": "p04-front-s14 + front-tam s9 + front-rand s5",
+  "view": "front",
+  "box": [
+   274,
+   540,
+   374,
+   640
+  ],
+  "size": [
+   1024,
+   1024
+  ],
+  "denoise": 0.85,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.4,
+   0.5
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "paste_grow": 5,
+  "haze": 0.45,
+  "pos": "far away on a misty forest dirt road, (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), standing still, facing the viewer, half lost in thick grey fog, bare trees, cold flat grey light",
+  "neg": "glowing eyes, face, red, light, white horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rider": [
+    26,
+    26,
+    28
+   ]
+  },
+  "mats": [
+   "rider"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, far away on a misty forest dirt road, (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), standing still, facing the viewer, half lost in thick grey fog, bare trees, cold flat grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, glowing eyes, face, red, light, white horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse"
+ },
+ {
+  "region": "front-rider",
+  "seed": 4,
+  "base": "p04-front-s14 + front-tam s9 + front-rand s5",
+  "view": "front",
+  "box": [
+   274,
+   540,
+   374,
+   640
+  ],
+  "size": [
+   1024,
+   1024
+  ],
+  "denoise": 0.85,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.4,
+   0.5
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "paste_grow": 5,
+  "haze": 0.45,
+  "pos": "far away on a misty forest dirt road, (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), standing still, facing the viewer, half lost in thick grey fog, bare trees, cold flat grey light",
+  "neg": "glowing eyes, face, red, light, white horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rider": [
+    26,
+    26,
+    28
+   ]
+  },
+  "mats": [
+   "rider"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, far away on a misty forest dirt road, (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), standing still, facing the viewer, half lost in thick grey fog, bare trees, cold flat grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, glowing eyes, face, red, light, white horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse"
+ }
+]

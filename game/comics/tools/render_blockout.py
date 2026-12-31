@@ -46,6 +46,31 @@ SHOTS = {
         "snowfield, deep snow, snow-covered road, snowy ground, white ground, snow-covered forest floor, river, sunset, "
         "rock spires, standing stones, pillars, birch trees, burnt forest, trees in rows, one kind of tree only, mountains, "
         "hills, ridges, valley, moon, full moon, pale ground, walkers")),
+ # panel 4: eye level, ahead of the group, looking back west along the road (front view of the farm block-out). Rand
+ # near and left, Bela in the middle, Tam beyond her on the right; the rider is a speck far down the road, kept out of
+ # the prompt (a named rider grows large) and made faint in a region repaint. Clothes and hair from the cards.
+ "front": dict(prefix="p04-front", w=832, h=1216, grim=0.4, depth="front-depth.png", edges="front-edges.png",
+   depth_cn=(0.55, 0.6), edges_cn=(0.3, 0.45), init="front-paint.png", denoise=0.8,
+   ref="locations/westwood/ref-westwood-near.png", ref_w=(0.25, "style transfer", 1.0),
+   pos=("eye-level front view of two men and a cart horse walking toward the viewer on a rock-strewn forest dirt road, "
+        "(their faces toward the viewer:1.2), "
+        "(in the middle a plain shaggy brown farm mare in worn leather cart harness with a padded collar, coming toward the "
+        "viewer, head carried low:1.2), "
+        "(on the left a tall lean young man of eighteen with short shaggy chestnut-auburn hair, hunched against the cold wind, "
+        "tugging his long earth-brown hooded wool cloak tight around him:1.2), knee-length gray-green wool tunic, a plain wooden "
+        "longbow in his other hand, a quiver at his hip, "
+        "(on the right beyond the mare a stocky broad-shouldered man of fifty with short grizzled grey hair, upright, his brown "
+        "wool cloak flapping in the wind like a banner:1.2), dark brown tunic, holding a tall wooden spear with a broad iron "
+        "blade upright as a walking staff, "
+        "behind them the empty road runs far back between leafless grey-brown trees, dark clumps of pines and a few pale dead "
+        "trees into thick grey fog, dark brown forest floor of dead leaves, strong cold wind, early spring that feels like "
+        "winter, crisp dark grey light"),
+   neg=("text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, "
+        "back view, from behind, walking away, riding, man on horseback, saddle, rider in the foreground, crowd, extra people, child, woman, four wheels, wagon, "
+        "canopy, driver, man sitting on the cart, red clothing, maroon, black hair, white hair on the young man, beard, long hair, hood up, armor, helmet, "
+        "shield, crossbow, sword, pitchfork, lamp post, lantern, street lamp, barrel in the foreground, large wheel, sleek horse, glossy coat, white horse, black horse, extra legs, green leaves, "
+        "autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, "
+        "trees in rows, birch trees")),
  "eagle": dict(prefix="p01b-eagle", w=1344, h=768, depth="eagle-depth.png", edges="eagle-edges.png",
    depth_cn=(0.6, 0.6), edges_cn=(0.45, 0.55),
    pos=("aerial view from high above, bird's eye view, (a vast dense forest of countless leafless grey treetops covering the land:1.3), "

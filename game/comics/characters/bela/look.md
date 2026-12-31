@@ -55,12 +55,12 @@ Names and colours from Ch. 10, 13 and 18 of the local text. The contrast rests o
 
 ## Seen small
 
-At under about 100 px, Bela is a brown horse shape in harness, head low, between the two men and in front of the cart. Seen straight from behind, the cart's load hides her and the model paints her back as a third person: turn the group a little so she shows beside the cart (style-test pass 38).
+At under about 100 px, Bela is a brown horse shape in harness, head low, between the two men and in front of the cart. Seen straight from behind, the cart's load hides her and the model paints her back as a third person (passes 38 and 64–69). Since Dec 31 the block-out gives her a split rump (two haunches), a dark tail between the shafts and a neck no higher than her back, and the group follows the painted road's lean a few degrees, so her flank shows; the cart still runs along the road (pass 70).
 
 | What must read | How |
 | --- | --- |
 | A horse, smaller than a riding horse, head low | Withers at Tam's chest (1.47 m); neck sloping down |
-| Shaggy mid-brown | Guide colour 104, 74, 50 |
+| Shaggy mid-brown | Guide colour 104, 74, 50; tail (and mane) 52, 38, 28. Keep the men's cloaks off her brown, or a cloak beside her becomes a second horse (image log pass 58) |
 | In harness to the cart | The shafts and collar in the block-out |
 
 - **Far block:** a small shaggy brown farm mare in cart harness, head low

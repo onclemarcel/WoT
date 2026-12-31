@@ -30,7 +30,7 @@ The Westwood is a tangled, mostly bare forest at the end of a winter that will n
 | Ground | — | Brown dead leaves and bare earth, grey stone outcrops, rust-brown bramble over the stones | Under all of it |
 | Old snow | — | Small dirty white patches | Only in the shade of the evergreen clumps, on their north side |
 
-Panel 1 (`style-test/p01a-panorama-best-2x.png`) is the standard; the user approved its mix of evergreens, brown trees and dead trees (Dec 30).
+Panel 1 (`../../panels/1-panorama/p01a-panorama-best-2x.png`) is the standard; the user approved its mix of evergreens, brown trees and dead trees (Dec 30).
 
 ## How it reads at each distance
 
@@ -59,7 +59,7 @@ Panel 1 (`style-test/p01a-panorama-best-2x.png`) is the standard; the user appro
 
 `tools/westwood.py` builds the forest for every scene script. It chooses each tree's kind from a noise field, so the evergreens fall in clumps and the same clump sits in the same place in every view of a scene. The panel 2 eagle view and the panel 3 road view are the same stretch of forest. Each kind has its own material (`trunk` and `crown` for bare trees, `pine`, `snag`), so the material map gives one colour per kind in the colour guide and one mask per kind for repaints. A pine is a trunk with tiered cones, not one cone: a lone cone near the ground read as a rock spire. The farm scene uses seed 22: pines on 25% of the land and 24% along the road in panel 3's view. Check the share in each new view: one seed put pines on half the road.
 
-How the panels got the mix (Dec 31, style-test passes 42–53): panel 3 starts from a colour guide in these colours (img2img) with `ref-westwood-near.png` at low weight; panel 2 was repainted in nine 3x tiles over the per-kind masks, pines painted as small dark cones. At panel scale the model drew every pine as a grey round crown.
+How the panels got the mix (Dec 31, image log passes 42–53): panel 3 starts from a colour guide in these colours (img2img) with `ref-westwood-near.png` at low weight; panel 2 was repainted in nine 3x tiles over the per-kind masks, pines painted as small dark cones. At panel scale the model drew every pine as a grey round crown.
 
 ## Reference images
 

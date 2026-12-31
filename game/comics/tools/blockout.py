@@ -21,6 +21,7 @@ MATS = {  # name: clay colour
     "barrel": (110, 76, 46), "rider": (20, 20, 20), "water": (120, 140, 150), "shadow": (60, 54, 48),
     "sand": (196, 176, 138), "rock": (112, 108, 104), "mountsnow": (226, 228, 230),
     "snag": (176, 170, 160), "bramble": (110, 76, 54), "iron": (168, 170, 172),   # appended: indices stay stable
+    "skin": (204, 164, 134), "hair_rand": (150, 70, 40), "hair_tam": (172, 170, 164), "bela_dark": (60, 40, 28),
 }
 NAMES = list(MATS)
 

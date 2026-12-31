@@ -46,17 +46,17 @@ Rand must not resemble any actor from the TV series or any published cover art (
 
 ## Seen small
 
-When Rand is under about 100 px tall (panels 2, 3 and 4), a face and hair colour hardly show; the outline, the colours and the props carry him. Hair colour is painted into the colour guide, not named in the prompt: named, it moves to the other man (style-test pass 38).
+When Rand is under about 100 px tall (panels 2, 3 and 4), a face and hair colour hardly show; the outline, the colours and the props carry him. Hair colour is painted into the colour guide, not named in the prompt: named, it moves to the other man (image log pass 38).
 
 | What must read | How |
 | --- | --- |
 | A head taller than Tam, lean, a little hunched against the wind | Block-out height 1.95 m against Tam's 1.75 m |
-| Earth-brown hooded cloak, clutched shut or streaming | Guide colour 128, 104, 76 (never grey-blue) |
+| A long earth-brown hooded cloak, below the knees, clutched shut or streaming | Guide colour 128, 104, 76 (never grey-blue); in panel 4 it was drawn a warmer mid-brown, about 112, 80, 56, which panel 3 now follows (Dec 31) |
 | A longbow taller than his shoulder in one hand | A thin bow line, held at an angle, not straight up like a staff. The nocked arrow is too small to show: drawn, the crossed lines became a crossbow (pass 43) |
 | A quiver at his hip | A slim rod at the hip, feathers up (a round shape was painted as a shield) |
 | Reddish-brown hair | Guide colour 128, 70, 44 on the head |
 
-- **Far block:** a tall lean young man in an earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip
+- **Far block:** a tall lean young man in a long earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip
 
 ## Identity block for prompts
 

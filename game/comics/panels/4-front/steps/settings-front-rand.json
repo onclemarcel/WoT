@@ -1,0 +1,270 @@
+[
+ {
+  "region": "front-rand",
+  "seed": 1,
+  "base": "p04-front-s14 + front-tam s9",
+  "view": "front",
+  "box": [
+   30,
+   470,
+   310,
+   1060
+  ],
+  "size": [
+   528,
+   1112
+  ],
+  "denoise": 0.8,
+  "grim": 0.4,
+  "grow": 41,
+  "depth_cn": [
+   0.45,
+   0.55
+  ],
+  "edges_cn": [
+   0.25,
+   0.45
+  ],
+  "ref": "characters/rand/ref/rand-body.png",
+  "ref_w": [
+   0.25,
+   "linear",
+   0.6
+  ],
+  "pos": "eye-level front view, walking toward the viewer on a forest dirt road, (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (hunched against the cold wind, one hand tugging at his chest a long heavy earth-brown hooded wool cloak that falls below his knees and wraps around him:1.35), medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (a long plain curved wooden longbow held low in his other hand:1.2), his face toward the viewer, cold grey light, muted earth colours",
+  "neg": "grey hair, white hair, old man, forked stick, staff, walking stick, spear, short cape, capelet, scarf, vest, crossbow, white halo, glow, white background, pretty, delicate, feminine, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rand": [
+    128,
+    104,
+    76
+   ],
+   "skin": [
+    160,
+    124,
+    98
+   ],
+   "hair_rand": [
+    122,
+    62,
+    36
+   ],
+   "wood": [
+    92,
+    70,
+    48
+   ]
+  },
+  "mats": [
+   "rand",
+   "skin",
+   "hair_rand",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, eye-level front view, walking toward the viewer on a forest dirt road, (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (hunched against the cold wind, one hand tugging at his chest a long heavy earth-brown hooded wool cloak that falls below his knees and wraps around him:1.35), medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (a long plain curved wooden longbow held low in his other hand:1.2), his face toward the viewer, cold grey light, muted earth colours",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, grey hair, white hair, old man, forked stick, staff, walking stick, spear, short cape, capelet, scarf, vest, crossbow, white halo, glow, white background, pretty, delicate, feminine, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ },
+ {
+  "region": "front-rand",
+  "seed": 3,
+  "base": "p04-front-s14 + front-tam s9",
+  "view": "front",
+  "box": [
+   30,
+   470,
+   310,
+   1060
+  ],
+  "size": [
+   528,
+   1112
+  ],
+  "denoise": 0.8,
+  "grim": 0.4,
+  "grow": 41,
+  "depth_cn": [
+   0.45,
+   0.55
+  ],
+  "edges_cn": [
+   0.25,
+   0.45
+  ],
+  "ref": "characters/rand/ref/rand-body.png",
+  "ref_w": [
+   0.25,
+   "linear",
+   0.6
+  ],
+  "pos": "eye-level front view, walking toward the viewer on a forest dirt road, (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (hunched against the cold wind, one hand tugging at his chest a long heavy earth-brown hooded wool cloak that falls below his knees and wraps around him:1.35), medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (a long plain curved wooden longbow held low in his other hand:1.2), his face toward the viewer, cold grey light, muted earth colours",
+  "neg": "grey hair, white hair, old man, forked stick, staff, walking stick, spear, short cape, capelet, scarf, vest, crossbow, white halo, glow, white background, pretty, delicate, feminine, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rand": [
+    128,
+    104,
+    76
+   ],
+   "skin": [
+    160,
+    124,
+    98
+   ],
+   "hair_rand": [
+    122,
+    62,
+    36
+   ],
+   "wood": [
+    92,
+    70,
+    48
+   ]
+  },
+  "mats": [
+   "rand",
+   "skin",
+   "hair_rand",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, eye-level front view, walking toward the viewer on a forest dirt road, (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (hunched against the cold wind, one hand tugging at his chest a long heavy earth-brown hooded wool cloak that falls below his knees and wraps around him:1.35), medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (a long plain curved wooden longbow held low in his other hand:1.2), his face toward the viewer, cold grey light, muted earth colours",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, grey hair, white hair, old man, forked stick, staff, walking stick, spear, short cape, capelet, scarf, vest, crossbow, white halo, glow, white background, pretty, delicate, feminine, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ },
+ {
+  "region": "front-rand",
+  "seed": 5,
+  "base": "p04-front-s14 + front-tam s9",
+  "view": "front",
+  "box": [
+   30,
+   470,
+   310,
+   1060
+  ],
+  "size": [
+   528,
+   1112
+  ],
+  "denoise": 0.8,
+  "grim": 0.4,
+  "grow": 41,
+  "depth_cn": [
+   0.45,
+   0.55
+  ],
+  "edges_cn": [
+   0.25,
+   0.45
+  ],
+  "ref": "characters/rand/ref/rand-body.png",
+  "ref_w": [
+   0.25,
+   "linear",
+   0.6
+  ],
+  "pos": "eye-level front view, walking toward the viewer on a forest dirt road, (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (hunched against the cold wind, one hand tugging at his chest a long heavy earth-brown hooded wool cloak that falls below his knees and wraps around him:1.35), medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (a long plain curved wooden longbow held low in his other hand:1.2), his face toward the viewer, cold grey light, muted earth colours",
+  "neg": "grey hair, white hair, old man, forked stick, staff, walking stick, spear, short cape, capelet, scarf, vest, crossbow, white halo, glow, white background, pretty, delicate, feminine, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rand": [
+    128,
+    104,
+    76
+   ],
+   "skin": [
+    160,
+    124,
+    98
+   ],
+   "hair_rand": [
+    122,
+    62,
+    36
+   ],
+   "wood": [
+    92,
+    70,
+    48
+   ]
+  },
+  "mats": [
+   "rand",
+   "skin",
+   "hair_rand",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, eye-level front view, walking toward the viewer on a forest dirt road, (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (hunched against the cold wind, one hand tugging at his chest a long heavy earth-brown hooded wool cloak that falls below his knees and wraps around him:1.35), medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (a long plain curved wooden longbow held low in his other hand:1.2), his face toward the viewer, cold grey light, muted earth colours",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, grey hair, white hair, old man, forked stick, staff, walking stick, spear, short cape, capelet, scarf, vest, crossbow, white halo, glow, white background, pretty, delicate, feminine, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ },
+ {
+  "region": "front-rand",
+  "seed": 6,
+  "base": "p04-front-s14 + front-tam s9",
+  "view": "front",
+  "box": [
+   30,
+   470,
+   310,
+   1060
+  ],
+  "size": [
+   528,
+   1112
+  ],
+  "denoise": 0.8,
+  "grim": 0.4,
+  "grow": 41,
+  "depth_cn": [
+   0.45,
+   0.55
+  ],
+  "edges_cn": [
+   0.25,
+   0.45
+  ],
+  "ref": "characters/rand/ref/rand-body.png",
+  "ref_w": [
+   0.25,
+   "linear",
+   0.6
+  ],
+  "pos": "eye-level front view, walking toward the viewer on a forest dirt road, (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (hunched against the cold wind, one hand tugging at his chest a long heavy earth-brown hooded wool cloak that falls below his knees and wraps around him:1.35), medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (a long plain curved wooden longbow held low in his other hand:1.2), his face toward the viewer, cold grey light, muted earth colours",
+  "neg": "grey hair, white hair, old man, forked stick, staff, walking stick, spear, short cape, capelet, scarf, vest, crossbow, white halo, glow, white background, pretty, delicate, feminine, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rand": [
+    128,
+    104,
+    76
+   ],
+   "skin": [
+    160,
+    124,
+    98
+   ],
+   "hair_rand": [
+    122,
+    62,
+    36
+   ],
+   "wood": [
+    92,
+    70,
+    48
+   ]
+  },
+  "mats": [
+   "rand",
+   "skin",
+   "hair_rand",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, eye-level front view, walking toward the viewer on a forest dirt road, (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (hunched against the cold wind, one hand tugging at his chest a long heavy earth-brown hooded wool cloak that falls below his knees and wraps around him:1.35), medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (a long plain curved wooden longbow held low in his other hand:1.2), his face toward the viewer, cold grey light, muted earth colours",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, grey hair, white hair, old man, forked stick, staff, walking stick, spear, short cape, capelet, scarf, vest, crossbow, white halo, glow, white background, pretty, delicate, feminine, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ }
+]

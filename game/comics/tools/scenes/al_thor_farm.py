@@ -3,6 +3,7 @@ Run with ComfyUI's venv python: python -I al_thor_farm.py <out_dir> [view ...]
 Views: plan (top-down, labelled), eagle (beat 1: high above the Westwood, looking north),
 travellers (the eagle view zoomed 21x on Rand, Tam, Bela and the cart, for their region repaint),
 road (panel 3: a few metres up, looking east along the Quarry Road), roadtrav (that view zoomed 8x on the travellers),
+front (panel 4: eye level, ahead of the group, looking back west; with the rider far behind),
 obj (the scene as OBJ + cameras.json, for Blender: tools/blender/blockout_to_blend.py).
 Everything the text leaves open (sizes, distances, the lane) is a game choice; see locations/al-thor-farm/look.md."""
 import math, os, sys
@@ -50,9 +51,10 @@ def terrain(x, y):
 
 # Road views stand among the trees: there the canopy surface would be a cliff, so near the road east of the lane it
 # gives way to real trunks (planted below). Other views keep the surface: their guides do not change.
-ROAD_VIEW = "road" in VIEWS or "roadtrav" in VIEWS
+ROAD_VIEW = any(v in VIEWS for v in ("road", "roadtrav", "front"))
+FRONT_VIEW = "front" in VIEWS                               # panel 4 looks back west: the wood west of x 20 too
 def in_road_wood(x, y):
-    return ROAD_VIEW and 20 <= x <= 420 and seg_dist(x, y, QUARRY_ROAD) < 48
+    return ROAD_VIEW and (-160 if FRONT_VIEW else 20) <= x <= 420 and seg_dist(x, y, QUARRY_ROAD) < 48
 
 def height(x, y):
     z = terrain(x, y)
@@ -113,8 +115,8 @@ def road_at(x):
     (ax, ay), (bx, by) = QUARRY_ROAD[i], QUARRY_ROAD[i + 1]
     nx, ny = -(by - ay), (bx - ax); nl = math.hypot(nx, ny)
     return ay + (x - ax) / (bx - ax) * (by - ay), nx / nl, ny / nl
-def tree(px, py, hgt, u):                            # the kind comes from the Westwood's clumps
-    westwood.tree(s, W.kind(px, py, u), px, py, terrain(px, py), hgt, rr.uniform(0.18, 0.4))
+def tree(px, py, hgt, u, g=None):                    # the kind comes from the Westwood's clumps
+    westwood.tree(s, W.kind(px, py, u), px, py, terrain(px, py), hgt, (g or rr).uniform(0.18, 0.4))
 for x in np.arange(28, 420 if ROAD_VIEW else 262, 2.2):   # the verges (also in the eagle view, to x 262)
     for side in (-1, 1):
         if rr.random() < 0.45: continue
@@ -135,6 +137,23 @@ if ROAD_VIEW:                                        # the wood behind them, for
         s.blob((px, py, g), r * 1.3, r, r * 0.55, "stone", n=8, m=4)
         if rr.random() < 0.6:
             s.blob((px + rr.uniform(-0.4, 0.4), py + rr.uniform(-0.4, 0.4), g + r * 0.15), r * 1.25, r * 1.05, r * 0.5, "bramble", n=8, m=4)
+if FRONT_VIEW:   # west of x 20, for panel 4 only, with its own generator: the trees east of it stay as they were
+    rw = np.random.default_rng(23)
+    for x in np.arange(-160, 28, 2.2):
+        for side in (-1, 1):
+            if rw.random() < 0.45: continue
+            cy, nx, ny = road_at(max(x, -899)); off = side * rw.uniform(4.3, 6.8)
+            px, py = x + off * nx + rw.uniform(-0.8, 0.8), cy + off * ny
+            if seg_dist(px, py, LANE) > 2.5: tree(px, py, rw.uniform(8, 15), rw.random(), rw)
+    n = 0
+    while n < 1300:
+        x = rw.uniform(-160, 20); cy, nx, ny = road_at(max(x, -899))
+        off = rw.choice((-1, 1)) * rw.uniform(7.2, 46); px, py = x + off * nx, cy + off * ny
+        if open_ground(px, py) or (not W.is_clump(px, py) and rw.random() < 0.35): continue
+        tree(px, py, rw.uniform(9, 17), rw.random(), rw); n += 1
+    for _ in range(60):
+        x = rw.uniform(-160, 26); y = road_at(max(x, -899))[0] + rw.uniform(-3.2, 3.2)
+        r = rw.uniform(0.12, 0.45); s.blob((x, y, terrain(x, y) + r * 0.3), r * 1.3, r, r * 0.6, "stone", n=6, m=3)
 s.obj = "road stones"
 for _ in range(140):
     x = rr.uniform(28, 262); y = road_at(x)[0] + rr.uniform(-3.2, 3.2)
@@ -188,9 +207,10 @@ s.label("Quarry Road (to Emond's Field, east)", (110, -76, 0))
 # Tam walks on the far (north) side of Bela, Rand on the near side; the cold wind comes from the north.
 SUN = (0.7, -0.4, 0.35)                                       # towards the sun: low in the south-east, morning
 X, Y = 75.0, -65.0; yaw = 6                                  # road heading near there, degrees from east
-# panel 3 (road views): the painted road bends left there, and with the group turned along it the mare shows beside
-# the cart; seen straight from behind, the barrels hid her and she was painted as a third man
-if ROAD_VIEW: yaw = -16
+# (Dec 31, user: the cart follows the road in every view.) In panel 3 the painted road (p03-road-s1) leans left where
+# they walk, so the group follows that lean: turned 10 degrees left of the block-out road, seen from behind and a little
+# from the right. Straight from behind, Bela's rump between the two men was painted as a third man, every time
+if "roadtrav" in VIEWS: yaw = 16
 def local(dx, dy):
     a = math.radians(yaw); return X + dx * math.cos(a) - dy * math.sin(a), Y + dx * math.sin(a) + dy * math.cos(a)
 def put(dx, dy, z, size, mat):                               # a box at local (dx, dy), base z above the road
@@ -217,9 +237,16 @@ first = len(s.tris)
 # Round shapes, not boxes: from above a box reads as a cart.
 s.obj = "Bela"
 ell(0, 0, 1.12, 0.95, 0.36, 0.36, "bela")                               # barrel of the body
-ell(0.95, 0, 1.3, 0.38, 0.16, 0.26, "bela")                             # neck, sloping down
+ell(0.95, 0, 1.24, 0.38, 0.16, 0.24, "bela")                            # neck, sloping down, no higher than her back
+                                                                         # (above it, from behind, it was read as a head)
+for ly in (-0.16, 0.16): ell(-0.68, ly, 1.16, 0.32, 0.2, 0.31, "bela")   # the two haunches: from behind, a horse's rump
+                                                                         # is split by the tail, not one round dome
 ell(1.38, 0, 1.08, 0.3, 0.12, 0.14, "bela")                             # head, low
-ell(-1.0, 0, 0.95, 0.12, 0.08, 0.35, "bela")                            # tail
+ell(-1.0, 0, 1.0, 0.1, 0.08, 0.4, "bela_dark")                         # tail, dark: from behind, the tail between the
+                                                                         # shafts says "horse" (Dec 31: her plain rump
+                                                                         # was painted as a man sitting on the cart)
+for ly in (-0.07, 0.07):                                                 # ears
+    ex, ey = local(1.22, ly); s.cone((ex, ey, z0(ex, ey) + 1.18), 0.04, 0.14, "bela", n=5)
 for lx in (-0.62, 0.62):
     for ly in (-0.2, 0.2): put(lx, ly, 0, (0.13, 0.13, 0.85), "bela")
 s.obj = "cart"
@@ -227,32 +254,45 @@ for ly in (-0.46, 0.46): put(-0.2, ly, 0.9, (2.3, 0.06, 0.06), "wood")  # shafts
 put(-2.6, 0, 0.62, (2.0, 1.4, 0.12), "cart")                            # cart bed
 for ly in (-0.72, 0.72): put(-2.6, ly, 0.7, (2.0, 0.06, 0.35), "cart")   # low sides
 for ly in (-0.78, 0.78): wheel(-2.6, ly)
-# the load (objects/tam-cart/look.md, Ch. 1): eight cider barrels upright in two rows of four, about 60 cm tall, and two
-# small brandy casks lying at the front of the bed
+# the load (objects/tam-cart/look.md, Ch. 1): eight cider barrels lying on their sides across the bed, four rows of two,
+# and the two small brandy casks lying low in the groove between the middle rows (on the front corners, from behind
+# they read as two heads; in the middle they hid Bela's rump).
+# Lying, the load stays below Bela's back (Dec 31: standing, it hid her from behind)
 for i in range(4):
-    for ly in (-0.3, 0.3):
-        kx, ky = local(-3.38 + i * 0.44, ly); s.cylinder((kx, ky, z0(kx, ky) + 0.74), 0.22, 0.6, "barrel", n=10)
-for ly in (-0.24, 0.24): ell(-1.72, ly, 0.88, 0.1, 0.19, 0.14, "barrel", n=8, m=5)
+    for ly in (-0.33, 0.33): ell(-3.35 + i * 0.47, ly, 0.97, 0.22, 0.3, 0.22, "barrel", n=10, m=6)
+for ly in (-0.33, 0.33): ell(-2.65, ly, 1.22, 0.15, 0.2, 0.15, "barrel", n=8, m=5)
 # Rand, a head taller, hunched, clutching his cloak closed; Tam upright, his cloak flapping "like a banner"
 # (Ch. 1), blown south over Bela's back by the north wind
 s.obj = "Rand"
-ell(0.6, -1.1, 0.95, 0.24, 0.22, 0.82, "rand"); ell(0.66, -1.08, 1.8, 0.12, 0.12, 0.14, "rand")
+ell(0.6, -1.1, 0.95, 0.24, 0.22, 0.82, "rand"); ell(0.66, -1.08, 1.8, 0.12, 0.12, 0.14, "skin")
+ell(0.61, -1.08, 1.83, 0.125, 0.13, 0.14, "hair_rand")                  # hair over the crown and the back of the head:
+                                                                         # the face shows from the front only (Dec 31:
+                                                                         # plain spheres were drawn as backs of heads)
 ell(0.62, -1.1, 1.52, 0.17, 0.34, 0.13, "rand")                          # shoulders: a round outline alone reads as a wheel
 # his bow (characters/rand/look.md, "Seen small"): in his hand at an angle, an arrow nocked; not upright like a staff
 # (no arrow: at panel size it cannot show, and the crossed lines were painted as a crossbow)
 stick([(1.05, -1.55, 0.45), (0.86, -1.47, 1.1), (0.58, -1.38, 1.8)], 0.05, "wood")
+# his hands (Dec 31, panel 4: without them the figures held nothing): one on the bow, one at his chest on the cloak
+stick([(0.62, -1.4, 1.5), (0.8, -1.5, 1.25), (0.86, -1.47, 1.1)], 0.09, "rand"); ell(0.86, -1.47, 1.1, 0.05, 0.05, 0.06, "skin")
+stick([(0.62, -0.84, 1.5), (0.8, -0.9, 1.3), (0.87, -1.02, 1.42)], 0.09, "rand"); ell(0.88, -1.02, 1.42, 0.05, 0.05, 0.06, "skin")
 stick([(0.44, -1.36, 0.68), (0.36, -1.32, 1.28)], 0.12, "wood")              # the quiver at his hip: a slim rod (an
                                                                                # ellipsoid was painted as a shield)
 s.obj = "Tam"
 # a head shorter than Rand, square and wide, upright (characters/tam/look.md)
-ell(0.4, 1.1, 0.82, 0.27, 0.27, 0.7, "tam"); ell(0.42, 1.1, 1.6, 0.12, 0.12, 0.14, "tam")
+ell(0.4, 1.1, 0.82, 0.27, 0.27, 0.7, "tam"); ell(0.42, 1.1, 1.6, 0.12, 0.12, 0.14, "skin")
+ell(0.37, 1.1, 1.63, 0.125, 0.13, 0.13, "hair_tam")                     # short grey hair, no hood (his card)
 ell(0.42, 1.1, 1.36, 0.18, 0.38, 0.13, "tam")                            # broad shoulders
-ell(0.2, 0.66, 1.2, 0.34, 0.42, 0.18, "tam")                            # the cloak streaming out downwind
+ell(0.12, 0.7, 1.18, 0.07, 0.42, 0.26, "tam") if "roadtrav" not in VIEWS else ell(0.15, 0.85, 1.25, 0.07, 0.26, 0.2, "tam")  # (from behind, the big oval became a shield)
+                         # the cloak streaming out downwind: a thin
+                                                                         # sheet behind him (a fat disc was drawn as a barrel
+                                                                         # head-on, Dec 31)
 # his broad-bladed spear, held upright as a walking staff: the blade is what tells it from Rand's bow
-stick([(0.62, 1.42, 0.0), (0.62, 1.42, 2.2)], 0.05, "wood")
-bx, by = local(0.62, 1.42); bz = z0(bx, by) + 2.36                             # the blade: two flat cones tip to tip, a
-s.cone((bx, by, bz), 0.11, 0.34, "iron", n=4); s.cone((bx, by, bz), 0.11, -0.12, "iron", n=4)   # leaf-shaped point
-                                                     # (a thin ellipsoid became tines, a wide one a broom)
+stick([(0.6, 1.36, 0.0), (0.6, 1.36, 2.2)], 0.05, "wood")
+stick([(0.42, 1.44, 1.38), (0.52, 1.44, 1.22), (0.6, 1.36, 1.25)], 0.09, "tam"); ell(0.6, 1.36, 1.25, 0.05, 0.05, 0.07, "skin")   # his hand on it
+bx, by = local(0.6, 1.36); bz = z0(bx, by) + 2.36                             # the blade: two flat cones tip to tip, a
+s.cone((bx, by, bz), 0.07, 0.4, "iron", n=4); s.cone((bx, by, bz), 0.07, -0.1, "iron", n=4)     # leaf-shaped point
+                                                     # (a thin ellipsoid became tines, a wide one a broom; a short
+                                                     # wide diamond seen large became a lamp post's lantern)
 # cast shadows: each traveller triangle flattened onto the road along the sun, 3 cm up
 sd = np.asarray(SUN, float) / np.linalg.norm(SUN); g0 = z0(X, Y)
 s.obj = "travellers shadows"
@@ -264,6 +304,18 @@ s.label("Rand, Tam, Bela, cart", (X, Y + 6, 0))
 assert not ("road" in VIEWS and "roadtrav" in VIEWS), "render road and roadtrav in separate runs"
 if "road" in VIEWS:
     del s.tris[first:], s.mats[first:], s.objs[first:]
+
+# --- the rider, panel 4 only: far back down the road, very faint in the mist (storyboard; characters/rider/look.md).
+# The text has him "not more than twenty spans back" when Rand looks (panel 6); in panel 4 he is further, about 80 m
+if FRONT_VIEW:
+    s.obj = "rider"
+    rx_ = X - 80; ry_ = road_at(rx_)[0] + 0.6; rg = terrain(rx_, ry_)
+    s.blob((rx_, ry_, rg + 1.35), 1.0, 0.33, 0.38, "rider", n=10, m=6)            # the horse's body, along the road
+    s.blob((rx_ + 1.05, ry_, rg + 1.75), 0.32, 0.14, 0.3, "rider", n=8, m=5)        # neck and head, low
+    for lx in (-0.65, 0.65):
+        for ly in (-0.18, 0.18): s.cylinder((rx_ + lx, ry_ + ly, rg), 0.07, 1.05, "rider", n=5)
+    s.cone((rx_ - 0.05, ry_, rg + 1.15), 0.42, 1.45, "rider", n=10)                 # the man: a cloak to the boots
+    s.blob((rx_ - 0.05, ry_, rg + 2.45), 0.17, 0.17, 0.22, "rider", n=8, m=5)       # the deep hood
 
 # tree crowns on the canopy surface, for the edge map (each about one crown across)
 CROWNS = []
@@ -279,6 +331,11 @@ CAMERAS = {   # pos, target, horizontal fov (degrees), frame size; win = a zoome
     "road": dict(pos=(30.3, -69.8, terrain(30.3, -69.8) + 7.0), target=(160, -56, terrain(160, -56) + 1.0), fov=55, size=(1216, 832)),
 }
 CAMERAS["roadtrav"] = dict(CAMERAS["road"], win=(540, 460, 680, 572), out=(1120, 896))   # the road view zoomed 8x on the travellers
+# panel 4: eye level, 4.5 m ahead of the group, a little to Rand's (south) side, looking back west down the road. Nearly
+# frontal, so the far rider shows in the gap between Rand and Bela, above the low load (further to the side, he hides
+# behind Rand); the heads give the three-quarter view, each man watching his own side of the road (Ch. 1)
+_c, _t = local(4.5, -0.6), local(-6.0, 0.45)
+CAMERAS["front"] = dict(pos=(_c[0], _c[1], terrain(*_c) + 1.6), target=(_t[0], _t[1], terrain(*_t) + 1.45), fov=46, size=(832, 1216))
 if "obj" in VIEWS:   # for Blender: tools/blender/blockout_to_blend.py
     import json
     s.to_obj(os.path.join(OUT, "al-thor-farm.obj"))
@@ -306,6 +363,20 @@ if "road" in VIEWS:
     trav = {k: westwood.COLOURS["road"] for k in ("rand", "tam", "bela", "cart", "barrel", "wood", "iron", "shadow")}
     westwood.paint(out, NAMES, MATS, extra=trav, haze=0.85).save(os.path.join(OUT, "road-paint.png"))
     print("saved road-clay/depth/edges/mats/paint.png", flush=True)
+if "front" in VIEWS:   # panel 4: the travellers in the base itself (a medium shot: big enough to be drawn as people)
+    c = CAMERAS["front"]
+    out = render(s, *c["size"], cam=(c["pos"], c["target"]), fov=c["fov"], sun=SUN, near=0.3)
+    for k in ("clay", "depth", "edges"):
+        out[k].save(os.path.join(OUT, f"front-{k}.png"))
+    from PIL import Image
+    Image.fromarray(out["mats"].astype(np.uint8)).save(os.path.join(OUT, "front-mats.png"))
+    # colour guide: the Westwood's colours, the travellers in their cards' "Seen small" colours, the rider black
+    cols = {"rand": (128, 104, 76), "tam": (100, 78, 56), "bela": (104, 74, 50), "cart": (118, 104, 86),
+            "barrel": (96, 70, 46), "wood": (92, 78, 62), "iron": (108, 110, 116), "rider": (26, 26, 28),
+            "shadow": (104, 86, 66), "skin": (176, 136, 108), "hair_rand": (122, 62, 36), "hair_tam": (168, 166, 160),
+            "bela_dark": (52, 38, 28)}
+    westwood.paint(out, NAMES, MATS, extra=cols, haze=0.85).save(os.path.join(OUT, "front-paint.png"))
+    print("saved front-clay/depth/edges/mats/paint.png", flush=True)
 if "roadtrav" in VIEWS:   # pixel-exact 8x zoom of the road view on the travellers, for their region repaint
     c = CAMERAS["roadtrav"]
     out = render(s, *c["out"], cam=(c["pos"], c["target"]), fov=c["fov"], sun=SUN, near=0.3, win=(*c["win"], *c["size"]))

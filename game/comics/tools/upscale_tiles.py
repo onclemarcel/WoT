@@ -28,13 +28,19 @@ PROMPTS = {
  "road": ("a long dirt road through a tangled winter forest seen from a few metres up, leafless grey-brown trees with "
           "fine bare branches, dark clumps of pines and firs, a few pale grey dead trees, brown forest floor of dead "
           "leaves and stones, fog ahead, cold dull light, fine ink linework"),   # locations/westwood/look.md
+ # panel 4: people at medium size, so the tile negatives must not ban people or horses (NEGS)
+ "front": ("two men in medieval wool cloaks walking toward the viewer beside a shaggy brown cart mare on a forest dirt road, "
+           "leafless grey-brown trees, dark pines, fog down the road, cold dull light, fine ink linework, detailed faces"),
 }
 NEG_X = "people, animals, horse, sheep, giant, snow, blurry, smooth, plastic"
+NEGS = {"front": NEG.replace("horse, horses, cattle, animals, people, ", "") + ", extra people, giant, snow, blurry, smooth, plastic, deformed face"}
 # the travellers' zoomed repaint: its panel box, the block-out view of its mask, the shadow strength and whether the
 # shadows fade before the box edge (as repaint_blockout_region.py, regions eagle-travellers and road-travellers)
 TRAV = {"eagle": dict(box=(764, 495, 812, 525), view="travellers", grow=11, shadow=0.45, fade=False),
-        "road": dict(box=(588, 460, 728, 572), view="roadtrav", grow=9, shadow=0.35, fade=True, haze=0.22)}
-TRAV_MATS = ["bela", "cart", "barrel", "rand", "tam", "wood", "iron", "shadow"]
+        "road": dict(box=(588, 460, 728, 572), view="roadtrav", grow=9, shadow=0.35, fade=True, haze=0.22),
+        # panel 4's rider (region front-rider): a whole-panel view, so its mats are cropped to the box; no shadows
+        "front-rider": dict(box=(274, 540, 374, 640), view="front", crop=True, mats=["rider"], grow=5, shadow=0.0, fade=False, haze=0.45)}
+TRAV_MATS = ["bela", "bela_dark", "cart", "barrel", "rand", "tam", "wood", "iron", "skin", "hair_rand", "hair_tam", "shadow"]
 
 
 def graph(tile_name, seed, denoise, cn, pos):
@@ -43,7 +49,7 @@ def graph(tile_name, seed, denoise, cn, pos):
      "2": {"class_type": "LoraLoader", "inputs": {"model": ["1", 0], "clip": ["1", 1], "lora_name": INK, "strength_model": 0.7, "strength_clip": 0.7}},
      "3": {"class_type": "LoraLoader", "inputs": {"model": ["2", 0], "clip": ["2", 1], "lora_name": GRIM, "strength_model": 0.3, "strength_clip": 0.3}},
      "4": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 1], "text": STYLE + ", " + pos}},
-     "5": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 1], "text": NEG + ", " + NEG_X}},
+     "5": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 1], "text": NEGS.get(PRESET, NEG + ", " + NEG_X)}},
      "10": {"class_type": "LoadImage", "inputs": {"image": tile_name}},
      "12": {"class_type": "VAEEncode", "inputs": {"pixels": ["10", 0], "vae": ["1", 2]}},
      "22": {"class_type": "ControlNetLoader", "inputs": {"control_net_name": CN}},
@@ -94,7 +100,7 @@ ap.add_argument("--trav", default="eagle", choices=sorted(TRAV), help="which tra
 ap.add_argument("--prompt", default="eagle", choices=sorted(PROMPTS), help="tile prompt preset")
 ap.add_argument("--save-tiles", help="also save the tile pass alone (before any paste)")
 ap.add_argument("--tiles", help="reuse a saved tile pass instead of running it")
-a = ap.parse_args(); CN_END = a.cn_end
+a = ap.parse_args(); CN_END = a.cn_end; PRESET = a.prompt
 
 src = Image.open(a.panel).convert("RGB"); W, H = src.size[0] * 2, src.size[1] * 2
 if a.tiles:        # reuse an earlier tile pass (only the paste changes)
@@ -122,9 +128,10 @@ if a.travellers:   # re-paste the travellers from their 21x repaint, now at 2x: 
         fog = np.asarray(res.crop((x0, y0, x1, y1)), np.float32).reshape(-1, 3).mean(0)
         zoom = Image.fromarray((np.asarray(zoom, np.float32) * (1 - tv["haze"]) + fog * tv["haze"]).clip(0, 255).astype(np.uint8))
     mats = np.array(Image.open(os.path.join(bdir, tv["view"] + "-mats.png")))
+    if tv.get("crop"): mats = mats[tv["box"][1]:tv["box"][3], tv["box"][0]:tv["box"][2]]   # whole-panel view
     sel = lambda ks: Image.fromarray((np.isin(mats, [NAMES.index(k) for k in ks]) * 255).astype(np.uint8))
     # only the solid objects come from the zoom: its ground no longer matches the new road
-    solid = sel([k for k in TRAV_MATS if k != "shadow"]).filter(ImageFilter.MaxFilter(tv["grow"])).filter(ImageFilter.GaussianBlur(3))
+    solid = sel([k for k in tv.get("mats", TRAV_MATS) if k != "shadow"]).filter(ImageFilter.MaxFilter(tv["grow"])).filter(ImageFilter.GaussianBlur(3))
     # their cast shadows darken the new road instead
     shadow = sel(["shadow"]).filter(ImageFilter.GaussianBlur(4)).resize((bw, bh), Image.LANCZOS)
     sh = np.asarray(shadow, float) / 255
@@ -139,7 +146,7 @@ if a.travellers:   # re-paste the travellers from their 21x repaint, now at 2x: 
 
 res.save(a.out)
 json.dump(dict(panel=os.path.basename(a.panel), scale=2, tile=TILE, overlap=OVERLAP, seed=a.seed, denoise=a.denoise,
-               tile_cn=a.cn, tile_cn_end=a.cn_end, ckpt=CKPT, loras={"ink": 0.7, "grim": 0.3}, positive=STYLE + ", " + PROMPTS[a.prompt], negative=NEG + ", " + NEG_X,
+               tile_cn=a.cn, tile_cn_end=a.cn_end, ckpt=CKPT, loras={"ink": 0.7, "grim": 0.3}, positive=STYLE + ", " + PROMPTS[a.prompt], negative=NEGS.get(PRESET, NEG + ", " + NEG_X),
                travellers=a.travellers, trav=a.trav if a.travellers else None),
           open(os.path.splitext(a.out)[0] + "-settings.json", "w"), indent=1)
 print("saved", a.out, "%dx%d" % (W, H))
