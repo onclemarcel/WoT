@@ -1,0 +1,134 @@
+[
+ {
+  "region": "eagle-kinds",
+  "seed": 1,
+  "base": "p01b-eagle-best.png",
+  "view": "eagle",
+  "box": [
+   0,
+   0,
+   1344,
+   768
+  ],
+  "size": [
+   1344,
+   768
+  ],
+  "denoise": 0.7,
+  "grim": 0.3,
+  "grow": 5,
+  "depth_cn": [
+   0.5,
+   0.6
+  ],
+  "edges_cn": [
+   0.3,
+   0.5
+  ],
+  "dot_cones": [
+   "pine"
+  ],
+  "ref": "locations/westwood/ref-westwood-far.png",
+  "ref_w": [
+   0.35,
+   "style transfer",
+   1.0
+  ],
+  "pos": "aerial view from high above of a tangled winter forest, (tight clumps of small dark pointed fir and pine trees:1.3) among leafless grey-brown treetops, (a few pale silver-grey dead trees:1.1), drifting mist, late winter, pale morning light",
+  "neg": "bright green, green leaves, grass, moss, lawn, bushes, snow, snowfield, white squares, people, animals, buildings, road, white trees, big trees",
+  "paint_dots": {
+   "pine": [
+    [
+     34,
+     44,
+     36
+    ],
+    7,
+    1.0
+   ],
+   "snag": [
+    [
+     176,
+     170,
+     160
+    ],
+    6,
+    0.5
+   ]
+  },
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "pine",
+   "snag"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, aerial view from high above of a tangled winter forest, (tight clumps of small dark pointed fir and pine trees:1.3) among leafless grey-brown treetops, (a few pale silver-grey dead trees:1.1), drifting mist, late winter, pale morning light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, bright green, green leaves, grass, moss, lawn, bushes, snow, snowfield, white squares, people, animals, buildings, road, white trees, big trees"
+ },
+ {
+  "region": "eagle-kinds",
+  "seed": 2,
+  "base": "p01b-eagle-best.png",
+  "view": "eagle",
+  "box": [
+   0,
+   0,
+   1344,
+   768
+  ],
+  "size": [
+   1344,
+   768
+  ],
+  "denoise": 0.7,
+  "grim": 0.3,
+  "grow": 5,
+  "depth_cn": [
+   0.5,
+   0.6
+  ],
+  "edges_cn": [
+   0.3,
+   0.5
+  ],
+  "dot_cones": [
+   "pine"
+  ],
+  "ref": "locations/westwood/ref-westwood-far.png",
+  "ref_w": [
+   0.35,
+   "style transfer",
+   1.0
+  ],
+  "pos": "aerial view from high above of a tangled winter forest, (tight clumps of small dark pointed fir and pine trees:1.3) among leafless grey-brown treetops, (a few pale silver-grey dead trees:1.1), drifting mist, late winter, pale morning light",
+  "neg": "bright green, green leaves, grass, moss, lawn, bushes, snow, snowfield, white squares, people, animals, buildings, road, white trees, big trees",
+  "paint_dots": {
+   "pine": [
+    [
+     34,
+     44,
+     36
+    ],
+    7,
+    1.0
+   ],
+   "snag": [
+    [
+     176,
+     170,
+     160
+    ],
+    6,
+    0.5
+   ]
+  },
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "pine",
+   "snag"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, aerial view from high above of a tangled winter forest, (tight clumps of small dark pointed fir and pine trees:1.3) among leafless grey-brown treetops, (a few pale silver-grey dead trees:1.1), drifting mist, late winter, pale morning light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, bright green, green leaves, grass, moss, lawn, bushes, snow, snowfield, white squares, people, animals, buildings, road, white trees, big trees"
+ }
+]

@@ -2,17 +2,23 @@
 Run with ComfyUI's venv python: python -I al_thor_farm.py <out_dir> [view ...]
 Views: plan (top-down, labelled), eagle (beat 1: high above the Westwood, looking north),
 travellers (the eagle view zoomed 21x on Rand, Tam, Bela and the cart, for their region repaint),
+road (panel 3: a few metres up, looking east along the Quarry Road), roadtrav (that view zoomed 8x on the travellers),
 obj (the scene as OBJ + cameras.json, for Blender: tools/blender/blockout_to_blend.py).
 Everything the text leaves open (sizes, distances, the lane) is a game choice; see locations/al-thor-farm/look.md."""
 import math, os, sys
 import numpy as np
 from scipy.ndimage import map_coordinates
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from blockout import Scene, render, plan
+from blockout import Scene, render, plan, MATS, NAMES
+import westwood
+from westwood import Westwood
 
 OUT = sys.argv[1]; VIEWS = sys.argv[2:] or ["plan", "eagle"]
 os.makedirs(OUT, exist_ok=True)
 rng = np.random.default_rng(7)
+W = Westwood(seed=22)   # which kind of tree stands where (locations/westwood/look.md). Seed 22: pines on 25% of the
+                        # land and 24% along the road in the road view, none within 20 m of the road camera (some
+                        # seeds gave 40-50% there: a pine forest)
 
 # --- the land -----------------------------------------------------------------------------------
 QUARRY_ROAD = [(-900, -110), (-400, -95), (-200, -80), (-60, -78), (26, -72), (120, -62), (260, -70), (500, -50), (1200, -30)]
@@ -42,15 +48,24 @@ def open_ground(x, y):
 def terrain(x, y):
     return -0.008 * x + 1.5 * math.sin(x / 140) * math.cos(y / 110)   # the land slopes gently down to the east
 
+# Road views stand among the trees: there the canopy surface would be a cliff, so near the road east of the lane it
+# gives way to real trunks (planted below). Other views keep the surface: their guides do not change.
+ROAD_VIEW = "road" in VIEWS or "roadtrav" in VIEWS
+def in_road_wood(x, y):
+    return ROAD_VIEW and 20 <= x <= 420 and seg_dist(x, y, QUARRY_ROAD) < 48
+
 def height(x, y):
     z = terrain(x, y)
-    return z if open_ground(x, y) else z + 11 + 7 * canopy_noise(x, y)   # the Westwood as a canopy surface
+    if open_ground(x, y) or in_road_wood(x, y): return z
+    return z + 11 + 7 * canopy_noise(x, y)   # the Westwood as a canopy surface
 
 FIELDS = [(30, 86, -42, -6), (30, 86, 0, 38)]
 def material(x, y):
     if seg_dist(x, y, QUARRY_ROAD) < 3.0: return "road"
+    if in_road_wood(x, y) and not open_ground(x, y):                     # the forest floor under the trunks,
+        return "snow" if W.snow(x, y) else "ground"                      # old snow only deep in the pine clumps
     if seg_dist(x, y, LANE) < 0.9: return "lane"
-    if not open_ground(x, y): return "crown"
+    if not open_ground(x, y): return W.canopy(x, y)                     # bare crowns, pine clumps, pale dead crowns
     if any(a <= x <= b and c <= y <= d for a, b, c, d in FIELDS): return "field"
     if -19 <= x <= -1 and 9 <= y <= 18: return "garden"
     if -6 <= x <= 26 and -10 <= y <= 6: return "yard"
@@ -76,16 +91,55 @@ def z0(x, y): return terrain(x, y)
 s.obj = "edge trees"
 for _ in range(2600):
     x, y = rng.uniform(-160, 260), rng.uniform(-180, 140)
-    if open_ground(x, y): continue
+    if open_ground(x, y) or in_road_wood(x, y): continue     # (road views plant their own trees there)
     near_road = min(seg_dist(x, y, QUARRY_ROAD) - 7.0, seg_dist(x, y, LANE) - 1.6) < 5
     near_clearing = in_clearing((x - CLEARING["cx"]) * 0.88 + CLEARING["cx"], (y - CLEARING["cy"]) * 0.86 + CLEARING["cy"])
     if not (near_road or near_clearing): continue             # deeper in, the canopy surface stands for the trees
-    g = z0(x, y); hgt = rng.uniform(9, 16)
-    if rng.random() < 0.3:
-        s.cylinder((x, y, g), 0.35, 3, "trunk", n=5, top=False); s.cone((x, y, g + 2), rng.uniform(2.5, 3.5), hgt, "pine", n=7)
+    g = z0(x, y); hgt, u, r, cx, cy = rng.uniform(9, 16), rng.random(), rng.uniform(0.3, 0.5), rng.uniform(3.5, 5.5), rng.uniform(3.5, 5.5)
+    k = W.kind(x, y, u)
+    if k == "pine": westwood.pine(s, x, y, g, hgt)
+    elif k == "snag":                                         # dead: pale trunk, a thin pale crown of dead branches
+        westwood.snag(s, x, y, g, hgt, r); s.blob((x, y, g + hgt * 0.5), cx * 0.5, cy * 0.5, hgt * 0.15, "snag", n=6, m=3)
     else:
-        s.cylinder((x, y, g), rng.uniform(0.3, 0.5), hgt * 0.6, "trunk", n=5, top=False)
-        s.blob((x, y, g + hgt * 0.7), rng.uniform(3.5, 5.5), rng.uniform(3.5, 5.5), hgt * 0.35, "crown", n=6, m=4)
+        s.cylinder((x, y, g), r, hgt * 0.6, "trunk", n=5, top=False)
+        s.blob((x, y, g + hgt * 0.7), cx, cy, hgt * 0.35, "crown", n=6, m=4)
+
+# the Quarry Road's own dressing (Ch. 1: a "rock-strewn track"; bare trees close on both sides), east of the lane,
+# for the road views. Kept off the travellers' footprint, so their eagle-view guides stay as they were.
+s.obj = "road verge trees"
+rr = np.random.default_rng(21)
+def road_at(x):
+    i = max(k for k in range(len(QUARRY_ROAD) - 1) if QUARRY_ROAD[k][0] <= x)
+    (ax, ay), (bx, by) = QUARRY_ROAD[i], QUARRY_ROAD[i + 1]
+    nx, ny = -(by - ay), (bx - ax); nl = math.hypot(nx, ny)
+    return ay + (x - ax) / (bx - ax) * (by - ay), nx / nl, ny / nl
+def tree(px, py, hgt, u):                            # the kind comes from the Westwood's clumps
+    westwood.tree(s, W.kind(px, py, u), px, py, terrain(px, py), hgt, rr.uniform(0.18, 0.4))
+for x in np.arange(28, 420 if ROAD_VIEW else 262, 2.2):   # the verges (also in the eagle view, to x 262)
+    for side in (-1, 1):
+        if rr.random() < 0.45: continue
+        cy, nx, ny = road_at(x); off = side * rr.uniform(4.3, 6.8)
+        tree(x + off * nx + rr.uniform(-0.8, 0.8), cy + off * ny, rr.uniform(8, 15), rr.random())
+if ROAD_VIEW:                                        # the wood behind them, for road views only
+    n = 0
+    while n < 1700:
+        x = rr.uniform(20, 420); cy, nx, ny = road_at(min(max(x, 26.01), 1199))
+        off = rr.choice((-1, 1)) * rr.uniform(7.2, 46); px, py = x + off * nx, cy + off * ny
+        if not W.is_clump(px, py) and rr.random() < 0.35: continue   # the clumps stand tighter than the bare wood
+        tree(px, py, rr.uniform(9, 17), rr.random()); n += 1
+    s.obj = "outcrops"                               # Ch. 1: brown webs of last year's bramble over stone outcrops
+    for _ in range(80):
+        x = rr.uniform(24, 262); cy, nx, ny = road_at(x)
+        off = rr.choice((-1, 1)) * rr.uniform(6.5, 40); px, py = x + off * nx, cy + off * ny
+        r = rr.uniform(0.8, 2.2); g = terrain(px, py)
+        s.blob((px, py, g), r * 1.3, r, r * 0.55, "stone", n=8, m=4)
+        if rr.random() < 0.6:
+            s.blob((px + rr.uniform(-0.4, 0.4), py + rr.uniform(-0.4, 0.4), g + r * 0.15), r * 1.25, r * 1.05, r * 0.5, "bramble", n=8, m=4)
+s.obj = "road stones"
+for _ in range(140):
+    x = rr.uniform(28, 262); y = road_at(x)[0] + rr.uniform(-3.2, 3.2)
+    if abs(x - 75) < 9 and abs(y + 65) < 6: continue                                        # the travellers' spot
+    r = rr.uniform(0.12, 0.45); s.blob((x, y, terrain(x, y) + r * 0.3), r * 1.3, r, r * 0.6, "stone", n=6, m=3)
 
 # --- the farm (Ch. 5) -----------------------------------------------------------------------------
 def at(x, y): return (x, y, z0(x, y))
@@ -134,6 +188,9 @@ s.label("Quarry Road (to Emond's Field, east)", (110, -76, 0))
 # Tam walks on the far (north) side of Bela, Rand on the near side; the cold wind comes from the north.
 SUN = (0.7, -0.4, 0.35)                                       # towards the sun: low in the south-east, morning
 X, Y = 75.0, -65.0; yaw = 6                                  # road heading near there, degrees from east
+# panel 3 (road views): the painted road bends left there, and with the group turned along it the mare shows beside
+# the cart; seen straight from behind, the barrels hid her and she was painted as a third man
+if ROAD_VIEW: yaw = -16
 def local(dx, dy):
     a = math.radians(yaw); return X + dx * math.cos(a) - dy * math.sin(a), Y + dx * math.sin(a) + dy * math.cos(a)
 def put(dx, dy, z, size, mat):                               # a box at local (dx, dy), base z above the road
@@ -145,6 +202,16 @@ def wheel(dx, dy, r=0.55, n=12):                             # a disc in the ver
     s._add([((x, y, g + r), ring[i], ring[(i + 1) % n]) for i in range(n)], "wood")
 def ell(dx, dy, z, rx, ry, rz, mat, n=12, m=8):              # an ellipsoid centred at local (dx, dy), z above the road
     x, y = local(dx, dy); s.blob((x, y, z0(x, y) + z), rx, ry, rz, mat, n=n, m=m)
+def stick(pts, w, mat):                                      # a thin square rod through local (dx, dy, z) points
+    for (ax, ay, az), (bx, by, bz) in zip(pts, pts[1:]):
+        (gx, gy), (hx, hy) = local(ax, ay), local(bx, by)
+        A = np.array([gx, gy, z0(gx, gy) + az]); B = np.array([hx, hy, z0(hx, hy) + bz])
+        d = (B - A) / np.linalg.norm(B - A); u = np.cross(d, (0, 0, 1.0) if abs(d[2]) < 0.9 else (1.0, 0, 0))
+        u = u / np.linalg.norm(u) * w / 2; v = np.cross(d, u)
+        c = [u + v, -u + v, -u - v, u - v]
+        for i in range(4):
+            j = (i + 1) % 4
+            s._add([(A + c[i], B + c[i], B + c[j]), (A + c[i], B + c[j], A + c[j])], mat)
 first = len(s.tris)
 # Bela: plain, stout, shaggy brown, smaller than a riding horse; head carried low, she plods.
 # Round shapes, not boxes: from above a box reads as a cart.
@@ -160,24 +227,43 @@ for ly in (-0.46, 0.46): put(-0.2, ly, 0.9, (2.3, 0.06, 0.06), "wood")  # shafts
 put(-2.6, 0, 0.62, (2.0, 1.4, 0.12), "cart")                            # cart bed
 for ly in (-0.72, 0.72): put(-2.6, ly, 0.7, (2.0, 0.06, 0.35), "cart")   # low sides
 for ly in (-0.78, 0.78): wheel(-2.6, ly)
-for i in range(3):
-    for ly in (-0.34, 0.34):
-        kx, ky = local(-3.25 + i * 0.65, ly); s.cylinder((kx, ky, z0(kx, ky) + 0.74), 0.3, 0.72, "barrel", n=10)
+# the load (objects/tam-cart/look.md, Ch. 1): eight cider barrels upright in two rows of four, about 60 cm tall, and two
+# small brandy casks lying at the front of the bed
+for i in range(4):
+    for ly in (-0.3, 0.3):
+        kx, ky = local(-3.38 + i * 0.44, ly); s.cylinder((kx, ky, z0(kx, ky) + 0.74), 0.22, 0.6, "barrel", n=10)
+for ly in (-0.24, 0.24): ell(-1.72, ly, 0.88, 0.1, 0.19, 0.14, "barrel", n=8, m=5)
 # Rand, a head taller, hunched, clutching his cloak closed; Tam upright, his cloak flapping "like a banner"
 # (Ch. 1), blown south over Bela's back by the north wind
 s.obj = "Rand"
 ell(0.6, -1.1, 0.95, 0.24, 0.22, 0.82, "rand"); ell(0.66, -1.08, 1.8, 0.12, 0.12, 0.14, "rand")
 ell(0.62, -1.1, 1.52, 0.17, 0.34, 0.13, "rand")                          # shoulders: a round outline alone reads as a wheel
-put(0.75, -1.42, 0.15, (0.05, 0.05, 1.6), "wood")                       # his bow, held upright
+# his bow (characters/rand/look.md, "Seen small"): in his hand at an angle, an arrow nocked; not upright like a staff
+# (no arrow: at panel size it cannot show, and the crossed lines were painted as a crossbow)
+stick([(1.05, -1.55, 0.45), (0.86, -1.47, 1.1), (0.58, -1.38, 1.8)], 0.05, "wood")
+stick([(0.44, -1.36, 0.68), (0.36, -1.32, 1.28)], 0.12, "wood")              # the quiver at his hip: a slim rod (an
+                                                                               # ellipsoid was painted as a shield)
 s.obj = "Tam"
-ell(0.4, 1.1, 0.9, 0.25, 0.25, 0.78, "tam"); ell(0.42, 1.1, 1.7, 0.12, 0.12, 0.14, "tam")
-ell(0.2, 0.66, 1.25, 0.34, 0.42, 0.18, "tam")                           # the cloak streaming out downwind
+# a head shorter than Rand, square and wide, upright (characters/tam/look.md)
+ell(0.4, 1.1, 0.82, 0.27, 0.27, 0.7, "tam"); ell(0.42, 1.1, 1.6, 0.12, 0.12, 0.14, "tam")
+ell(0.42, 1.1, 1.36, 0.18, 0.38, 0.13, "tam")                            # broad shoulders
+ell(0.2, 0.66, 1.2, 0.34, 0.42, 0.18, "tam")                            # the cloak streaming out downwind
+# his broad-bladed spear, held upright as a walking staff: the blade is what tells it from Rand's bow
+stick([(0.62, 1.42, 0.0), (0.62, 1.42, 2.2)], 0.05, "wood")
+bx, by = local(0.62, 1.42); bz = z0(bx, by) + 2.36                             # the blade: two flat cones tip to tip, a
+s.cone((bx, by, bz), 0.11, 0.34, "iron", n=4); s.cone((bx, by, bz), 0.11, -0.12, "iron", n=4)   # leaf-shaped point
+                                                     # (a thin ellipsoid became tines, a wide one a broom)
 # cast shadows: each traveller triangle flattened onto the road along the sun, 3 cm up
 sd = np.asarray(SUN, float) / np.linalg.norm(SUN); g0 = z0(X, Y)
 s.obj = "travellers shadows"
 for t in s.tris[first:]:
     s._add([np.array([q - (q[2] - g0) / sd[2] * sd + (0, 0, 0.03) for q in t])], "shadow")
 s.label("Rand, Tam, Bela, cart", (X, Y + 6, 0))
+# the road view is the base for panel 3: without the travellers, who come in their own zoomed repaint (roadtrav). Left
+# in, even painted over in road colour, their outlines in the guides became two walkers
+assert not ("road" in VIEWS and "roadtrav" in VIEWS), "render road and roadtrav in separate runs"
+if "road" in VIEWS:
+    del s.tris[first:], s.mats[first:], s.objs[first:]
 
 # tree crowns on the canopy surface, for the edge map (each about one crown across)
 CROWNS = []
@@ -189,7 +275,10 @@ print("triangles:", len(s.tris), "crowns:", len(CROWNS), flush=True)
 CAMERAS = {   # pos, target, horizontal fov (degrees), frame size; win = a zoomed window of that frame
     "eagle": dict(pos=(44, -215, 330), target=(44, -26, 0), fov=52, size=(1344, 768)),
     "travellers": dict(pos=(44, -215, 330), target=(44, -26, 0), fov=52, size=(1344, 768), win=(764, 495, 812, 525), out=(1024, 640)),
+    # panel 3: a few metres up, some 45 m behind the travellers, looking east along the Quarry Road
+    "road": dict(pos=(30.3, -69.8, terrain(30.3, -69.8) + 7.0), target=(160, -56, terrain(160, -56) + 1.0), fov=55, size=(1216, 832)),
 }
+CAMERAS["roadtrav"] = dict(CAMERAS["road"], win=(540, 460, 680, 572), out=(1120, 896))   # the road view zoomed 8x on the travellers
 if "obj" in VIEWS:   # for Blender: tools/blender/blockout_to_blend.py
     import json
     s.to_obj(os.path.join(OUT, "al-thor-farm.obj"))
@@ -205,6 +294,26 @@ if "eagle" in VIEWS:
     from PIL import Image
     Image.fromarray(out["mats"].astype(np.uint8)).save(os.path.join(OUT, "eagle-mats.png"))   # material index per pixel
     print("saved eagle-clay/depth/edges.png", flush=True)
+if "road" in VIEWS:
+    c = CAMERAS["road"]
+    out = render(s, *c["size"], cam=(c["pos"], c["target"]), fov=c["fov"], sun=SUN, near=0.3)
+    for k in ("clay", "depth", "edges"):
+        out[k].save(os.path.join(OUT, f"road-{k}.png"))
+    from PIL import Image
+    Image.fromarray(out["mats"].astype(np.uint8)).save(os.path.join(OUT, "road-mats.png"))
+    # the colour guide for img2img: the Westwood's colours per kind of tree; the travellers in road colour, so the base
+    # does not draw figures (they come in their own repaint)
+    trav = {k: westwood.COLOURS["road"] for k in ("rand", "tam", "bela", "cart", "barrel", "wood", "iron", "shadow")}
+    westwood.paint(out, NAMES, MATS, extra=trav, haze=0.85).save(os.path.join(OUT, "road-paint.png"))
+    print("saved road-clay/depth/edges/mats/paint.png", flush=True)
+if "roadtrav" in VIEWS:   # pixel-exact 8x zoom of the road view on the travellers, for their region repaint
+    c = CAMERAS["roadtrav"]
+    out = render(s, *c["out"], cam=(c["pos"], c["target"]), fov=c["fov"], sun=SUN, near=0.3, win=(*c["win"], *c["size"]))
+    for k in ("clay", "depth", "edges"):
+        out[k].save(os.path.join(OUT, f"roadtrav-{k}.png"))
+    from PIL import Image
+    Image.fromarray(out["mats"].astype(np.uint8)).save(os.path.join(OUT, "roadtrav-mats.png"))
+    print("saved roadtrav-clay/depth/edges/mats.png", flush=True)
 if "travellers" in VIEWS:   # pixel-exact 21x zoom of the eagle panel on the travellers (box 764,495 - 812,525)
     out = render(s, 1024, 640, cam=((44, -215, 330), (44, -26, 0)), fov=52, sun=SUN, crowns=CROWNS,
                  win=(764, 495, 812, 525, 1344, 768))

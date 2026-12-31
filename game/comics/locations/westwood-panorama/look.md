@@ -2,7 +2,7 @@
 
 Draft, Dec 30, 2026. Repo-only file. The visual reference for the cold open of the Chapter 1 interlude (panel 1), and later for any wide view of the Two Rivers' western edge.
 
-Up: [Interlude storyboard, Chapter 1](../../ch01-opening.md) · Places: [The al'Thor farm](../al-thor-farm/look.md)
+Up: [Interlude storyboard, Chapter 1](../../ch01-opening.md) · Forest: [The Westwood](../westwood/look.md) · Places: [The al'Thor farm](../al-thor-farm/look.md)
 
 The chapter opens on a wind, not a person. It rises below the cloud-capped Mountains of Mist, blows east over the Sand Hills and beats down into the Westwood, where it finds Rand and Tam. The panel lays that path out left to right, west to east, so the reader's eye travels with the wind.
 
@@ -28,7 +28,7 @@ The maps in `books_local_only/pics` (local only, never committed) agree with the
 | Distances | Compressed for the picture | The text gives none; the maps only give the order of the bands |
 | The range | Dark rock, snow only in streaks on the highest slopes, summits lost in grey cloud | "Ever cloud-capped"; heavy snow would read as winter, not a late spring |
 | Sand Hills | Rolling pale ochre hills with dry grass, in long bands like old terraces | The old sea shore, shown without water |
-| Westwood | Rounded bare grey-brown crowns, a few dark pines, rolling over ridges | Same forest as the eagle panel (its canopy is the reference image), seen from the side |
+| Westwood | Rounded bare grey-brown crowns, dark pine spires, pale dead trees, rolling over ridges | This panel became the standard for the forest: see [the Westwood card](../westwood/look.md) |
 | Sky and wind | Storm clouds; cloud and mist torn east off the peaks | The wind blows west to east. Streak lines for the wind can be inked over the panel at the lettering stage |
 
 ## Block-out

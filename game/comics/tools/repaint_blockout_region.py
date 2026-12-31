@@ -7,6 +7,7 @@ from PIL import Image, ImageFilter, ImageChops, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from blockout import NAMES
 from render_blockout import CKPT, INK, GRIM, CN, STYLE, NEG, upload, post
+import cards
 
 HOST = "http://127.0.0.1:8188"
 REGIONS = {
@@ -39,6 +40,30 @@ REGIONS = {
         "low dark hedges:1.2), a few small thatched farm buildings, a bare earth farmyard, a tall conical thatched shed at "
         "the edge of the fields, bare brown ground, late winter, pale morning light, soft grey daylight"),
    neg="animals, sheep, horse, cattle, people, snow, swirls, concentric rings, giant"),
+ # panel 2, Dec 31: the Westwood's mix (locations/westwood/look.md). The approved eagle panel drew one kind of tree;
+ # the pine clumps and dead crowns come from tools/westwood.py through the new eagle-mats (canopy shape unchanged, so
+ # they still sit on the painted canopy), painted in the card's colours and repainted lightly
+ "eagle-kinds": dict(view="eagle", box=(0, 0, 1344, 768), size=(1344, 768), denoise=0.7, grim=0.3,
+   mats=["pine", "snag"], grow=5, depth_cn=(0.5, 0.6), edges_cn=(0.3, 0.5),
+   paint_dots={"pine": ((34, 44, 36), 7, 1.0), "snag": ((176, 170, 160), 6, 0.5)}, dot_cones=("pine",),
+   ref="locations/westwood/ref-westwood-far.png", ref_w=(0.35, "style transfer", 1.0),
+   # the eagle camera looks down at a slant: a pine shows as a small dark pointed tree, as in panel 1, not a disc
+   pos=("aerial view from high above of a tangled winter forest, (tight clumps of small dark pointed fir and pine trees:1.3) "
+        "among leafless grey-brown treetops, (a few pale silver-grey dead trees:1.1), drifting mist, late winter, pale "
+        "morning light"),
+   neg=("bright green, green leaves, grass, moss, lawn, bushes, snow, snowfield, white squares, people, animals, "
+        "buildings, road, white trees, big trees")),
+ # the same, 3x zoomed on one part of the panel: at panel scale a pine is a few pixels and came out as a grey crown.
+ # Run over the whole panel in overlapping tiles with REGION_BOX=x0,y0,x1,y1 (tools/eagle_kinds_tiles.sh), each tile on
+ # the previous composite
+ "eagle-kinds-z": dict(view="eagle", box=(0, 0, 448, 256), size=(1344, 768), denoise=0.7, grim=0.3,
+   mats=["pine", "snag"], grow=5, depth_cn=(0.5, 0.6), edges_cn=(0.0, 0.0),
+   paint_dots={"pine": ((34, 44, 36), 4, 1.0), "snag": ((168, 162, 152), 4, 0.25)}, dot_cones=("pine",), dot_sticks=("snag",),
+   pos=("aerial view from high above of a tangled winter forest, (tight clumps of dark pointed fir and pine trees:1.3) "
+        "among leafless grey-brown treetops, (a few pale silver-grey dead trees with bare branches:1.1), late winter, "
+        "pale morning light"),
+   neg=("bright green, green leaves, grass, moss, lawn, bushes, snow, snowfield, white squares, people, animals, "
+        "buildings, road, white trees, mist, clouds")),
  "eagle-yard": dict(view="eagle", box=(420, 220, 680, 382), size=(1024, 640), denoise=0.75, grim=0.3,
    mats=["yard", "garden", "wall", "thatch", "stone", "wood"], grow=13, tone=18,
    depth_cn=(0.7, 0.75), edges_cn=(0.8, 0.8),
@@ -62,6 +87,39 @@ REGIONS = {
    neg=("giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the horse, armor, black cloak, black "
         "robe, dark hooded figure, monk, second cart, wheel under the horse"),
   ),
+
+ # panel 3: the travellers on the road, seen from behind some 45 m back; guides: view "roadtrav" (the road view zoomed
+ # 8x, window 540,460-680,572), the group turned along the road's bend (yaw -16 in the road views) so the mare shows
+ # beside the cart. Everything they are and carry comes from the cards (tools/cards.py): the far blocks for the
+ # prompt, the "Seen small" colours for the guide. Hair colours are painted, not named: named, they swap. Pasted 48 px
+ # right of the block-out spot, where the painted road of p03-road-s1 (Dec 31) runs
+ "road-travellers": dict(view="roadtrav", zoom=True, box=(588, 460, 728, 572), size=(1120, 896), denoise=0.75, grim=0.3,
+   mats=["bela", "cart", "barrel", "rand", "tam", "wood", "iron", "shadow"], grow=17, tone=None, paste_grow=9,
+   shadow_darken=0.35, haze=0.22, depth_cn=(0.55, 0.6), edges_cn=(0.7, 0.8),
+   paint={"rand": (128, 104, 76), "tam": (100, 78, 56), "bela": (104, 74, 50), "cart": (118, 104, 86),
+          "wood": (92, 78, 62), "barrel": (96, 70, 46), "iron": (108, 110, 116)},
+   heads={"rand": ((128, 70, 44), 0.13), "tam": ((168, 166, 160), 0.13)},
+   # Bela first and weighted: led by the cart's wording ("spoked wheels"), her rump and Rand's quiver became wheels
+   pos=("seen from behind, walking away down a dirt road: (" + cards.block("bela", "Far block") + ", her brown rump, "
+        "back and lowered head beside the cart:1.2), pulling " + cards.block("tam-cart", "Identity") + ", loaded with "
+        + cards.block("tam-cart", "Load, Ch. 1") + "; (on the right, walking beside the mare, "
+        + cards.block("rand", "Far block") + ":1.1); on the left beyond the cart, half hidden by the barrels, "
+        + cards.block("tam", "Far block") + ", cold grey overcast morning, flat dull light, muted earth colours, "
+        "faint shadows on the road"),
+   neg=("faces, looking at the viewer, giant, crowd, car, modern, cobblestones, castle, snow, horse rider, man riding the "
+        "horse, armor, black cloak, black robe, dark hooded figure, monk, glow, halo, rim light, golden light, warm "
+        "light, sunset, orange, saturated colours, white outline, man shaped like a barrel, two grey-haired men, extra wheels, wheel on the horse, shield, crossbow, sword, trident, pitchfork, hayfork, fork, tines, broom, torch, brush, "
+        + cards.avoid("tam-cart") + ", " + cards.avoid("bela", drop=("tall",)))),
+
+ # panel 3, rejected (the patches read as mist): "patches of old snow in deep shade" (storyboard). Guide patches in the hollows of
+ # p03-road-s3, small and few: ink-wash turns any snow wording into a white snowfield
+ "road-snow": dict(view="road", box=(0, 520, 1216, 832), size=(1216, 312), denoise=0.3, grim=0.4,
+   mats=["sky"], grow=9, depth_cn=(0.0, 0.0), edges_cn=(0.0, 0.0),
+   ellipses=[(150, 690, 38, 9), (430, 772, 28, 7), (868, 700, 34, 8), (1082, 742, 40, 10), (300, 600, 22, 5), (905, 585, 20, 5)],
+   ellipse_col=(206, 206, 202), ellipse_alpha=0.9,
+   pos=("a few small dirty patches of old grey snow left in the shaded hollows of a bare brown forest floor, dead leaves, "
+        "bare earth, stones, cold dark light"),
+   neg="snowfield, snowy ground, white ground, snow-covered forest, people, animals, cart"),
 }
 
 def graph(r, crop, mask, depth, edges, seed):
@@ -103,7 +161,8 @@ def graph(r, crop, mask, depth, edges, seed):
 
 name, base_p, bdir, out = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
 seeds = [int(x) for x in sys.argv[5:]] or [1, 2]
-r = REGIONS[name]; os.makedirs(out, exist_ok=True)
+r = dict(REGIONS[name]); os.makedirs(out, exist_ok=True)
+if os.environ.get("REGION_BOX"): r["box"] = tuple(int(v) for v in os.environ["REGION_BOX"].split(","))   # tiling
 base = Image.open(base_p).convert("RGB"); W, H = base.size; x0, y0, x1, y1 = r["box"]
 base0 = base   # the untouched picture: composites go onto it, not onto any painted guide
 gdir = lambda k: os.path.join(bdir, f"{r['view']}-{k}.png")
@@ -144,10 +203,41 @@ if r.get("paint"):  # a flat colour guide: their colours on the crop, and the ca
         mk = np.asarray(Image.fromarray((sel([k]) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.5)), np.float32)[..., None] / 255
         shade = np.asarray(Image.open(gdir("clay")).convert("L"), np.float32)[..., None] / 160
         a = a * (1 - mk) + np.clip(np.asarray(col, np.float32) * shade, 0, 255) * mk
+    for k, (col, frac) in r.get("heads", {}).items():   # the top of a figure is its head: paint the hair there
+        ys = np.nonzero(sel([k]).any(1))[0]; top = ys.min() + frac * (ys.max() - ys.min())
+        hm = sel([k]).copy(); hm[int(top):] = False
+        mk = np.asarray(Image.fromarray((hm * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.5)), np.float32)[..., None] / 255
+        a = a * (1 - mk) + np.asarray(col, np.float32) * mk
+    crop = Image.fromarray(a.clip(0, 255).astype(np.uint8))
+if r.get("paint_dots"):   # crowns as scattered round dots inside a material (flat blocks of colour were painted over)
+    a = np.asarray(crop, np.float32).copy(); rd = np.random.default_rng(5); H_, W_ = a.shape[:2]
+    zf = r["size"][0] / (x1 - x0) if not r.get("zoom") else 1.0       # panel px -> crop px
+    for k, (col, rad, dens) in r["paint_dots"].items():
+        mk = sel([k]) if r.get("zoom") else np.asarray(fit(Image.fromarray((sel([k]) * 255).astype(np.uint8)))) > 127
+        ys, xs = np.nonzero(mk); rad = rad * zf
+        lay = Image.new("L", (W_, H_), 0); dl = ImageDraw.Draw(lay)
+        for i in rd.choice(len(xs), int(len(xs) * dens / (3.14 * rad * rad)) or 1, replace=False) if len(xs) else []:
+            rr_ = rad * rd.uniform(0.7, 1.2); x_, y_ = xs[i], ys[i]
+            if k in r.get("dot_cones", ()):   # a conifer seen at a slant from above: a small pointed shape, tip up
+                dl.polygon([(x_, y_ - 1.6 * rr_), (x_ + 0.75 * rr_, y_ + 0.8 * rr_), (x_ - 0.75 * rr_, y_ + 0.8 * rr_)], fill=255)
+            elif k in r.get("dot_sticks", ()):   # a dead tree: a thin pale upright stroke, a short side branch
+                dl.line([(x_, y_ + rr_), (x_, y_ - 2.2 * rr_)], fill=255, width=max(2, int(rr_ * 0.3)))
+                dl.line([(x_, y_ - 0.8 * rr_), (x_ + 0.7 * rr_, y_ - 1.6 * rr_)], fill=255, width=max(1, int(rr_ * 0.2)))
+            else: dl.ellipse([x_ - rr_, y_ - rr_, x_ + rr_, y_ + rr_], fill=255)
+        al = np.asarray(lay.filter(ImageFilter.GaussianBlur(1.2)), np.float32)[..., None] / 255
+        a = a * (1 - al) + np.asarray(col, np.float32) * al
     crop = Image.fromarray(a.clip(0, 255).astype(np.uint8))
 pm = m   # paste mask: by default the repaint mask; paste_grow pastes only the objects and their shadows (no halo)
 if r.get("paste_grow"):
-    pm = Image.fromarray((sel(r["mats"]) * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(r["paste_grow"])).filter(ImageFilter.GaussianBlur(4))
+    pk = [k for k in r["mats"] if k != "shadow"] if r.get("shadow_darken") else r["mats"]
+    pm = Image.fromarray((sel(pk) * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(r["paste_grow"])).filter(ImageFilter.GaussianBlur(4))
+shadow_small = None
+if r.get("shadow_darken"):   # cast shadows: darken the base's own ground (a repainted patch of road shows as a block)
+    sm = Image.fromarray((sel(["shadow"]) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(3))
+    fade = Image.new("L", sm.size, 0); fw_, fh_ = sm.size; d_ = fw_ // 8   # and fade out before the box edge
+    ImageDraw.Draw(fade).rectangle([d_, d_, fw_ - d_, fh_ - d_], fill=255)
+    sm = ImageChops.multiply(sm, fade.filter(ImageFilter.GaussianBlur(d_ // 2)))
+    shadow_small = np.asarray(sm.resize((x1 - x0, y1 - y0), Image.LANCZOS), np.float32)[..., None] / 255 * r["shadow_darken"]
 mask_small = pm.resize((x1 - x0, y1 - y0), Image.LANCZOS) if r.get("zoom") else pm.crop(r["box"])
 REF = upload(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", r["ref"])) if r.get("ref") else None
 files = {}
@@ -169,10 +259,17 @@ for seed in seeds:
     if r.get("tone"):   # keep the new detail but the base's broad colour: no pale halo around the region
         orig = base.crop(r["box"]); b = lambda im: np.asarray(im.filter(ImageFilter.GaussianBlur(r["tone"])), np.float32)
         patch = Image.fromarray(np.clip(np.asarray(patch, np.float32) + b(orig) - b(patch), 0, 255).astype(np.uint8))
-    comp = base0.copy(); comp.paste(patch, (x0, y0), mask_small)
+    if r.get("haze"):   # distance in fog: blend the patch a little toward the base's own mean colour there
+        fog = np.asarray(base.crop(r["box"]), np.float32).reshape(-1, 3).mean(0)
+        patch = Image.fromarray((np.asarray(patch, np.float32) * (1 - r["haze"]) + fog * r["haze"]).clip(0, 255).astype(np.uint8))
+    comp = base0.copy()
+    if shadow_small is not None:
+        a_ = np.asarray(comp.crop(r["box"]), np.float32) * (1 - shadow_small)
+        comp.paste(Image.fromarray(a_.clip(0, 255).astype(np.uint8)), (x0, y0))
+    comp.paste(patch, (x0, y0), mask_small)
     comp.save(os.path.join(out, f"{os.path.splitext(os.path.basename(base_p))[0]}-{name}-s{seed}.png"))
     print("saved %s (%.0fs)" % (os.path.basename(fn), time.time() - t0), flush=True)
-    log.append(dict(region=name, seed=seed, base=os.path.basename(base_p), **{k: v for k, v in r.items() if k not in ("mats", "paint")}, paint=r.get("paint"),
+    log.append(dict(region=name, seed=seed, base=os.path.basename(base_p), **{k: v for k, v in r.items() if k not in ("mats", "paint", "heads", "paint_dots", "dot_cones", "dot_sticks")}, paint_dots=r.get("paint_dots"), heads=r.get("heads"), paint=r.get("paint"),
                     mats=r["mats"], positive=STYLE + ", " + r["pos"], negative=NEG + ", " + r["neg"]))
 json.dump(log, open(os.path.join(out, f"settings-{name}.json"), "w"), indent=1)
 print("done")

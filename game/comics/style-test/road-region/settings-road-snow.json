@@ -1,0 +1,82 @@
+[
+ {
+  "region": "road-snow",
+  "seed": 1,
+  "base": "p03-road-s3-road-travellers-s1.png",
+  "view": "road",
+  "box": [
+   0,
+   520,
+   1216,
+   832
+  ],
+  "size": [
+   1216,
+   312
+  ],
+  "denoise": 0.3,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ellipses": [
+   [
+    150,
+    690,
+    38,
+    9
+   ],
+   [
+    430,
+    772,
+    28,
+    7
+   ],
+   [
+    868,
+    700,
+    34,
+    8
+   ],
+   [
+    1082,
+    742,
+    40,
+    10
+   ],
+   [
+    300,
+    600,
+    22,
+    5
+   ],
+   [
+    905,
+    585,
+    20,
+    5
+   ]
+  ],
+  "ellipse_col": [
+   206,
+   206,
+   202
+  ],
+  "ellipse_alpha": 0.9,
+  "pos": "a few small dirty patches of old grey snow left in the shaded hollows of a bare brown forest floor, dead leaves, bare earth, stones, cold dark light",
+  "neg": "snowfield, snowy ground, white ground, snow-covered forest, people, animals, cart",
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "sky"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, a few small dirty patches of old grey snow left in the shaded hollows of a bare brown forest floor, dead leaves, bare earth, stones, cold dark light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, snowfield, snowy ground, white ground, snow-covered forest, people, animals, cart"
+ }
+]

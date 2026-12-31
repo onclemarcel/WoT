@@ -2,7 +2,7 @@
 
 Draft, Dec 29, 2026. Repo-only file. The visual reference for drawing Tam in the game's comic interludes and scenes.
 
-Up: [Interlude storyboard, Chapter 1](../../ch01-opening.md) · Study card: [WoT Character — Tam](../../../../characters/tam.md)
+Up: [Interlude storyboard, Chapter 1](../../ch01-opening.md) · With: [Rand](../rand/look.md) · [Bela](../bela/look.md) · [The cart](../../objects/tam-cart/look.md) · Study card: [WoT Character — Tam](../../../../characters/tam.md)
 
 Tam is "a pillar of reality": square and planted, the opposite of his son's lanky height, with a flash of the soldier he once was. Everything about him says weight and calm. The secret of his past is in one object only, the heron-mark sword, and it must not show until Winternight.
 
@@ -45,6 +45,19 @@ Tam must not resemble any actor from the TV series or any published cover art.
 | 6–9 | Fever | On a litter, then in bed; pale, sweating, wrapped in cloaks and blankets |
 | 10 | Healed, asleep | In bed, peaceful |
 | 11–22 | Absent | Only in memory and dreams |
+
+## Seen small
+
+When Tam is under about 100 px tall, his outline is the spear: a tall staff with a broad iron blade on top, held upright beside a square, wide man. Without the blade, the staff passes to Rand's bow in the viewer's eye (style-test pass 39).
+
+| What must read | How |
+| --- | --- |
+| Square, wide, upright, average height | Block-out height 1.75 m, broad shoulders, straight back |
+| A brown cloak flapping out "like a banner" | Guide colour 100, 78, 56, streaming downwind from his shoulders |
+| The spear, upright, taller than he is, with a broad iron blade | A 2.2 m shaft and a pale grey leaf-shaped blade at the top, in the block-out |
+| Grizzled grey hair | Guide colour 168, 166, 160 on the head |
+
+- **Far block:** a stocky broad-shouldered grey-haired man in a flapping brown wool cloak, holding upright a tall wooden spear with a broad iron blade as a walking staff
 
 ## Identity block for prompts
 

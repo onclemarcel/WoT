@@ -2,7 +2,7 @@
 
 Draft, Dec 30, 2026. Repo-only file. The visual reference for the farm in the Westwood where Rand and Tam live: the eagle view of the Chapter 1 interlude, and the Winternight scenes of Chapter 5.
 
-Up: [Interlude storyboard, Chapter 1](../../ch01-opening.md) · People: [Rand](../../characters/rand/look.md) · [Tam](../../characters/tam/look.md) · [Bela](../../characters/bela/look.md) · Study card: [WoT — The Two Rivers](../../../../world/two-rivers.md)
+Up: [Interlude storyboard, Chapter 1](../../ch01-opening.md) · People: [Rand](../../characters/rand/look.md) · [Tam](../../characters/tam/look.md) · [Bela](../../characters/bela/look.md) · Forest: [The Westwood](../westwood/look.md) · Object: [The cart](../../objects/tam-cart/look.md) · Study card: [WoT — The Two Rivers](../../../../world/two-rivers.md)
 
 A small, tidy, lonely farm. Two men alone, farming in the Westwood, which most Two Rivers folk think odd. Seen from above, it is a small clearing in a forest that goes on forever: that loneliness is the point of the eagle view, and it makes Winternight worse.
 
@@ -42,8 +42,9 @@ A small, tidy, lonely farm. Two men alone, farming in the Westwood, which most T
 | `farm-plan.png` | Top-down plan with labels and a 20 m scale bar, to check against the text |
 | `eagle-clay.png` | Shaded view from the eagle camera, to check the layout by eye |
 | `eagle-depth.png`, `eagle-edges.png` | ControlNet guides: depth, and outlines with a tree crown drawn over the forest roof |
-| `eagle-mats.png` | Material per pixel, for masks |
+| `eagle-mats.png` | Material per pixel, for masks; since Dec 31 the canopy has the Westwood's kinds (crown, pine, snag), used for the panel 2 repaint of the mix |
 | `travellers-*.png` | The eagle view zoomed 21x on Rand, Tam, Bela and the cart (`render(win=...)`), with cast shadows: guides for their region repaint |
+| `road-*.png`, `roadtrav-*.png` | Panel 3: a few metres up, some 45 m behind the travellers, looking east along the Quarry Road; and that view zoomed 8x on the travellers. In these road views only, the canopy surface along the road gives way to real trees from the [Westwood card](../westwood/look.md) (`tools/westwood.py`: bare, pine clumps, dead), with outcrops, bramble and snow in the clumps; `road-paint.png` is the colour guide. The road view leaves the travellers out (their outline became walkers); `roadtrav` has them, built from their cards, turned 22 degrees along the painted road's bend so Bela shows beside the cart |
 
 The Westwood is a bumpy canopy surface with single trees along the edges of the clearing and the roads. The same scene can be rendered from any camera: the yard for Chapter 5, the road for Chapter 1.
 

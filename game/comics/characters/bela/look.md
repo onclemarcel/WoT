@@ -2,7 +2,7 @@
 
 Draft, Dec 30, 2026. Repo-only file. The visual reference for drawing Bela, the al'Thor farm mare, in the game's comic interludes and scenes.
 
-Up: [Interlude storyboard, Chapter 1](../../ch01-opening.md) · People: [Rand](../rand/look.md) · [Tam](../tam/look.md) · Place: [The al'Thor farm](../../locations/al-thor-farm/look.md)
+Up: [Interlude storyboard, Chapter 1](../../ch01-opening.md) · People: [Rand](../rand/look.md) · [Tam](../tam/look.md) · Object: [The cart](../../objects/tam-cart/look.md) · Place: [The al'Thor farm](../../locations/al-thor-farm/look.md)
 
 Bela is a farm horse: patient, stout, shaggy, made to pull a cart at a walk, and quietly better than she looks. Her look must say "plain farm mare" at once, so that her run in Chapter 11, matching the tall horses stride for stride, surprises the reader as it surprises Rand. She stays close to the text: an ordinary horse, not a comic draft type, so that she belongs in the same world as Mandarb, Aldieb and Cloud.
 
@@ -52,6 +52,18 @@ Names and colours from Ch. 10, 13 and 18 of the local text. The contrast rests o
 | 7 | After Winternight | Lathered and blowing |
 | 10–11 | Ridden by Egwene | Saddle and bridle instead of the harness; the run with neck outstretched |
 | 12–29 | Travelling | Saddle, bundles; thinner and muddier as the road goes on |
+
+## Seen small
+
+At under about 100 px, Bela is a brown horse shape in harness, head low, between the two men and in front of the cart. Seen straight from behind, the cart's load hides her and the model paints her back as a third person: turn the group a little so she shows beside the cart (style-test pass 38).
+
+| What must read | How |
+| --- | --- |
+| A horse, smaller than a riding horse, head low | Withers at Tam's chest (1.47 m); neck sloping down |
+| Shaggy mid-brown | Guide colour 104, 74, 50 |
+| In harness to the cart | The shafts and collar in the block-out |
+
+- **Far block:** a small shaggy brown farm mare in cart harness, head low
 
 ## Identity block for prompts
 

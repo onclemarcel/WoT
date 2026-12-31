@@ -27,6 +27,25 @@ SHOTS = {
         "people, animals, horse, birds, buildings, town, village, castle, road, path, river, lake, sea, ocean, water, beach, "
         "desert, cactus, palm trees, green leaves, green grass, summer, autumn colours, sunset, orange sky, volcano, "
         "snowfield, snowy ground, white ground, snow-covered hills, tree in the foreground")),
+ # panel 3: high view east along the Quarry Road, from the farm block-out (road view: real trunks, no canopy wall).
+ # No figures in the prompt: the travellers come in a zoomed region repaint (small figures turn into riders).
+ # panel 3: high view east along the Quarry Road, from the farm block-out (road view: real trunks, no canopy wall).
+ # The forest comes from locations/westwood/look.md: the trees' kinds and colours in the colour guide (img2img), the
+ # card's road-level wording, and panel 1's nearest trees through IP-Adapter. No figures in the prompt: the travellers
+ # come in a zoomed region repaint (small figures turn into riders).
+ "road": dict(prefix="p03-road", w=1216, h=832, grim=0.4, depth="road-depth.png", edges="road-edges.png",
+   depth_cn=(0.5, 0.6), edges_cn=(0.35, 0.5), init="road-paint.png", denoise=0.85,
+   ref="locations/westwood/ref-westwood-near.png", ref_w=(0.3, "style transfer", 1.0),
+   pos=("high view looking down a long empty rock-strewn dirt road through a tangled winter forest close on both sides, "
+        "(leafless grey-brown trees with fine bare branches:1.2), (dark clumps of pines and firs:1.2), a few pale grey "
+        "dead trees, (dark brown forest floor of dead leaves and bare earth:1.2), brown brambles over stone outcrops, small patches "
+        "of old snow under the pines, the road fading into thick grey fog among the trees ahead, a pale weak sun hidden in the "
+        "fog, cold crisp dark light, silence, lonely, early spring that feels like winter"),
+   neg=("text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, "
+        "people, figures, horse, rider, cart, animals, birds, buildings, fence, green leaves, autumn colours, summer, "
+        "snowfield, deep snow, snow-covered road, snowy ground, white ground, snow-covered forest floor, river, sunset, "
+        "rock spires, standing stones, pillars, birch trees, burnt forest, trees in rows, one kind of tree only, mountains, "
+        "hills, ridges, valley, moon, full moon, pale ground, walkers")),
  "eagle": dict(prefix="p01b-eagle", w=1344, h=768, depth="eagle-depth.png", edges="eagle-edges.png",
    depth_cn=(0.6, 0.6), edges_cn=(0.45, 0.55),
    pos=("aerial view from high above, bird's eye view, (a vast dense forest of countless leafless grey treetops covering the land:1.3), "
@@ -50,7 +69,7 @@ def post(data):
     try: return json.load(urllib.request.urlopen(req))
     except urllib.error.HTTPError as e: sys.exit("rejected: " + e.read().decode()[:2000])
 
-def graph(sh, depth, edges, seed, init=None):
+def graph(sh, depth, edges, seed, init=None, ref=None):
     g = {
      "1": {"class_type": "CheckpointLoaderSimple", "inputs": {"ckpt_name": CKPT}},
      "2": {"class_type": "LoraLoader", "inputs": {"model": ["1", 0], "clip": ["1", 1], "lora_name": INK, "strength_model": 0.7, "strength_clip": 0.7}},
@@ -67,6 +86,16 @@ def graph(sh, depth, edges, seed, init=None):
         g["30"] = {"class_type": "LoadImage", "inputs": {"image": init}}
         g["31"] = {"class_type": "VAEEncode", "inputs": {"pixels": ["30", 0], "vae": ["1", 2]}}
         g["7"]["inputs"]["latent_image"] = ["31", 0]; g["7"]["inputs"]["denoise"] = sh["denoise"]; del g["6"]
+    if sh.get("ref"):   # a reference image through IP-Adapter (plus, SDXL vit-h): the look of an approved panel
+        w, wt, end = sh.get("ref_w", (0.5, "style transfer", 1.0))
+        g.update({
+         "40": {"class_type": "CLIPVisionLoader", "inputs": {"clip_name": "CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors"}},
+         "41": {"class_type": "IPAdapterModelLoader", "inputs": {"ipadapter_file": "ip-adapter-plus_sdxl_vit-h.safetensors"}},
+         "42": {"class_type": "LoadImage", "inputs": {"image": ref}},
+         "43": {"class_type": "IPAdapterAdvanced", "inputs": {"model": ["3", 0], "ipadapter": ["41", 0], "image": ["42", 0], "clip_vision": ["40", 0],
+                "weight": w, "weight_type": wt, "combine_embeds": "concat", "start_at": 0.0, "end_at": end, "embeds_scaling": "V only"}},
+        })
+        g["7"]["inputs"]["model"] = ["43", 0]
     if depth:   # guided by the block-out: depth, then edges, chained ControlNets
         g.update({
          "10": {"class_type": "LoadImage", "inputs": {"image": depth}},
@@ -89,11 +118,10 @@ def main():
     d = e = None
     if sh.get("depth"): d, e = upload(os.path.join(bdir, sh["depth"])), upload(os.path.join(bdir, sh["edges"]))
     ini = upload(os.path.join(bdir, sh["init"])) if sh.get("init") else None
-    client = str(uuid.uuid4()); jobs = []
-    for seed in seeds:
-        jobs.append((post({"prompt": graph(sh, d, e, seed, ini), "client_id": client})["prompt_id"], seed))
-    t0 = time.time(); log = []
-    for pid, seed in jobs:
+    ref = upload(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", sh["ref"])) if sh.get("ref") else None
+    client = str(uuid.uuid4()); t0 = time.time(); log = []
+    for seed in seeds:   # one job at a time: a queue of four ran the 6 GB card out of memory (Dec 31)
+        pid = post({"prompt": graph(sh, d, e, seed, ini, ref), "client_id": client})["prompt_id"]
         while True:
             h = json.loads(urllib.request.urlopen(HOST + "/history/" + pid).read())
             if pid in h and h[pid].get("outputs"): break
@@ -106,7 +134,7 @@ def main():
         print("saved %s (%.0fs)" % (fn, time.time() - t0), flush=True)
         log.append(dict(file=fn, shot=shot, seed=seed, checkpoint=CKPT, steps=28, cfg=5.5, sampler="dpmpp_2m karras",
                         loras={"ink": 0.7, "grim": sh.get("grim", 0.5)}, depth=sh.get("depth"), depth_cn=sh.get("depth_cn"), edges=sh.get("edges"),
-                        edges_cn=sh.get("edges_cn"), init=sh.get("init"), denoise=sh.get("denoise", 1.0), positive=STYLE + ", " + sh["pos"], negative=sh.get("neg", NEG)))
+                        edges_cn=sh.get("edges_cn"), init=sh.get("init"), denoise=sh.get("denoise", 1.0), ref=sh.get("ref"), ref_w=sh.get("ref_w"), positive=STYLE + ", " + sh["pos"], negative=sh.get("neg", NEG)))
     json.dump(log, open(os.path.join(out, f"settings-{sh['prefix']}.json"), "w"), indent=1)
     print("done")
 

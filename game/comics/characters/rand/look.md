@@ -2,7 +2,7 @@
 
 Draft, Dec 29, 2026. Repo-only file. The visual reference for drawing Rand in the game's comic interludes and scenes: what the text fixes, what the game chooses, and the prompt block that carries his identity.
 
-Up: [Interlude storyboard, Chapter 1](../../ch01-opening.md) · Study card: [WoT Character — Rand](../../../../characters/rand.md)
+Up: [Interlude storyboard, Chapter 1](../../ch01-opening.md) · With: [Tam](../tam/look.md) · [Bela](../bela/look.md) · [The cart](../../objects/tam-cart/look.md) · Study card: [WoT Character — Rand](../../../../characters/rand.md)
 
 Rand must read at a glance as the odd one out in the Two Rivers: a head taller than everyone, gray eyes, a reddish tinge to dark hair, a plain farm boy who does not yet know he looks like an outlander. Nothing about him is heroic in Book 1's opening: wool, mud, a homemade bow.
 
@@ -43,6 +43,20 @@ Rand must not resemble any actor from the TV series or any published cover art (
 | 5–6 | Winternight, the Westwood | Bloodstained shirt, then a clean one; Tam's sword now at his belt; carrying Tam on a litter; night |
 | 7–10 | The burned village, leavetaking | Same clothes, more worn; sword and bow; a gray horse from Ch. 10 |
 | 11–22 | The road | Travel-stained, cloak often wet; the sword worn more naturally |
+
+## Seen small
+
+When Rand is under about 100 px tall (panels 2, 3 and 4), a face and hair colour hardly show; the outline, the colours and the props carry him. Hair colour is painted into the colour guide, not named in the prompt: named, it moves to the other man (style-test pass 38).
+
+| What must read | How |
+| --- | --- |
+| A head taller than Tam, lean, a little hunched against the wind | Block-out height 1.95 m against Tam's 1.75 m |
+| Earth-brown hooded cloak, clutched shut or streaming | Guide colour 128, 104, 76 (never grey-blue) |
+| A longbow taller than his shoulder in one hand | A thin bow line, held at an angle, not straight up like a staff. The nocked arrow is too small to show: drawn, the crossed lines became a crossbow (pass 43) |
+| A quiver at his hip | A slim rod at the hip, feathers up (a round shape was painted as a shield) |
+| Reddish-brown hair | Guide colour 128, 70, 44 on the head |
+
+- **Far block:** a tall lean young man in an earth-brown hooded wool cloak, a plain longbow in one hand, a quiver of arrows at his hip
 
 ## Identity block for prompts
 

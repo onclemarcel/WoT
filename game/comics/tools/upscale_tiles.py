@@ -4,7 +4,7 @@ Optionally re-paste small objects from their zoomed repaint (sharper than any up
 
 Usage (ComfyUI venv python, -I):
   python upscale_tiles.py <panel.png> <out.png> [--seed N] [--denoise D] [--cn S] [--cn-end E]
-         [--travellers <zoom.png> <blockout_dir>] [--save-tiles <tiles.png> | --tiles <tiles.png>]
+         [--prompt eagle|panorama|road] [--travellers <zoom.png> <blockout_dir> --trav eagle|road] [--save-tiles <tiles.png> | --tiles <tiles.png>]
   Eagle panel (Dec 30): --denoise 0.6 --cn 0.6 --cn-end 0.8. Lower denoise adds nothing; a weaker or shorter
   tile guide redraws the bird's-eye view as a side-on landscape.
 """
@@ -20,15 +20,21 @@ TILE, OVERLAP = 1024, 192
 # keep each prompt generic: at this denoise it only sets the texture; small nouns would be drawn big
 PROMPTS = {
  "eagle": ("top-down aerial view from directly above, a dense forest canopy of leafless grey treetops seen from above, a farm "
-           "clearing with bare brown fields and small thatched buildings, a dirt road, late winter, pale morning light, "
-           "fine ink linework"),
+           "clearing with bare brown fields and small thatched buildings, a dirt road, dark clumps of fir trees, a few pale "
+           "dead trees, late winter, pale morning light, fine ink linework"),   # mix: locations/westwood/look.md (Dec 31)
  "panorama": ("vast panoramic landscape seen from far away, dark mountains wrapped in grey cloud, rolling bare hills of pale "
               "ochre sand, a dense forest of leafless grey and brown trees, stormy grey sky, cold wind, early spring, "
               "fine ink linework"),
+ "road": ("a long dirt road through a tangled winter forest seen from a few metres up, leafless grey-brown trees with "
+          "fine bare branches, dark clumps of pines and firs, a few pale grey dead trees, brown forest floor of dead "
+          "leaves and stones, fog ahead, cold dull light, fine ink linework"),   # locations/westwood/look.md
 }
 NEG_X = "people, animals, horse, sheep, giant, snow, blurry, smooth, plastic"
-# the travellers' zoomed repaint: its panel box and the paste mask (as repaint_blockout_region.py, region eagle-travellers)
-TRAV_BOX = (764, 495, 812, 525); TRAV_MATS = ["bela", "cart", "barrel", "rand", "tam", "wood", "shadow"]; TRAV_GROW = 11
+# the travellers' zoomed repaint: its panel box, the block-out view of its mask, the shadow strength and whether the
+# shadows fade before the box edge (as repaint_blockout_region.py, regions eagle-travellers and road-travellers)
+TRAV = {"eagle": dict(box=(764, 495, 812, 525), view="travellers", grow=11, shadow=0.45, fade=False),
+        "road": dict(box=(588, 460, 728, 572), view="roadtrav", grow=9, shadow=0.35, fade=True, haze=0.22)}
+TRAV_MATS = ["bela", "cart", "barrel", "rand", "tam", "wood", "iron", "shadow"]
 
 
 def graph(tile_name, seed, denoise, cn, pos):
@@ -84,6 +90,7 @@ ap.add_argument("--seed", type=int, default=1); ap.add_argument("--denoise", typ
 ap.add_argument("--cn", type=float, default=0.6, help="tile ControlNet strength")
 ap.add_argument("--cn-end", type=float, default=0.8, help="tile ControlNet end percent")
 ap.add_argument("--travellers", nargs=2, metavar=("ZOOM_PNG", "BLOCKOUT_DIR"))
+ap.add_argument("--trav", default="eagle", choices=sorted(TRAV), help="which travellers' repaint (box and mask)")
 ap.add_argument("--prompt", default="eagle", choices=sorted(PROMPTS), help="tile prompt preset")
 ap.add_argument("--save-tiles", help="also save the tile pass alone (before any paste)")
 ap.add_argument("--tiles", help="reuse a saved tile pass instead of running it")
@@ -109,15 +116,23 @@ else:
 
 if a.travellers:   # re-paste the travellers from their 21x repaint, now at 2x: 10.7x sharper than the panel had them
     zoom_p, bdir = a.travellers
-    x0, y0, x1, y1 = (v * 2 for v in TRAV_BOX); bw, bh = x1 - x0, y1 - y0
+    tv = TRAV[a.trav]; x0, y0, x1, y1 = (v * 2 for v in tv["box"]); bw, bh = x1 - x0, y1 - y0
     zoom = Image.open(zoom_p).convert("RGB").resize((bw, bh), Image.LANCZOS)
-    mats = np.array(Image.open(os.path.join(bdir, "travellers-mats.png")))
+    if tv.get("haze"):   # as in the panel: a little fog over them
+        fog = np.asarray(res.crop((x0, y0, x1, y1)), np.float32).reshape(-1, 3).mean(0)
+        zoom = Image.fromarray((np.asarray(zoom, np.float32) * (1 - tv["haze"]) + fog * tv["haze"]).clip(0, 255).astype(np.uint8))
+    mats = np.array(Image.open(os.path.join(bdir, tv["view"] + "-mats.png")))
     sel = lambda ks: Image.fromarray((np.isin(mats, [NAMES.index(k) for k in ks]) * 255).astype(np.uint8))
     # only the solid objects come from the zoom: its ground no longer matches the new road
-    solid = sel([k for k in TRAV_MATS if k != "shadow"]).filter(ImageFilter.MaxFilter(TRAV_GROW)).filter(ImageFilter.GaussianBlur(3))
+    solid = sel([k for k in TRAV_MATS if k != "shadow"]).filter(ImageFilter.MaxFilter(tv["grow"])).filter(ImageFilter.GaussianBlur(3))
     # their cast shadows darken the new road instead
     shadow = sel(["shadow"]).filter(ImageFilter.GaussianBlur(4)).resize((bw, bh), Image.LANCZOS)
-    reg = np.asarray(res.crop((x0, y0, x1, y1)), float) * (1 - 0.45 * np.asarray(shadow, float)[..., None] / 255)
+    sh = np.asarray(shadow, float) / 255
+    if tv["fade"]:   # shadows that run out of the box fade before its edge
+        from PIL import ImageDraw
+        f = Image.new("L", (bw, bh), 0); d = bw // 8; ImageDraw.Draw(f).rectangle([d, d, bw - d, bh - d], fill=255)
+        sh = sh * np.asarray(f.filter(ImageFilter.GaussianBlur(d // 2)), float) / 255
+    reg = np.asarray(res.crop((x0, y0, x1, y1)), float) * (1 - tv["shadow"] * sh[..., None])
     res.paste(Image.fromarray(reg.clip(0, 255).astype(np.uint8)), (x0, y0))
     res.paste(zoom, (x0, y0), solid.resize((bw, bh), Image.LANCZOS))
     print("travellers re-pasted", flush=True)
@@ -125,6 +140,6 @@ if a.travellers:   # re-paste the travellers from their 21x repaint, now at 2x: 
 res.save(a.out)
 json.dump(dict(panel=os.path.basename(a.panel), scale=2, tile=TILE, overlap=OVERLAP, seed=a.seed, denoise=a.denoise,
                tile_cn=a.cn, tile_cn_end=a.cn_end, ckpt=CKPT, loras={"ink": 0.7, "grim": 0.3}, positive=STYLE + ", " + PROMPTS[a.prompt], negative=NEG + ", " + NEG_X,
-               travellers=a.travellers),
+               travellers=a.travellers, trav=a.trav if a.travellers else None),
           open(os.path.splitext(a.out)[0] + "-settings.json", "w"), indent=1)
 print("saved", a.out, "%dx%d" % (W, H))

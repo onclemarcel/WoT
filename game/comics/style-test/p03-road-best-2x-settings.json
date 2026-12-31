@@ -1,5 +1,5 @@
 {
- "panel": "p01b-eagle-best.png",
+ "panel": "p03-road-s1-road-travellers-s2.png",
  "scale": 2,
  "tile": 1024,
  "overlap": 192,
@@ -12,10 +12,11 @@
   "ink": 0.7,
   "grim": 0.3
  },
- "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, top-down aerial view from directly above, a dense forest canopy of leafless grey treetops seen from above, a farm clearing with bare brown fields and small thatched buildings, a dirt road, late winter, pale morning light, fine ink linework",
+ "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, a long dirt road through a tangled winter forest seen from a few metres up, leafless grey-brown trees with fine bare branches, dark clumps of pines and firs, a few pale grey dead trees, brown forest floor of dead leaves and stones, fog ahead, cold dull light, fine ink linework",
  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, people, animals, horse, sheep, giant, snow, blurry, smooth, plastic",
  "travellers": [
-  "style-test/eagle-region/eagle-travellers-s2.png",
-  "locations/al-thor-farm/blockout"
- ]
+  "C:/Users/march/AppData/Local/Temp/claude/s/728361687074/scratchpad/rtE/road-travellers-s2.png",
+  "../locations/al-thor-farm/blockout"
+ ],
+ "trav": "road"
 }

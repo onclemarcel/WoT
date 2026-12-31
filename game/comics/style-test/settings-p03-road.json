@@ -1,0 +1,35 @@
+[
+ {
+  "file": "p03-road-s1.png",
+  "shot": "road",
+  "seed": 1,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.4
+  },
+  "depth": "road-depth.png",
+  "depth_cn": [
+   0.5,
+   0.6
+  ],
+  "edges": "road-edges.png",
+  "edges_cn": [
+   0.35,
+   0.5
+  ],
+  "init": "road-paint.png",
+  "denoise": 0.85,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.3,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, high view looking down a long empty rock-strewn dirt road through a tangled winter forest close on both sides, (leafless grey-brown trees with fine bare branches:1.2), (dark clumps of pines and firs:1.2), a few pale grey dead trees, (dark brown forest floor of dead leaves and bare earth:1.2), brown brambles over stone outcrops, small patches of old snow under the pines, the road fading into thick grey fog among the trees ahead, a pale weak sun hidden in the fog, cold crisp dark light, silence, lonely, early spring that feels like winter",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, people, figures, horse, rider, cart, animals, birds, buildings, fence, green leaves, autumn colours, summer, snowfield, deep snow, snow-covered road, snowy ground, white ground, snow-covered forest floor, river, sunset, rock spires, standing stones, pillars, birch trees, burnt forest, trees in rows, one kind of tree only, mountains, hills, ridges, valley, moon, full moon, pale ground, walkers"
+ }
+]
