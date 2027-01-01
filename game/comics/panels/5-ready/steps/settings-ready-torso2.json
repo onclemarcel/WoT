@@ -1,0 +1,158 @@
+[
+ {
+  "region": "ready-torso2",
+  "seed": 1,
+  "base": "h4a.png",
+  "view": "readyhands2",
+  "box": [
+   392,
+   840,
+   552,
+   1010
+  ],
+  "size": [
+   960,
+   1024
+  ],
+  "denoise": 0.6,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "ellipses": [
+   [
+    450,
+    920,
+    34,
+    58
+   ]
+  ],
+  "ellipse_col": [
+   70,
+   50,
+   36
+  ],
+  "ellipse_alpha": 0.55,
+  "pos": "close-up texture of heavy dark brown woollen cloth in shadow, soft vertical folds, ink and watercolour wash",
+  "neg": "(woman, girl, person, face, head, portrait, hair, eyes:1.4), hand, fingers, skin, arrow, string, light patch, stain",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up texture of heavy dark brown woollen cloth in shadow, soft vertical folds, ink and watercolour wash",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (woman, girl, person, face, head, portrait, hair, eyes:1.4), hand, fingers, skin, arrow, string, light patch, stain"
+ },
+ {
+  "region": "ready-torso2",
+  "seed": 2,
+  "base": "h4a.png",
+  "view": "readyhands2",
+  "box": [
+   392,
+   840,
+   552,
+   1010
+  ],
+  "size": [
+   960,
+   1024
+  ],
+  "denoise": 0.6,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "ellipses": [
+   [
+    450,
+    920,
+    34,
+    58
+   ]
+  ],
+  "ellipse_col": [
+   70,
+   50,
+   36
+  ],
+  "ellipse_alpha": 0.55,
+  "pos": "close-up texture of heavy dark brown woollen cloth in shadow, soft vertical folds, ink and watercolour wash",
+  "neg": "(woman, girl, person, face, head, portrait, hair, eyes:1.4), hand, fingers, skin, arrow, string, light patch, stain",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up texture of heavy dark brown woollen cloth in shadow, soft vertical folds, ink and watercolour wash",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (woman, girl, person, face, head, portrait, hair, eyes:1.4), hand, fingers, skin, arrow, string, light patch, stain"
+ },
+ {
+  "region": "ready-torso2",
+  "seed": 3,
+  "base": "h4a.png",
+  "view": "readyhands2",
+  "box": [
+   392,
+   840,
+   552,
+   1010
+  ],
+  "size": [
+   960,
+   1024
+  ],
+  "denoise": 0.6,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "ellipses": [
+   [
+    450,
+    920,
+    34,
+    58
+   ]
+  ],
+  "ellipse_col": [
+   70,
+   50,
+   36
+  ],
+  "ellipse_alpha": 0.55,
+  "pos": "close-up texture of heavy dark brown woollen cloth in shadow, soft vertical folds, ink and watercolour wash",
+  "neg": "(woman, girl, person, face, head, portrait, hair, eyes:1.4), hand, fingers, skin, arrow, string, light patch, stain",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up texture of heavy dark brown woollen cloth in shadow, soft vertical folds, ink and watercolour wash",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (woman, girl, person, face, head, portrait, hair, eyes:1.4), hand, fingers, skin, arrow, string, light patch, stain"
+ }
+]

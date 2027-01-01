@@ -1,0 +1,209 @@
+[
+ {
+  "region": "ready-splash",
+  "seed": 1,
+  "base": "t1.png",
+  "view": "ready",
+  "box": [
+   0,
+   380,
+   240,
+   760
+  ],
+  "size": [
+   768,
+   1216
+  ],
+  "denoise": 0.6,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ellipses": [
+   [
+    50,
+    510,
+    42,
+    60
+   ],
+   [
+    30,
+    600,
+    25,
+    55
+   ],
+   [
+    18,
+    620,
+    9,
+    9
+   ],
+   [
+    20,
+    662,
+    7,
+    7
+   ]
+  ],
+  "ellipse_col": [
+   214,
+   202,
+   182
+  ],
+  "ellipse_alpha": 0.6,
+  "pos": "the rounded shoulder of a heavy earth-brown wool cloak with a clean soft edge, the cloak hanging down behind, pale grey misty sky and faint bare grey branches beside it, cold grey light",
+  "neg": "ink splash, splatter, blot, drips, stains, fur, feathers, face, person, hand, birds",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "cloak"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, the rounded shoulder of a heavy earth-brown wool cloak with a clean soft edge, the cloak hanging down behind, pale grey misty sky and faint bare grey branches beside it, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, ink splash, splatter, blot, drips, stains, fur, feathers, face, person, hand, birds"
+ },
+ {
+  "region": "ready-splash",
+  "seed": 2,
+  "base": "t1.png",
+  "view": "ready",
+  "box": [
+   0,
+   380,
+   240,
+   760
+  ],
+  "size": [
+   768,
+   1216
+  ],
+  "denoise": 0.6,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ellipses": [
+   [
+    50,
+    510,
+    42,
+    60
+   ],
+   [
+    30,
+    600,
+    25,
+    55
+   ],
+   [
+    18,
+    620,
+    9,
+    9
+   ],
+   [
+    20,
+    662,
+    7,
+    7
+   ]
+  ],
+  "ellipse_col": [
+   214,
+   202,
+   182
+  ],
+  "ellipse_alpha": 0.6,
+  "pos": "the rounded shoulder of a heavy earth-brown wool cloak with a clean soft edge, the cloak hanging down behind, pale grey misty sky and faint bare grey branches beside it, cold grey light",
+  "neg": "ink splash, splatter, blot, drips, stains, fur, feathers, face, person, hand, birds",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "cloak"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, the rounded shoulder of a heavy earth-brown wool cloak with a clean soft edge, the cloak hanging down behind, pale grey misty sky and faint bare grey branches beside it, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, ink splash, splatter, blot, drips, stains, fur, feathers, face, person, hand, birds"
+ },
+ {
+  "region": "ready-splash",
+  "seed": 3,
+  "base": "t1.png",
+  "view": "ready",
+  "box": [
+   0,
+   380,
+   240,
+   760
+  ],
+  "size": [
+   768,
+   1216
+  ],
+  "denoise": 0.6,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ellipses": [
+   [
+    50,
+    510,
+    42,
+    60
+   ],
+   [
+    30,
+    600,
+    25,
+    55
+   ],
+   [
+    18,
+    620,
+    9,
+    9
+   ],
+   [
+    20,
+    662,
+    7,
+    7
+   ]
+  ],
+  "ellipse_col": [
+   214,
+   202,
+   182
+  ],
+  "ellipse_alpha": 0.6,
+  "pos": "the rounded shoulder of a heavy earth-brown wool cloak with a clean soft edge, the cloak hanging down behind, pale grey misty sky and faint bare grey branches beside it, cold grey light",
+  "neg": "ink splash, splatter, blot, drips, stains, fur, feathers, face, person, hand, birds",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "cloak"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, the rounded shoulder of a heavy earth-brown wool cloak with a clean soft edge, the cloak hanging down behind, pale grey misty sky and faint bare grey branches beside it, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, ink splash, splatter, blot, drips, stains, fur, feathers, face, person, hand, birds"
+ }
+]

@@ -2,6 +2,8 @@
 A shot without depth/edges is rendered from its prompt alone (blockout_dir is then ignored: pass "-").
 Usage: python render_blockout.py <shot> <blockout_dir> <out_dir> [seed ...]   (shots are listed in SHOTS)"""
 import json, sys, os, time, uuid, urllib.request, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import cards
 
 HOST = "http://127.0.0.1:8188"
 CKPT = "Cheyenne_2.2_VAE_Baked.fp16.safetensors"
@@ -71,6 +73,40 @@ SHOTS = {
         "shield, crossbow, sword, pitchfork, lamp post, lantern, street lamp, barrel in the foreground, large wheel, sleek horse, glossy coat, white horse, black horse, extra legs, green leaves, "
         "autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, "
         "trees in rows, birch trees")),
+ # panel 5 (redone Dec 31, the user's notes): medium close-up of Rand, uneasy. Ch. 1: he feels watched, touches the
+ # nock without thinking, the arrow ready to draw in one smooth movement; he sees nothing yet. The bow in his right hand
+ # as in panel 4, the left hand on the string at the nock, not drawing; head turned toward the trees on his side.
+ # Wary, not frightened: fear is kept for panels 7a and 10. Block-out tools/scenes/rand_ready.py, camera d
+ "ready": dict(prefix="p05-ready", w=832, h=1216, grim=0.4, depth="ready-depth.png", edges="ready-edges.png",
+   depth_cn=(0.55, 0.6), edges_cn=(0.35, 0.5), init="ready-paint.png", denoise=0.8,
+   # (his face reference at 0.35 pulled its sheet's orange and bright blue into the whole panel: the face comes later)
+   pos=("medium close-up of a young man from the waist up, three-quarter view, (his head turned to the side, looking warily "
+        "off to the left past the viewer toward the silent trees, uneasy, brows drawn together, lips pressed, tense:1.3), ("
+        + cards.block("rand", "Identity") + ":1.1), (a plain ordinary farm boy's face, wind-reddened:1.1), " + cards.block("rand", "Clothes, Ch. 1–4") + ", (a long earth-brown wool cloak hanging from his shoulders:1.1), (holding a plain "
+        "curved wooden longbow with a thin taut string low across his body in his right hand, the fingers of his left hand resting on the bowstring at the "
+        "nock of a single arrow, ready but not drawing, the arrow pointing down at the ground:1.2), behind him leafless "
+        "grey-brown trees and a dark pine out of focus against a pale grey sky, cold crisp dark light, silent"),
+   neg=("text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, "
+        "drawing the bow, bow drawn, aiming, crossbow, compound bow, several arrows, two bows, extra fingers, missing fingers, "
+        "deformed hands, extra arms, smiling, open mouth, screaming, wide eyes, looking at the viewer, hood up, helmet, "
+        "bamboo, segmented staff, walking stick, long neck, crowd, second person, pretty, feminine, delicate, androgynous, model, makeup, lipstick, red lips, fur, fur collar, pelt, "
+        "green leaves, autumn colours, summer, snow, " + cards.avoid("rand"))),
+ # REPLACED by "ready" (the user: wrong hand, odd angle; block-out script in archive/). Kept for the log.
+ # panel 5: close-up, low angle, Rand's hand on the arrow's nock (Ch. 1: he touches the nock without thinking; the hairs
+ # on his arms stir). He wears a coat, so the hairs show on the bare wrist and the back of the hand below the cuff.
+ # Prompt only gave portraits of an archer (and wood grain for a sky): block-out tools/scenes/hand_closeup.py, its
+ # colour guide with the Westwood's branches out of focus behind. Sleeve and bow as in panel 4 and his card
+ "hand": dict(prefix="p05-hand", w=832, h=1216, grim=0.4, depth="hand-depth.png", edges="hand-edges.png",
+   depth_cn=(0.6, 0.7), edges_cn=(0.45, 0.6), init="hand-paint.png", denoise=0.8,
+   pos=("extreme close-up of hands only, low angle, (a young man's right hand, its fingers hooked lightly on the "
+        "bowstring around the nock of a single arrow that points away to the right, not drawing:1.3), (fine hairs standing up on the back of his hand and his "
+        "bare wrist, gooseflesh:1.2), fair skin, the cuff of an earth-brown wool coat sleeve, a thin linen bowstring, a plain wooden longbow "
+        "curving overhead, the arrow with grey goose-feather fletching, behind them leafless grey-brown branches and a "
+        "dark pine against a pale grey sky, out of focus, cold crisp dark light, tense, silent"),
+   neg=("text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, "
+        "face, head, portrait, person, extra fingers, missing fingers, fused fingers, deformed hand, three hands, glove, "
+        "ring, bracelet, jewelry, tattoo, crossbow, gun, compound bow, several arrows, bundle of arrows, vertical arrow, arrow held upright, arrowhead at the top, thick bowstring, modern, wood grain, wooden panel, planks, birds, glow, "
+        "green leaves, autumn colours, summer, snow, red clothing")),
  "eagle": dict(prefix="p01b-eagle", w=1344, h=768, depth="eagle-depth.png", edges="eagle-edges.png",
    depth_cn=(0.6, 0.6), edges_cn=(0.45, 0.55),
    pos=("aerial view from high above, bird's eye view, (a vast dense forest of countless leafless grey treetops covering the land:1.3), "

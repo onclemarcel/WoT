@@ -4,7 +4,7 @@ Optionally re-paste small objects from their zoomed repaint (sharper than any up
 
 Usage (ComfyUI venv python, -I):
   python upscale_tiles.py <panel.png> <out.png> [--seed N] [--denoise D] [--cn S] [--cn-end E]
-         [--prompt eagle|panorama|road] [--travellers <zoom.png> <blockout_dir> --trav eagle|road] [--save-tiles <tiles.png> | --tiles <tiles.png>]
+         [--prompt eagle|panorama|road] [--travellers <zoom.png> <blockout_dir> --trav <preset>] ... (repeatable) [--save-tiles <tiles.png> | --tiles <tiles.png>]
   Eagle panel (Dec 30): --denoise 0.6 --cn 0.6 --cn-end 0.8. Lower denoise adds nothing; a weaker or shorter
   tile guide redraws the bird's-eye view as a side-on landscape.
 """
@@ -29,17 +29,50 @@ PROMPTS = {
           "fine bare branches, dark clumps of pines and firs, a few pale grey dead trees, brown forest floor of dead "
           "leaves and stones, fog ahead, cold dull light, fine ink linework"),   # locations/westwood/look.md
  # panel 4: people at medium size, so the tile negatives must not ban people or horses (NEGS)
+ # the replaced panel 5 (hand close-up): no person words, or the sky tiles grow a ghost face (pass 80)
+ "hand": ("ink and watercolour detail, fair skin with fine hairs, a thin linen bowstring, an arrow shaft, earth-brown wool "
+          "cloth, plain wood, pale grey winter sky, leafless branches out of focus, cold dull light, fine ink linework"),
+ # panel 5 redone (Rand from the waist up): materials only, as for "hand"; the face is held by the tile ControlNet
+ "ready": ("ink and watercolour detail, fair skin, auburn hair, earth-brown wool cloak and hood, laced brown wool "
+           "tunic (brown as in panel 4, the user's note), a plain wooden longbow, an arrow with grey fletching, a thin bowstring, leafless grey-brown trees, pale grey sky, cold dull light, "
+           "fine ink linework"),
  "front": ("two men in medieval wool cloaks walking toward the viewer beside a shaggy brown cart mare on a forest dirt road, "
            "leafless grey-brown trees, dark pines, fog down the road, cold dull light, fine ink linework, detailed faces"),
 }
 NEG_X = "people, animals, horse, sheep, giant, snow, blurry, smooth, plastic"
-NEGS = {"front": NEG.replace("horse, horses, cattle, animals, people, ", "") + ", extra people, giant, snow, blurry, smooth, plastic, deformed face"}
+NEGS = {"hand": NEG.replace("people, ", "") + ", face, head, eyes, portrait, person, extra fingers, deformed hand, several arrows, giant, blurry, smooth, plastic",
+        "ready": NEG.replace("people, ", "") + ", extra faces, extra fingers, deformed hand, giant, blurry, smooth, plastic",
+        "front": NEG.replace("horse, horses, cattle, animals, people, ", "") + ", extra people, giant, snow, blurry, smooth, plastic, deformed face"}
 # the travellers' zoomed repaint: its panel box, the block-out view of its mask, the shadow strength and whether the
 # shadows fade before the box edge (as repaint_blockout_region.py, regions eagle-travellers and road-travellers)
 TRAV = {"eagle": dict(box=(764, 495, 812, 525), view="travellers", grow=11, shadow=0.45, fade=False),
         "road": dict(box=(588, 460, 728, 572), view="roadtrav", grow=9, shadow=0.35, fade=True, haze=0.22),
         # panel 4's rider (region front-rider): a whole-panel view, so its mats are cropped to the box; no shadows
-        "front-rider": dict(box=(274, 540, 374, 640), view="front", crop=True, mats=["rider"], grow=5, shadow=0.0, fade=False, haze=0.45)}
+        "front-rider": dict(box=(274, 540, 374, 640), view="front", crop=True, mats=["rider"], grow=5, shadow=0.0, fade=False, haze=0.45),
+        # panel 5's face (region ready-face, its raw zoom): the tile pass made it a woman's; same mask as the region
+        # (grow 41, blur 8, faded before the box edge) and the same halo filter
+        "ready-face": dict(box=(200, 110, 520, 450), view="ready", crop=True, mats=["skin", "hair_rand"], grow=41, blur=8,
+                           edge_fade=16, shadow=0.0, fade=False, halo=(170, 0.16)),
+        # the same for region ready-face-up (the user's notes: looking up into the trees, wary)
+        "ready-face-up": dict(box=(200, 110, 520, 450), view="readyup", crop=True, mats=["skin", "hair_rand"], grow=41, blur=8,
+                              edge_fade=16, shadow=0.0, fade=False, halo=(165, 0.16, 0.32)),
+        # panel 5's hands (region ready-hands, its raw zoom): the tile pass drew the string across the back of the hand
+        "ready-hands": dict(box=(380, 820, 740, 1216), view="readyhands", crop=True, mats=["skin"], grow=9, blur=14,
+                            ellipses=[(490, 940, 78, 80), (560, 1030, 45, 50), (590, 1140, 68, 75), (662, 1078, 30, 18), (662, 1188, 34, 34)],
+                            shadow=0.0, fade=False),
+        # panel 5 after the user's notes on the second version: the eyes raised and frowning (region ready-eyes-blend),
+        # each hand from its own high zoom (ready-fist2, ready-lhand2) and the torso where the old hand was (ready-torso2)
+        "ready-eyes": dict(box=(320, 200, 480, 340), view="readyeyes", crop=True, mats=["skin"], grow=9, blur=8,
+                           ellipses=[(388, 277, 22, 13), (433, 293, 15, 11), (392, 262, 34, 11)], shadow=0.0, fade=False),
+        "ready-fist2": dict(box=(520, 1060, 680, 1216), view="readyhands2", crop=True, mats=["skin"], grow=9, blur=14,
+                            ellipses=[(590, 1150, 64, 72)], shadow=0.0, fade=False),
+        "ready-lhand2": dict(box=(440, 850, 640, 1060), view="readyhands2", crop=True, mats=["skin"], grow=9, blur=14,
+                             ellipses=[(533, 952, 72, 74)], shadow=0.0, fade=False),
+        # the left hand again, from the posed MPFB hand (region ready-lhand3)
+        "ready-lhand3": dict(box=(440, 840, 680, 1080), view="readyhands3", crop=True, mats=["skin"], grow=9, blur=8,
+                             mask_img="readyhands3-mask.png", shadow=0.0, fade=False),
+        "ready-torso2": dict(box=(392, 840, 552, 1010), view="readyhands2", crop=True, mats=["skin"], grow=9, blur=14,
+                             ellipses=[(450, 920, 34, 58)], shadow=0.0, fade=False)}
 TRAV_MATS = ["bela", "bela_dark", "cart", "barrel", "rand", "tam", "wood", "iron", "skin", "hair_rand", "hair_tam", "shadow"]
 
 
@@ -95,8 +128,9 @@ ap.add_argument("panel"); ap.add_argument("out")
 ap.add_argument("--seed", type=int, default=1); ap.add_argument("--denoise", type=float, default=0.6)
 ap.add_argument("--cn", type=float, default=0.6, help="tile ControlNet strength")
 ap.add_argument("--cn-end", type=float, default=0.8, help="tile ControlNet end percent")
-ap.add_argument("--travellers", nargs=2, metavar=("ZOOM_PNG", "BLOCKOUT_DIR"))
-ap.add_argument("--trav", default="eagle", choices=sorted(TRAV), help="which travellers' repaint (box and mask)")
+ap.add_argument("--travellers", nargs=2, action="append", metavar=("ZOOM_PNG", "BLOCKOUT_DIR"),
+                help="a zoomed repaint to re-paste (repeatable, one --trav each, in the same order)")
+ap.add_argument("--trav", action="append", choices=sorted(TRAV), help="which repaint (box and mask); default eagle")
 ap.add_argument("--prompt", default="eagle", choices=sorted(PROMPTS), help="tile prompt preset")
 ap.add_argument("--save-tiles", help="also save the tile pass alone (before any paste)")
 ap.add_argument("--tiles", help="reuse a saved tile pass instead of running it")
@@ -120,9 +154,8 @@ else:
     res = Image.fromarray((acc / wsum).clip(0, 255).astype(np.uint8))
     if a.save_tiles: res.save(a.save_tiles)
 
-if a.travellers:   # re-paste the travellers from their 21x repaint, now at 2x: 10.7x sharper than the panel had them
-    zoom_p, bdir = a.travellers
-    tv = TRAV[a.trav]; x0, y0, x1, y1 = (v * 2 for v in tv["box"]); bw, bh = x1 - x0, y1 - y0
+for (zoom_p, bdir), trav in zip(a.travellers or [], a.trav or ["eagle"] * len(a.travellers or [])):   # re-paste each zoomed repaint (travellers, a face, hands), e.g. the travellers from their 21x repaint, now at 2x: 10.7x sharper than the panel had them
+    tv = TRAV[trav]; x0, y0, x1, y1 = (v * 2 for v in tv["box"]); bw, bh = x1 - x0, y1 - y0
     zoom = Image.open(zoom_p).convert("RGB").resize((bw, bh), Image.LANCZOS)
     if tv.get("haze"):   # as in the panel: a little fog over them
         fog = np.asarray(res.crop((x0, y0, x1, y1)), np.float32).reshape(-1, 3).mean(0)
@@ -131,7 +164,19 @@ if a.travellers:   # re-paste the travellers from their 21x repaint, now at 2x: 
     if tv.get("crop"): mats = mats[tv["box"][1]:tv["box"][3], tv["box"][0]:tv["box"][2]]   # whole-panel view
     sel = lambda ks: Image.fromarray((np.isin(mats, [NAMES.index(k) for k in ks]) * 255).astype(np.uint8))
     # only the solid objects come from the zoom: its ground no longer matches the new road
-    solid = sel([k for k in tv.get("mats", TRAV_MATS) if k != "shadow"]).filter(ImageFilter.MaxFilter(tv["grow"])).filter(ImageFilter.GaussianBlur(3))
+    solid = sel([k for k in tv.get("mats", TRAV_MATS) if k != "shadow"]).filter(ImageFilter.MaxFilter(tv["grow"])).filter(ImageFilter.GaussianBlur(tv.get("blur", 3)))
+    if tv.get("ellipses"):   # masks placed by hand on the painting (the region's own ellipses), in panel px
+        from PIL import ImageDraw
+        el = Image.new("L", src.size, 0); de_ = ImageDraw.Draw(el)
+        for cx, cy, rx, ry in tv["ellipses"]: de_.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=255)
+        solid = el.filter(ImageFilter.MaxFilter(tv["grow"])).filter(ImageFilter.GaussianBlur(tv.get("blur", 3))).crop(tv["box"])
+    if tv.get("mask_img"):   # the region's own mask, made beforehand at panel scale (paint_mats_guide.py), in the block-out folder
+        solid = Image.open(os.path.join(bdir, tv["mask_img"])).convert("L").filter(ImageFilter.GaussianBlur(tv.get("blur", 3))).crop(tv["box"])
+    if tv.get("edge_fade"):   # a mask that runs out of the box (a neck) fades before its edge, as in the region repaint
+        from PIL import ImageDraw, ImageChops
+        e_ = tv["edge_fade"]; f_ = Image.new("L", solid.size, 0)
+        ImageDraw.Draw(f_).rectangle([e_, e_, solid.size[0] - e_, solid.size[1] - e_], fill=255)
+        solid = ImageChops.multiply(solid, f_.filter(ImageFilter.GaussianBlur(6)))
     # their cast shadows darken the new road instead
     shadow = sel(["shadow"]).filter(ImageFilter.GaussianBlur(4)).resize((bw, bh), Image.LANCZOS)
     sh = np.asarray(shadow, float) / 255
@@ -141,12 +186,18 @@ if a.travellers:   # re-paste the travellers from their 21x repaint, now at 2x: 
         sh = sh * np.asarray(f.filter(ImageFilter.GaussianBlur(d // 2)), float) / 255
     reg = np.asarray(res.crop((x0, y0, x1, y1)), float) * (1 - tv["shadow"] * sh[..., None])
     res.paste(Image.fromarray(reg.clip(0, 255).astype(np.uint8)), (x0, y0))
+    if tv.get("halo"):   # keep the 2x where the zoom is pale paper over pale sky (as repaint_blockout_region.py)
+        lmin, smax = tv["halo"][:2]; psmax = tv["halo"][2] if len(tv["halo"]) > 2 else smax; za, ra = np.asarray(zoom, np.float32), np.asarray(res.crop((x0, y0, x1, y1)), np.float32)
+        sat = lambda v: (v.max(-1) - v.min(-1)) / np.maximum(v.max(-1), 1)
+        hm = ((za.mean(-1) > lmin) & (sat(za) < psmax) & (za.mean(-1) > ra.mean(-1) + 4) & (ra.mean(-1) > lmin) & (sat(ra) < smax))
+        hm = np.asarray(Image.fromarray((hm * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(4)), np.float32)[..., None] / 255
+        zoom = Image.fromarray((za * (1 - hm) + ra * hm).clip(0, 255).astype(np.uint8))
     res.paste(zoom, (x0, y0), solid.resize((bw, bh), Image.LANCZOS))
     print("travellers re-pasted", flush=True)
 
 res.save(a.out)
 json.dump(dict(panel=os.path.basename(a.panel), scale=2, tile=TILE, overlap=OVERLAP, seed=a.seed, denoise=a.denoise,
                tile_cn=a.cn, tile_cn_end=a.cn_end, ckpt=CKPT, loras={"ink": 0.7, "grim": 0.3}, positive=STYLE + ", " + PROMPTS[a.prompt], negative=NEGS.get(PRESET, NEG + ", " + NEG_X),
-               travellers=a.travellers, trav=a.trav if a.travellers else None),
+               travellers=a.travellers, trav=(a.trav or ["eagle"]) if a.travellers else None),
           open(os.path.splitext(a.out)[0] + "-settings.json", "w"), indent=1)
 print("saved", a.out, "%dx%d" % (W, H))

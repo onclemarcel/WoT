@@ -1,0 +1,302 @@
+[
+ {
+  "region": "ready-lhand3",
+  "seed": 1,
+  "base": "p05-ready-best.png",
+  "view": "readyhands3z",
+  "zoom": true,
+  "box": [
+   440,
+   840,
+   680,
+   1080
+  ],
+  "size": [
+   1024,
+   1024
+  ],
+  "denoise": 0.6,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.5,
+   0.7
+  ],
+  "edges_cn": [
+   0.35,
+   0.6
+  ],
+  "pose_cn": [
+   0.7,
+   0.7
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "guide_img": "readyhands3-guide.png",
+  "mask_img": "readyhands3-mask.png",
+  "pos": "close-up of a young man's left hand seen from the back, (the knuckles and finger joints clearly drawn:1.3), (three fingers hooked round a thin dark bowstring at the nock of an arrow, the index finger above the arrow and two fingers below, the fingertips curled behind the string, the little finger curled in, the thumb tucked along the index finger:1.35), a brown wool sleeve at the wrist, the dark wooden bow behind, ink and watercolour",
+  "neg": "pinching, holding the arrow between finger and thumb, palm, several arrows, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face",
+  "_pose_name": "ready-lhand3-pose.png",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin",
+   "string",
+   "shaft",
+   "fletch",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a young man's left hand seen from the back, (the knuckles and finger joints clearly drawn:1.3), (three fingers hooked round a thin dark bowstring at the nock of an arrow, the index finger above the arrow and two fingers below, the fingertips curled behind the string, the little finger curled in, the thumb tucked along the index finger:1.35), a brown wool sleeve at the wrist, the dark wooden bow behind, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, pinching, holding the arrow between finger and thumb, palm, several arrows, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face"
+ },
+ {
+  "region": "ready-lhand3",
+  "seed": 2,
+  "base": "p05-ready-best.png",
+  "view": "readyhands3z",
+  "zoom": true,
+  "box": [
+   440,
+   840,
+   680,
+   1080
+  ],
+  "size": [
+   1024,
+   1024
+  ],
+  "denoise": 0.6,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.5,
+   0.7
+  ],
+  "edges_cn": [
+   0.35,
+   0.6
+  ],
+  "pose_cn": [
+   0.7,
+   0.7
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "guide_img": "readyhands3-guide.png",
+  "mask_img": "readyhands3-mask.png",
+  "pos": "close-up of a young man's left hand seen from the back, (the knuckles and finger joints clearly drawn:1.3), (three fingers hooked round a thin dark bowstring at the nock of an arrow, the index finger above the arrow and two fingers below, the fingertips curled behind the string, the little finger curled in, the thumb tucked along the index finger:1.35), a brown wool sleeve at the wrist, the dark wooden bow behind, ink and watercolour",
+  "neg": "pinching, holding the arrow between finger and thumb, palm, several arrows, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face",
+  "_pose_name": "ready-lhand3-pose.png",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin",
+   "string",
+   "shaft",
+   "fletch",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a young man's left hand seen from the back, (the knuckles and finger joints clearly drawn:1.3), (three fingers hooked round a thin dark bowstring at the nock of an arrow, the index finger above the arrow and two fingers below, the fingertips curled behind the string, the little finger curled in, the thumb tucked along the index finger:1.35), a brown wool sleeve at the wrist, the dark wooden bow behind, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, pinching, holding the arrow between finger and thumb, palm, several arrows, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face"
+ },
+ {
+  "region": "ready-lhand3",
+  "seed": 3,
+  "base": "p05-ready-best.png",
+  "view": "readyhands3z",
+  "zoom": true,
+  "box": [
+   440,
+   840,
+   680,
+   1080
+  ],
+  "size": [
+   1024,
+   1024
+  ],
+  "denoise": 0.6,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.5,
+   0.7
+  ],
+  "edges_cn": [
+   0.35,
+   0.6
+  ],
+  "pose_cn": [
+   0.7,
+   0.7
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "guide_img": "readyhands3-guide.png",
+  "mask_img": "readyhands3-mask.png",
+  "pos": "close-up of a young man's left hand seen from the back, (the knuckles and finger joints clearly drawn:1.3), (three fingers hooked round a thin dark bowstring at the nock of an arrow, the index finger above the arrow and two fingers below, the fingertips curled behind the string, the little finger curled in, the thumb tucked along the index finger:1.35), a brown wool sleeve at the wrist, the dark wooden bow behind, ink and watercolour",
+  "neg": "pinching, holding the arrow between finger and thumb, palm, several arrows, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face",
+  "_pose_name": "ready-lhand3-pose.png",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin",
+   "string",
+   "shaft",
+   "fletch",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a young man's left hand seen from the back, (the knuckles and finger joints clearly drawn:1.3), (three fingers hooked round a thin dark bowstring at the nock of an arrow, the index finger above the arrow and two fingers below, the fingertips curled behind the string, the little finger curled in, the thumb tucked along the index finger:1.35), a brown wool sleeve at the wrist, the dark wooden bow behind, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, pinching, holding the arrow between finger and thumb, palm, several arrows, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face"
+ },
+ {
+  "region": "ready-lhand3",
+  "seed": 4,
+  "base": "p05-ready-best.png",
+  "view": "readyhands3z",
+  "zoom": true,
+  "box": [
+   440,
+   840,
+   680,
+   1080
+  ],
+  "size": [
+   1024,
+   1024
+  ],
+  "denoise": 0.6,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.5,
+   0.7
+  ],
+  "edges_cn": [
+   0.35,
+   0.6
+  ],
+  "pose_cn": [
+   0.7,
+   0.7
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "guide_img": "readyhands3-guide.png",
+  "mask_img": "readyhands3-mask.png",
+  "pos": "close-up of a young man's left hand seen from the back, (the knuckles and finger joints clearly drawn:1.3), (three fingers hooked round a thin dark bowstring at the nock of an arrow, the index finger above the arrow and two fingers below, the fingertips curled behind the string, the little finger curled in, the thumb tucked along the index finger:1.35), a brown wool sleeve at the wrist, the dark wooden bow behind, ink and watercolour",
+  "neg": "pinching, holding the arrow between finger and thumb, palm, several arrows, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face",
+  "_pose_name": "ready-lhand3-pose.png",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin",
+   "string",
+   "shaft",
+   "fletch",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a young man's left hand seen from the back, (the knuckles and finger joints clearly drawn:1.3), (three fingers hooked round a thin dark bowstring at the nock of an arrow, the index finger above the arrow and two fingers below, the fingertips curled behind the string, the little finger curled in, the thumb tucked along the index finger:1.35), a brown wool sleeve at the wrist, the dark wooden bow behind, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, pinching, holding the arrow between finger and thumb, palm, several arrows, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face"
+ },
+ {
+  "region": "ready-lhand3",
+  "seed": 5,
+  "base": "p05-ready-best.png",
+  "view": "readyhands3z",
+  "zoom": true,
+  "box": [
+   440,
+   840,
+   680,
+   1080
+  ],
+  "size": [
+   1024,
+   1024
+  ],
+  "denoise": 0.6,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.5,
+   0.7
+  ],
+  "edges_cn": [
+   0.35,
+   0.6
+  ],
+  "pose_cn": [
+   0.7,
+   0.7
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "guide_img": "readyhands3-guide.png",
+  "mask_img": "readyhands3-mask.png",
+  "pos": "close-up of a young man's left hand seen from the back, (the knuckles and finger joints clearly drawn:1.3), (three fingers hooked round a thin dark bowstring at the nock of an arrow, the index finger above the arrow and two fingers below, the fingertips curled behind the string, the little finger curled in, the thumb tucked along the index finger:1.35), a brown wool sleeve at the wrist, the dark wooden bow behind, ink and watercolour",
+  "neg": "pinching, holding the arrow between finger and thumb, palm, several arrows, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face",
+  "_pose_name": "ready-lhand3-pose.png",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin",
+   "string",
+   "shaft",
+   "fletch",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a young man's left hand seen from the back, (the knuckles and finger joints clearly drawn:1.3), (three fingers hooked round a thin dark bowstring at the nock of an arrow, the index finger above the arrow and two fingers below, the fingertips curled behind the string, the little finger curled in, the thumb tucked along the index finger:1.35), a brown wool sleeve at the wrist, the dark wooden bow behind, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, pinching, holding the arrow between finger and thumb, palm, several arrows, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face"
+ },
+ {
+  "region": "ready-lhand3",
+  "seed": 6,
+  "base": "p05-ready-best.png",
+  "view": "readyhands3z",
+  "zoom": true,
+  "box": [
+   440,
+   840,
+   680,
+   1080
+  ],
+  "size": [
+   1024,
+   1024
+  ],
+  "denoise": 0.6,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.5,
+   0.7
+  ],
+  "edges_cn": [
+   0.35,
+   0.6
+  ],
+  "pose_cn": [
+   0.7,
+   0.7
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "guide_img": "readyhands3-guide.png",
+  "mask_img": "readyhands3-mask.png",
+  "pos": "close-up of a young man's left hand seen from the back, (the knuckles and finger joints clearly drawn:1.3), (three fingers hooked round a thin dark bowstring at the nock of an arrow, the index finger above the arrow and two fingers below, the fingertips curled behind the string, the little finger curled in, the thumb tucked along the index finger:1.35), a brown wool sleeve at the wrist, the dark wooden bow behind, ink and watercolour",
+  "neg": "pinching, holding the arrow between finger and thumb, palm, several arrows, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face",
+  "_pose_name": "ready-lhand3-pose.png",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin",
+   "string",
+   "shaft",
+   "fletch",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a young man's left hand seen from the back, (the knuckles and finger joints clearly drawn:1.3), (three fingers hooked round a thin dark bowstring at the nock of an arrow, the index finger above the arrow and two fingers below, the fingertips curled behind the string, the little finger curled in, the thumb tucked along the index finger:1.35), a brown wool sleeve at the wrist, the dark wooden bow behind, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, pinching, holding the arrow between finger and thumb, palm, several arrows, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face"
+ }
+]

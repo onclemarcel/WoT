@@ -1,0 +1,320 @@
+[
+ {
+  "region": "ready-fist2",
+  "seed": 1,
+  "base": "h2.png",
+  "view": "readyhands2",
+  "box": [
+   520,
+   1060,
+   680,
+   1216
+  ],
+  "size": [
+   1024,
+   1000
+  ],
+  "denoise": 0.58,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.4,
+   0.6
+  ],
+  "edges_cn": [
+   0.45,
+   0.65
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "guide_img": "readyhands2-guide.png",
+  "ellipses": [
+   [
+    590,
+    1150,
+    64,
+    72
+   ]
+  ],
+  "ellipse_col": [
+   0,
+   0,
+   0
+  ],
+  "ellipse_alpha": 0.0,
+  "pos": "close-up of a young man's right hand closed in a fist round the dark wooden grip of a longbow, (four fingers wrapped round the grip, four knuckles in a row, the thumb over the first finger:1.4), (a single long straight wooden arrow lying across the top of the fist beside the bow:1.2), brown wool sleeve, ink and watercolour",
+  "neg": "three fingers, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, ring, several arrows, feathers, arrowhead, crossbow, face",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a young man's right hand closed in a fist round the dark wooden grip of a longbow, (four fingers wrapped round the grip, four knuckles in a row, the thumb over the first finger:1.4), (a single long straight wooden arrow lying across the top of the fist beside the bow:1.2), brown wool sleeve, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, three fingers, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, ring, several arrows, feathers, arrowhead, crossbow, face"
+ },
+ {
+  "region": "ready-fist2",
+  "seed": 2,
+  "base": "h2.png",
+  "view": "readyhands2",
+  "box": [
+   520,
+   1060,
+   680,
+   1216
+  ],
+  "size": [
+   1024,
+   1000
+  ],
+  "denoise": 0.58,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.4,
+   0.6
+  ],
+  "edges_cn": [
+   0.45,
+   0.65
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "guide_img": "readyhands2-guide.png",
+  "ellipses": [
+   [
+    590,
+    1150,
+    64,
+    72
+   ]
+  ],
+  "ellipse_col": [
+   0,
+   0,
+   0
+  ],
+  "ellipse_alpha": 0.0,
+  "pos": "close-up of a young man's right hand closed in a fist round the dark wooden grip of a longbow, (four fingers wrapped round the grip, four knuckles in a row, the thumb over the first finger:1.4), (a single long straight wooden arrow lying across the top of the fist beside the bow:1.2), brown wool sleeve, ink and watercolour",
+  "neg": "three fingers, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, ring, several arrows, feathers, arrowhead, crossbow, face",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a young man's right hand closed in a fist round the dark wooden grip of a longbow, (four fingers wrapped round the grip, four knuckles in a row, the thumb over the first finger:1.4), (a single long straight wooden arrow lying across the top of the fist beside the bow:1.2), brown wool sleeve, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, three fingers, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, ring, several arrows, feathers, arrowhead, crossbow, face"
+ },
+ {
+  "region": "ready-fist2",
+  "seed": 3,
+  "base": "h2.png",
+  "view": "readyhands2",
+  "box": [
+   520,
+   1060,
+   680,
+   1216
+  ],
+  "size": [
+   1024,
+   1000
+  ],
+  "denoise": 0.58,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.4,
+   0.6
+  ],
+  "edges_cn": [
+   0.45,
+   0.65
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "guide_img": "readyhands2-guide.png",
+  "ellipses": [
+   [
+    590,
+    1150,
+    64,
+    72
+   ]
+  ],
+  "ellipse_col": [
+   0,
+   0,
+   0
+  ],
+  "ellipse_alpha": 0.0,
+  "pos": "close-up of a young man's right hand closed in a fist round the dark wooden grip of a longbow, (four fingers wrapped round the grip, four knuckles in a row, the thumb over the first finger:1.4), (a single long straight wooden arrow lying across the top of the fist beside the bow:1.2), brown wool sleeve, ink and watercolour",
+  "neg": "three fingers, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, ring, several arrows, feathers, arrowhead, crossbow, face",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a young man's right hand closed in a fist round the dark wooden grip of a longbow, (four fingers wrapped round the grip, four knuckles in a row, the thumb over the first finger:1.4), (a single long straight wooden arrow lying across the top of the fist beside the bow:1.2), brown wool sleeve, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, three fingers, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, ring, several arrows, feathers, arrowhead, crossbow, face"
+ },
+ {
+  "region": "ready-fist2",
+  "seed": 4,
+  "base": "h2.png",
+  "view": "readyhands2",
+  "box": [
+   520,
+   1060,
+   680,
+   1216
+  ],
+  "size": [
+   1024,
+   1000
+  ],
+  "denoise": 0.58,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.4,
+   0.6
+  ],
+  "edges_cn": [
+   0.45,
+   0.65
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "guide_img": "readyhands2-guide.png",
+  "ellipses": [
+   [
+    590,
+    1150,
+    64,
+    72
+   ]
+  ],
+  "ellipse_col": [
+   0,
+   0,
+   0
+  ],
+  "ellipse_alpha": 0.0,
+  "pos": "close-up of a young man's right hand closed in a fist round the dark wooden grip of a longbow, (four fingers wrapped round the grip, four knuckles in a row, the thumb over the first finger:1.4), (a single long straight wooden arrow lying across the top of the fist beside the bow:1.2), brown wool sleeve, ink and watercolour",
+  "neg": "three fingers, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, ring, several arrows, feathers, arrowhead, crossbow, face",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a young man's right hand closed in a fist round the dark wooden grip of a longbow, (four fingers wrapped round the grip, four knuckles in a row, the thumb over the first finger:1.4), (a single long straight wooden arrow lying across the top of the fist beside the bow:1.2), brown wool sleeve, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, three fingers, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, ring, several arrows, feathers, arrowhead, crossbow, face"
+ },
+ {
+  "region": "ready-fist2",
+  "seed": 5,
+  "base": "h2.png",
+  "view": "readyhands2",
+  "box": [
+   520,
+   1060,
+   680,
+   1216
+  ],
+  "size": [
+   1024,
+   1000
+  ],
+  "denoise": 0.58,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.4,
+   0.6
+  ],
+  "edges_cn": [
+   0.45,
+   0.65
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "guide_img": "readyhands2-guide.png",
+  "ellipses": [
+   [
+    590,
+    1150,
+    64,
+    72
+   ]
+  ],
+  "ellipse_col": [
+   0,
+   0,
+   0
+  ],
+  "ellipse_alpha": 0.0,
+  "pos": "close-up of a young man's right hand closed in a fist round the dark wooden grip of a longbow, (four fingers wrapped round the grip, four knuckles in a row, the thumb over the first finger:1.4), (a single long straight wooden arrow lying across the top of the fist beside the bow:1.2), brown wool sleeve, ink and watercolour",
+  "neg": "three fingers, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, ring, several arrows, feathers, arrowhead, crossbow, face",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a young man's right hand closed in a fist round the dark wooden grip of a longbow, (four fingers wrapped round the grip, four knuckles in a row, the thumb over the first finger:1.4), (a single long straight wooden arrow lying across the top of the fist beside the bow:1.2), brown wool sleeve, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, three fingers, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, ring, several arrows, feathers, arrowhead, crossbow, face"
+ },
+ {
+  "region": "ready-fist2",
+  "seed": 6,
+  "base": "h2.png",
+  "view": "readyhands2",
+  "box": [
+   520,
+   1060,
+   680,
+   1216
+  ],
+  "size": [
+   1024,
+   1000
+  ],
+  "denoise": 0.58,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.4,
+   0.6
+  ],
+  "edges_cn": [
+   0.45,
+   0.65
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "guide_img": "readyhands2-guide.png",
+  "ellipses": [
+   [
+    590,
+    1150,
+    64,
+    72
+   ]
+  ],
+  "ellipse_col": [
+   0,
+   0,
+   0
+  ],
+  "ellipse_alpha": 0.0,
+  "pos": "close-up of a young man's right hand closed in a fist round the dark wooden grip of a longbow, (four fingers wrapped round the grip, four knuckles in a row, the thumb over the first finger:1.4), (a single long straight wooden arrow lying across the top of the fist beside the bow:1.2), brown wool sleeve, ink and watercolour",
+  "neg": "three fingers, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, ring, several arrows, feathers, arrowhead, crossbow, face",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a young man's right hand closed in a fist round the dark wooden grip of a longbow, (four fingers wrapped round the grip, four knuckles in a row, the thumb over the first finger:1.4), (a single long straight wooden arrow lying across the top of the fist beside the bow:1.2), brown wool sleeve, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, three fingers, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, ring, several arrows, feathers, arrowhead, crossbow, face"
+ }
+]

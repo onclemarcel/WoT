@@ -153,6 +153,80 @@ REGIONS = {
         "the viewer, half lost in thick grey fog, bare trees, cold flat grey light"),
    neg=("glowing eyes, face, red, light, white horse, two riders, people walking, cart, " + cards.avoid("rider"))),
 
+ # panel 5 (the user's notes): ink splashes round the cloak at Rand's right shoulder (panel left), cleaned. Masks placed
+ # by hand on the painting, prefilled with the sky's colour; no ControlNet (the block-out's cloak edge is elsewhere)
+ "ready-splash": dict(view="ready", box=(0, 380, 240, 760), size=(768, 1216), denoise=0.6, grim=0.4,
+   mats=["cloak"], grow=9, depth_cn=(0.0, 0.0), edges_cn=(0.0, 0.0),
+   ellipses=[(50, 510, 42, 60), (30, 600, 25, 55), (18, 620, 9, 9), (20, 662, 7, 7)], ellipse_col=(214, 202, 182), ellipse_alpha=0.6,
+   pos=("the rounded shoulder of a heavy earth-brown wool cloak with a clean soft edge, the cloak hanging down behind, "
+        "pale grey misty sky and faint bare grey branches beside it, cold grey light"),
+   neg=("ink splash, splatter, blot, drips, stains, fur, feathers, face, person, hand, birds")),
+
+ # panel 5 (redone): Rand's face at 3x over p05-ready-s5, his face reference for panel 4's look; wary, not frightened
+ # (the base gave a sleepy, pretty face with red lips)
+ "ready-face": dict(view="ready", box=(200, 110, 520, 450), size=(1024, 1088), denoise=0.6, grim=0.4,
+   mats=["skin", "hair_rand"], grow=41, depth_cn=(0.4, 0.5), edges_cn=(0.2, 0.4), neg_base=NEG.replace("people, ", ""),
+   ref="characters/rand/ref/rand-face.png", ref_w=(0.4, "linear", 0.7),
+   halo=(170, 0.16),   # a pale halo round the hair (tone=20 did not remove it): keep the base where the patch is pale
+   pos=("close-up of a young man's face in three-quarter view, (looking warily off to the left, eyes narrowed and alert, "
+        "brows drawn together, uneasy, as if he feels watched:1.3), (" + cards.block("rand", "Identity") + ":1.1), "
+        "(a plain ordinary farm boy's face, wind-reddened:1.1), a brown wool hood around his neck, cold grey light, bare trees behind"),
+   neg=("pretty, feminine, delicate, androgynous, model, makeup, lipstick, red lips, smiling, open mouth, wide eyes, "
+        "frightened, looking at the viewer, closed eyes, sleepy, " + cards.avoid("rand"))),
+
+ # (replaced panel 5, kept for the log; rejected: no hairs)
+ # panel 5, the user's notes: the nocked arrow did not show (a stub ending at the bow), the string ran behind the left
+ # hand, and the right hand had three fingers. The arrow, its feathers and the string are painted onto the panel first
+ # (draw_props.py, which also writes the view "readyhands" edges: the panel's own edges plus those lines); masks by hand.
+ # At 0.6 with long grey feathers the fletching spread down the shaft to the bow, or into a bundle of white strands
+ "ready-hands": dict(view="readyhands", box=(380, 820, 740, 1216), size=(896, 984), denoise=0.5, grim=0.4,
+   mats=["skin"], grow=9, depth_cn=(0.0, 0.0), edges_cn=(0.45, 0.6), neg_base=NEG.replace("people, ", ""),
+   ellipses=[(490, 940, 78, 80), (560, 1030, 45, 50), (590, 1140, 68, 75), (662, 1078, 30, 18), (662, 1188, 34, 34)],
+   ellipse_col=(0, 0, 0), ellipse_alpha=0.0,
+   pos=("close-up of a young man's two hands on a longbow, (his upper hand on the thin bowstring at the nock of an arrow, "
+        "three fingers hooked lightly round the string, one above the arrow and two below, not drawing:1.3), (his lower "
+        "hand closed round the bow's wooden grip, four fingers wrapped round it and the thumb over them:1.3), (a single "
+        "long straight brown wooden arrow, short grey goose-feather fletching just below his fingers at the nock end only, resting on the bow hand and pointing "
+        "down past the bow:1.25), brown wool sleeves and tunic, cold grey light"),
+   neg=("three fingers, missing fingers, extra fingers, fused fingers, deformed hands, extra hands, glove, ring, several "
+        "arrows, bundle of arrows, white sticks, feathers at the bow, fletching at the tip, broken arrow, short arrow, arrowhead, crossbow, face")),
+
+ # panel 5, the user's notes on ready-face-up: sleepy and too feminine; the first face (ready-face) was better, but
+ # should frown and look up as if something hid in the trees. The first face is put back, the irises painted raised
+ # under the upper lids (draw_props.py --disc, which writes the "readyeyes" edges), and only the eyes and brows repainted
+ # (kept: seed 3 at 0.5, edges 0.4/0.6, a good frown but the irises still centred; at 0.44 and 0.38 with edges 0.6/0.7
+# they stayed centred too. Then the irises were painted raised on that zoom and blended: ready-eyes-blend)
+"ready-eyes": dict(view="readyeyes", box=(320, 200, 480, 340), size=(1024, 896), denoise=0.5, grim=0.4,
+   mats=["skin"], grow=9, depth_cn=(0.0, 0.0), edges_cn=(0.4, 0.6), neg_base=NEG.replace("people, ", ""),
+   ellipses=[(388, 277, 22, 13), (433, 293, 15, 11), (392, 262, 34, 11)], ellipse_col=(0, 0, 0), ellipse_alpha=0.0,
+   pos=("extreme close-up of a young man's eyes and brows, (eyes turned upward, the irises raised under the upper lids, "
+        "looking up warily at something in the trees above:1.35), (brows drawn down and together in a hard frown, eyes "
+        "narrowed, suspicious, alert:1.35), gray eyes, auburn hair, plain boyish face, ink and watercolour"),
+   neg=("sleepy, half-closed eyes, closed eyes, sad, looking down, looking at the viewer, makeup, eyeliner, eyeshadow, "
+        "long eyelashes, feminine, pretty, wide eyes, frightened, red eyes")),
+
+ # panel 5, the user's notes on ready-face: he seemed to look sadly straight ahead; he should look up into the trees,
+ # wary. (At denoise 0.7 with the reference at 0.4 the head stayed level.) Block-out view "readyup" (head tipped back 28 degrees), on the base with the tunic recoloured and the splashes gone
+ "ready-face-up": dict(view="readyup", box=(200, 110, 520, 450), size=(1024, 1088), denoise=0.82, grim=0.4,
+   mats=["skin", "hair_rand"], grow=41, depth_cn=(0.35, 0.5), edges_cn=(0.15, 0.35), neg_base=NEG.replace("people, ", ""),
+   ref="characters/rand/ref/rand-face.png", ref_w=(0.25, "linear", 0.6), halo=(165, 0.16, 0.32),
+   pos=("close-up of a young man's face seen a little from below, three-quarter view, (chin raised, head tilted back, "
+        "gazing upward:1.4), (looking up warily at the high bare branches above him to the left, eyes turned up, alert and "
+        "suspicious, brows drawn together, jaw tight, as if he feels watched from the trees:1.3), (" + cards.block("rand", "Identity") + ":1.1), (a plain ordinary farm boy's "
+        "face, wind-reddened:1.1), a brown wool hood around his neck, cold grey light, bare trees behind"),
+   neg=("pretty, feminine, delicate, androgynous, model, makeup, lipstick, red lips, smiling, open mouth, wide eyes, "
+        "frightened, sad, melancholy, looking down, looking straight ahead, looking at the viewer, level gaze, head bowed, closed eyes, sleepy, "
+        + cards.avoid("rand"))),
+
+ # panel 5: the hairs standing up on Rand's wrist and the back of his hand (Ch. 1: "the hairs on his arms stirred"),
+ # at 2x over the base p05-hand-s3, low denoise so the hand stays as it is
+ "hand-hairs": dict(view="hand", box=(150, 380, 650, 760), size=(1024, 776), denoise=0.45, grim=0.4,
+   mats=["skin"], grow=15, depth_cn=(0.5, 0.6), edges_cn=(0.3, 0.5), neg_base=NEG.replace("people, ", ""),
+   pos=("extreme close-up of a young man's bare wrist and the back of his hand, (fine pale hairs standing on end on his "
+        "wrist and the back of his hand, gooseflesh, prickling skin:1.35), fair skin, fine ink lines, the cuff of an "
+        "earth-brown wool sleeve, cold light"),
+   neg="face, extra fingers, deformed hand, fur, animal, tattoo, scratches, wounds, blood, dark hair, thick hair"),
+
  # panel 3, rejected (the patches read as mist): "patches of old snow in deep shade" (storyboard). Guide patches in the hollows of
  # p03-road-s3, small and few: ink-wash turns any snow wording into a white snowfield
  "road-snow": dict(view="road", box=(0, 520, 1216, 832), size=(1216, 312), denoise=0.3, grim=0.4,
@@ -185,11 +259,19 @@ def graph(r, crop, mask, depth, edges, seed):
             "image": ["20", 0], "strength": r["depth_cn"][0], "start_percent": 0.0, "end_percent": r["depth_cn"][1], "vae": ["1", 2]}},
      "26": {"class_type": "ControlNetApplyAdvanced", "inputs": {"positive": ["25", 0], "negative": ["25", 1], "control_net": ["24", 0],
             "image": ["21", 0], "strength": r["edges_cn"][0], "start_percent": 0.0, "end_percent": r["edges_cn"][1], "vae": ["1", 2]}},
-     "7": {"class_type": "KSampler", "inputs": {"model": ["27", 0], "positive": ["26", 0], "negative": ["26", 1], "latent_image": ["13", 0],
+     "7": {"class_type": "KSampler", "inputs": {"model": ["27", 0], "positive": ["29", 0] if r.get("pose_cn") else ["26", 0],
+           "negative": ["29", 1] if r.get("pose_cn") else ["26", 1], "latent_image": ["13", 0],
            "seed": seed, "steps": 28, "cfg": 5.5, "sampler_name": "dpmpp_2m", "scheduler": "karras", "denoise": r["denoise"]}},
      "8": {"class_type": "VAEDecode", "inputs": {"samples": ["7", 0], "vae": ["1", 2]}},
      "9": {"class_type": "SaveImage", "inputs": {"images": ["8", 0], "filename_prefix": "wot_bregion"}},
     }
+    if r.get("pose_cn"):   # an OpenPose guide (hands: MPFB joints, hand_place.openpose_hand), view "{view}-pose.png"
+        g.update({
+         "30": {"class_type": "LoadImage", "inputs": {"image": r["_pose_name"]}},
+         "28": {"class_type": "SetUnionControlNetType", "inputs": {"control_net": ["22", 0], "type": "openpose"}},
+         "29": {"class_type": "ControlNetApplyAdvanced", "inputs": {"positive": ["26", 0], "negative": ["26", 1], "control_net": ["28", 0],
+                "image": ["30", 0], "strength": r["pose_cn"][0], "start_percent": 0.0, "end_percent": r["pose_cn"][1], "vae": ["1", 2]}},
+        })
     if r.get("ref"):   # a reference image through IP-Adapter (plus, SDXL vit-h): texture and palette from our own panels
         w, wt, end = r.get("ref_w", (0.6, "linear", 0.8))
         g.update({
@@ -200,6 +282,71 @@ def graph(r, crop, mask, depth, edges, seed):
                 "weight": w, "weight_type": wt, "combine_embeds": "concat", "start_at": 0.0, "end_at": end, "embeds_scaling": "V only"}},
         })
     return g
+
+# panel 5, the user's notes on ready-hands: the left fingers took the string from the wrong side and did not grip it;
+# the arrow must show past the bow (braced, not drawn: much longer than string to grip); the right hand still had three
+# fingers (three knuckles). The hands rebuilt in the block-out (rand_ready.py ... hands2: three fingers hooked round the
+# string, a four-finger fist, the arrow on the bow hand and running on out of the frame); paint_mats_guide.py paints its
+# materials over the panel (and the sleeve and torso where the old hands were) and writes the mask
+# (kept: seed 5 at 0.62, made with the first hands2 guide: three vanes, the fist's fingers 2.1 cm lower, knuckle balls
+# on the left fingers, the fill 128 94 66. At 0.5 with depth 0.45/0.6 and edges 0.55/0.7 the fingers still pinched the
+# nock and the string vanished. Both hands were then redone one by one at a higher zoom: ready-fist2, ready-lhand2)
+REGIONS["ready-hands2"] = dict(view="readyhands2", box=(380, 820, 740, 1216), size=(896, 984), denoise=0.62, grim=0.4,
+   mats=["skin"], grow=9, depth_cn=(0.35, 0.55), edges_cn=(0.4, 0.6), neg_base=NEG.replace("people, ", ""),
+   guide_img="readyhands2-guide.png", mask_img="readyhands2-mask.png",
+   pos=("close-up of a young man's two hands on a longbow, (his upper hand holding the thin dark bowstring at the nock of "
+        "an arrow, three fingers hooked round the string, the string in the first joints of the fingers, one finger above "
+        "the arrow and two below, not drawing:1.3), (his lower hand a closed fist round the bow's wooden grip, four fingers "
+        "and four knuckles, the thumb over them:1.35), (a single long straight wooden arrow resting on top of the fist "
+        "beside the bow, running on past the bow and out of the picture, short grey fletching at the nock end only:1.25), "
+        "brown wool sleeves and tunic, cold grey light"),
+   neg=("three fingers, missing fingers, extra fingers, fused fingers, six fingers, deformed hands, extra hands, glove, ring, "
+        "several arrows, bundle of arrows, white sticks, feathers at the bow, fletching at the tip, broken arrow, short arrow, "
+        "arrowhead, crossbow, face"))
+
+# each hand alone at a high zoom (about 5-6x), from the same guide, on the best ready-hands2 result
+REGIONS["ready-fist2"] = dict(view="readyhands2", box=(520, 1060, 680, 1216), size=(1024, 1000), denoise=0.58, grim=0.4,
+   mats=["skin"], grow=9, depth_cn=(0.4, 0.6), edges_cn=(0.45, 0.65), neg_base=NEG.replace("people, ", ""),
+   guide_img="readyhands2-guide.png", ellipses=[(590, 1150, 64, 72)], ellipse_col=(0, 0, 0), ellipse_alpha=0.0,
+   pos=("close-up of a young man's right hand closed in a fist round the dark wooden grip of a longbow, (four fingers "
+        "wrapped round the grip, four knuckles in a row, the thumb over the first finger:1.4), (a single long straight "
+        "wooden arrow lying across the top of the fist beside the bow:1.2), brown wool sleeve, ink and watercolour"),
+   neg=("three fingers, missing fingers, extra fingers, fused fingers, six fingers, deformed hand, two hands, glove, ring, "
+        "several arrows, feathers, arrowhead, crossbow, face"))
+REGIONS["ready-lhand2"] = dict(view="readyhands2", box=(440, 850, 640, 1060), size=(960, 1008), denoise=0.58, grim=0.4,
+   mats=["skin"], grow=9, depth_cn=(0.4, 0.6), edges_cn=(0.45, 0.65), neg_base=NEG.replace("people, ", ""),
+   guide_img="readyhands2-guide.png", ellipses=[(533, 952, 72, 74)], ellipse_col=(0, 0, 0), ellipse_alpha=0.0,
+   pos=("close-up of a young man's hand on a bowstring, (three fingers hooked round the thin dark string, the string in "
+        "the first joints, the fingertips curled round it, one finger above the arrow's nock and two below, not drawing:1.4), "
+        "(the nock end of a single wooden arrow with short grey fletching:1.2), the back of the hand toward the right, brown "
+        "wool sleeve, ink and watercolour"),
+   neg=("pinching, holding the arrow between finger and thumb, three arrows, several arrows, missing fingers, extra fingers, "
+        "fused fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face"))
+
+# where the old left hand was, the flat tunic fill of the guide stayed as a pale smudge: the torso repainted, darkened
+REGIONS["ready-torso2"] = dict(view="readyhands2", box=(392, 840, 552, 1010), size=(960, 1024), denoise=0.6, grim=0.4,
+   mats=["skin"], grow=9, depth_cn=(0.0, 0.0), edges_cn=(0.0, 0.0), neg_base=NEG,
+   ellipses=[(450, 920, 34, 58)], ellipse_col=(70, 50, 36), ellipse_alpha=0.55,
+   # ("dark brown wool tunic" painted a woman's face and shoulders in each seed: name the cloth only)
+   pos="close-up texture of heavy dark brown woollen cloth in shadow, soft vertical folds, ink and watercolour wash",
+   neg="(woman, girl, person, face, head, portrait, hair, eyes:1.4), hand, fingers, skin, arrow, string, light patch, stain")
+
+# the user's notes on ready-lhand2: no knuckles, the thumb misplaced, the hand at a wrong angle. The left hand is now a
+# posed MPFB hand in the block-out (blender/mpfb_hand.py, tools/poses/hand-hook-string.json, hand_place.py): its back
+# toward the camera, three fingers hooked round the string, the thumb along the index. Guides rendered at the crop's
+# own size (view "readyhands3z", ZOOM=440,840,680,1080,1024,1024), with an OpenPose guide of its 21 joints
+REGIONS["ready-lhand3"] = dict(view="readyhands3z", zoom=True, box=(440, 840, 680, 1080), size=(1024, 1024), denoise=0.6, grim=0.4,
+   mats=["skin", "string", "shaft", "fletch", "wood"], grow=9, depth_cn=(0.5, 0.7), edges_cn=(0.35, 0.6), pose_cn=(0.7, 0.7),
+   neg_base=NEG.replace("people, ", ""), guide_img="readyhands3-guide.png", mask_img="readyhands3-mask.png",
+   pos=("close-up of a young man's left hand seen from the back, (the knuckles and finger joints clearly drawn:1.3), (three "
+        "fingers hooked round a thin dark bowstring at the nock of an arrow, the index finger above the arrow and two fingers "
+        "below, the fingertips curled behind the string, the little finger curled in, the thumb tucked along the index "
+        "finger:1.35), a brown wool sleeve at the wrist, the dark wooden bow behind, ink and watercolour"),
+   neg=("pinching, holding the arrow between finger and thumb, palm, several arrows, missing fingers, extra fingers, fused "
+        "fingers, six fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face"))
+
+# panel 5, eyes pass 2: a light pass over the frowning zoom with the irises painted in raised (draw_props --iris), to blend them
+REGIONS["ready-eyes-blend"] = dict(REGIONS["ready-eyes"], denoise=0.34, edges_cn=(0.35, 0.6))
 
 name, base_p, bdir, out = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
 seeds = [int(x) for x in sys.argv[5:]] or [1, 2]
@@ -220,6 +367,10 @@ if r.get("ellipses"):   # shapes placed by hand on the painted picture (when it 
     paint = Image.new("RGB", (W, H), r["ellipse_col"])
     base = Image.composite(paint, base, guide.point(lambda v: int(v * r["ellipse_alpha"])))
     m = el.filter(ImageFilter.MaxFilter(r["grow"])).filter(ImageFilter.GaussianBlur(14))
+if r.get("mask_img"):   # a mask made beforehand at panel scale, in the block-out folder (paint_mats_guide.py)
+    m = Image.open(os.path.join(bdir, r["mask_img"])).convert("L")
+    if r.get("zoom"): m = m.crop(r["box"]).resize(r["size"], Image.LANCZOS)   # (made at panel scale)
+    m = m.filter(ImageFilter.GaussianBlur(8))
 if r.get("band"):   # mask a band where two materials meet (a skyline): both grown, then intersected
     A, B, gr = r["band"]
     grow_ = lambda ks: Image.fromarray((sel(ks) * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(gr))
@@ -232,6 +383,8 @@ ImageDraw.Draw(edge).rectangle([inset(bx[0], 0, fw, 16), inset(bx[1], 0, fh, 16)
 m = ImageChops.multiply(m, edge.filter(ImageFilter.GaussianBlur(6)))          # fade before the crop edge
 fit = (lambda im: im.crop(r["box"]).resize(r["size"], Image.LANCZOS)) if not r.get("zoom") else (lambda im: im)
 crop = base.crop(r["box"]).resize(r["size"], Image.LANCZOS)
+if r.get("guide_img"):   # a painted guide made beforehand (paint_mats_guide.py): the init picture; composites still go onto the panel
+    crop = Image.open(os.path.join(bdir, r["guide_img"])).convert("RGB").crop(r["box"]).resize(r["size"], Image.LANCZOS)
 edges_im = Image.open(gdir("edges")).convert("L")
 if r.get("zoom"):   # only the travellers' own outlines guide: the coarse terrain triangles would be drawn too
     solid = [k for k in r["mats"] if k != "shadow"]   # and not the cast shadows' hard polygons
@@ -290,6 +443,8 @@ files = {}
 for tag, im in (("crop", crop), ("mask", fit(m.convert("RGB"))),
                 ("depth", fit(Image.open(gdir("depth")).convert("RGB"))), ("edges", fit(edges_im.convert("RGB")))):
     p = os.path.join(out, f"{name}-{tag}.png"); im.save(p); files[tag] = upload(p)
+if r.get("pose_cn"):
+    p = os.path.join(out, f"{name}-pose.png"); fit(Image.open(gdir("pose")).convert("RGB")).save(p); r["_pose_name"] = upload(p)
 client = str(uuid.uuid4()); log = []; t0 = time.time()
 for seed in seeds:
     pid = post({"prompt": graph(r, files["crop"], files["mask"], files["depth"], files["edges"], seed), "client_id": client})["prompt_id"]
@@ -308,6 +463,15 @@ for seed in seeds:
     if r.get("haze"):   # distance in fog: blend the patch a little toward the base's own mean colour there
         fog = np.asarray(base.crop(r["box"]), np.float32).reshape(-1, 3).mean(0)
         patch = Image.fromarray((np.asarray(patch, np.float32) * (1 - r["haze"]) + fog * r["haze"]).clip(0, 255).astype(np.uint8))
+    if r.get("halo"):   # the watercolour leaves pale paper round a repainted subject: wherever the patch is pale (light,
+        lmin, smax = r["halo"][:2]   # grey) and lighter than the base, keep the base (hair and skin are neither)
+        psmax = r["halo"][2] if len(r["halo"]) > 2 else smax   # (a warmer limit for the patch: an orange wash too)
+        pa_, ba_ = np.asarray(patch, np.float32), np.asarray(base0.crop(r["box"]), np.float32)
+        L_, sat_ = pa_.mean(-1), (pa_.max(-1) - pa_.min(-1)) / np.maximum(pa_.max(-1), 1)
+        bs_ = (ba_.max(-1) - ba_.min(-1)) / np.maximum(ba_.max(-1), 1)   # and only where the base is pale too (its sky,
+        hm_ = ((L_ > lmin) & (sat_ < psmax) & (L_ > ba_.mean(-1) + 4) & (ba_.mean(-1) > lmin) & (bs_ < smax)).astype(np.float32)   # not a cheek)
+        hm_ = np.asarray(Image.fromarray((hm_ * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(2)), np.float32)[..., None] / 255
+        patch = Image.fromarray((pa_ * (1 - hm_) + ba_ * hm_).clip(0, 255).astype(np.uint8))
     comp = base0.copy()
     if shadow_small is not None:
         a_ = np.asarray(comp.crop(r["box"]), np.float32) * (1 - shadow_small)

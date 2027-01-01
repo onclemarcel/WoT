@@ -1,0 +1,88 @@
+{
+ "side": "L",
+ "body": {
+  "gender": 1.0,
+  "age": 0.5,
+  "muscle": 0.55,
+  "weight": 0.45,
+  "height": 1.0
+ },
+ "bones": {
+  "finger2-1": [
+   20,
+   0,
+   0
+  ],
+  "finger2-2": [
+   80,
+   0,
+   0
+  ],
+  "finger2-3": [
+   50,
+   0,
+   0
+  ],
+  "finger3-1": [
+   22,
+   0,
+   0
+  ],
+  "finger3-2": [
+   85,
+   0,
+   0
+  ],
+  "finger3-3": [
+   50,
+   0,
+   0
+  ],
+  "finger4-1": [
+   25,
+   0,
+   0
+  ],
+  "finger4-2": [
+   85,
+   0,
+   0
+  ],
+  "finger4-3": [
+   50,
+   0,
+   0
+  ],
+  "finger5-1": [
+   45,
+   0,
+   0
+  ],
+  "finger5-2": [
+   90,
+   0,
+   0
+  ],
+  "finger5-3": [
+   60,
+   0,
+   0
+  ],
+  "finger1-2": [
+   0,
+   0,
+   30
+  ],
+  "finger1-3": [
+   0,
+   0,
+   30
+  ],
+  "finger1-1": [
+   30,
+   0,
+   30
+  ]
+ },
+ "note": "Panel 5: three fingers hooked round a bowstring (index above the nock, two below), the string in the last joints, the little finger curled in, the thumb tucked along the index (it stuck up behind the bow); not drawing."
+}

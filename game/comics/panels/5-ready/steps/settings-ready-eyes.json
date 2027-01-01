@@ -1,0 +1,386 @@
+[
+ {
+  "region": "ready-eyes",
+  "seed": 1,
+  "base": "h1-eyes.png",
+  "view": "readyeyes",
+  "box": [
+   320,
+   200,
+   480,
+   340
+  ],
+  "size": [
+   1024,
+   896
+  ],
+  "denoise": 0.5,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.4,
+   0.6
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "ellipses": [
+   [
+    388,
+    277,
+    22,
+    13
+   ],
+   [
+    433,
+    293,
+    15,
+    11
+   ],
+   [
+    392,
+    262,
+    34,
+    11
+   ]
+  ],
+  "ellipse_col": [
+   0,
+   0,
+   0
+  ],
+  "ellipse_alpha": 0.0,
+  "pos": "extreme close-up of a young man's eyes and brows, (eyes turned upward, the irises raised under the upper lids, looking up warily at something in the trees above:1.35), (brows drawn down and together in a hard frown, eyes narrowed, suspicious, alert:1.35), gray eyes, auburn hair, plain boyish face, ink and watercolour",
+  "neg": "sleepy, half-closed eyes, closed eyes, sad, looking down, looking at the viewer, makeup, eyeliner, eyeshadow, long eyelashes, feminine, pretty, wide eyes, frightened, red eyes",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, extreme close-up of a young man's eyes and brows, (eyes turned upward, the irises raised under the upper lids, looking up warily at something in the trees above:1.35), (brows drawn down and together in a hard frown, eyes narrowed, suspicious, alert:1.35), gray eyes, auburn hair, plain boyish face, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, sleepy, half-closed eyes, closed eyes, sad, looking down, looking at the viewer, makeup, eyeliner, eyeshadow, long eyelashes, feminine, pretty, wide eyes, frightened, red eyes"
+ },
+ {
+  "region": "ready-eyes",
+  "seed": 2,
+  "base": "h1-eyes.png",
+  "view": "readyeyes",
+  "box": [
+   320,
+   200,
+   480,
+   340
+  ],
+  "size": [
+   1024,
+   896
+  ],
+  "denoise": 0.5,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.4,
+   0.6
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "ellipses": [
+   [
+    388,
+    277,
+    22,
+    13
+   ],
+   [
+    433,
+    293,
+    15,
+    11
+   ],
+   [
+    392,
+    262,
+    34,
+    11
+   ]
+  ],
+  "ellipse_col": [
+   0,
+   0,
+   0
+  ],
+  "ellipse_alpha": 0.0,
+  "pos": "extreme close-up of a young man's eyes and brows, (eyes turned upward, the irises raised under the upper lids, looking up warily at something in the trees above:1.35), (brows drawn down and together in a hard frown, eyes narrowed, suspicious, alert:1.35), gray eyes, auburn hair, plain boyish face, ink and watercolour",
+  "neg": "sleepy, half-closed eyes, closed eyes, sad, looking down, looking at the viewer, makeup, eyeliner, eyeshadow, long eyelashes, feminine, pretty, wide eyes, frightened, red eyes",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, extreme close-up of a young man's eyes and brows, (eyes turned upward, the irises raised under the upper lids, looking up warily at something in the trees above:1.35), (brows drawn down and together in a hard frown, eyes narrowed, suspicious, alert:1.35), gray eyes, auburn hair, plain boyish face, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, sleepy, half-closed eyes, closed eyes, sad, looking down, looking at the viewer, makeup, eyeliner, eyeshadow, long eyelashes, feminine, pretty, wide eyes, frightened, red eyes"
+ },
+ {
+  "region": "ready-eyes",
+  "seed": 3,
+  "base": "h1-eyes.png",
+  "view": "readyeyes",
+  "box": [
+   320,
+   200,
+   480,
+   340
+  ],
+  "size": [
+   1024,
+   896
+  ],
+  "denoise": 0.5,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.4,
+   0.6
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "ellipses": [
+   [
+    388,
+    277,
+    22,
+    13
+   ],
+   [
+    433,
+    293,
+    15,
+    11
+   ],
+   [
+    392,
+    262,
+    34,
+    11
+   ]
+  ],
+  "ellipse_col": [
+   0,
+   0,
+   0
+  ],
+  "ellipse_alpha": 0.0,
+  "pos": "extreme close-up of a young man's eyes and brows, (eyes turned upward, the irises raised under the upper lids, looking up warily at something in the trees above:1.35), (brows drawn down and together in a hard frown, eyes narrowed, suspicious, alert:1.35), gray eyes, auburn hair, plain boyish face, ink and watercolour",
+  "neg": "sleepy, half-closed eyes, closed eyes, sad, looking down, looking at the viewer, makeup, eyeliner, eyeshadow, long eyelashes, feminine, pretty, wide eyes, frightened, red eyes",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, extreme close-up of a young man's eyes and brows, (eyes turned upward, the irises raised under the upper lids, looking up warily at something in the trees above:1.35), (brows drawn down and together in a hard frown, eyes narrowed, suspicious, alert:1.35), gray eyes, auburn hair, plain boyish face, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, sleepy, half-closed eyes, closed eyes, sad, looking down, looking at the viewer, makeup, eyeliner, eyeshadow, long eyelashes, feminine, pretty, wide eyes, frightened, red eyes"
+ },
+ {
+  "region": "ready-eyes",
+  "seed": 4,
+  "base": "h1-eyes.png",
+  "view": "readyeyes",
+  "box": [
+   320,
+   200,
+   480,
+   340
+  ],
+  "size": [
+   1024,
+   896
+  ],
+  "denoise": 0.5,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.4,
+   0.6
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "ellipses": [
+   [
+    388,
+    277,
+    22,
+    13
+   ],
+   [
+    433,
+    293,
+    15,
+    11
+   ],
+   [
+    392,
+    262,
+    34,
+    11
+   ]
+  ],
+  "ellipse_col": [
+   0,
+   0,
+   0
+  ],
+  "ellipse_alpha": 0.0,
+  "pos": "extreme close-up of a young man's eyes and brows, (eyes turned upward, the irises raised under the upper lids, looking up warily at something in the trees above:1.35), (brows drawn down and together in a hard frown, eyes narrowed, suspicious, alert:1.35), gray eyes, auburn hair, plain boyish face, ink and watercolour",
+  "neg": "sleepy, half-closed eyes, closed eyes, sad, looking down, looking at the viewer, makeup, eyeliner, eyeshadow, long eyelashes, feminine, pretty, wide eyes, frightened, red eyes",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, extreme close-up of a young man's eyes and brows, (eyes turned upward, the irises raised under the upper lids, looking up warily at something in the trees above:1.35), (brows drawn down and together in a hard frown, eyes narrowed, suspicious, alert:1.35), gray eyes, auburn hair, plain boyish face, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, sleepy, half-closed eyes, closed eyes, sad, looking down, looking at the viewer, makeup, eyeliner, eyeshadow, long eyelashes, feminine, pretty, wide eyes, frightened, red eyes"
+ },
+ {
+  "region": "ready-eyes",
+  "seed": 5,
+  "base": "h1-eyes.png",
+  "view": "readyeyes",
+  "box": [
+   320,
+   200,
+   480,
+   340
+  ],
+  "size": [
+   1024,
+   896
+  ],
+  "denoise": 0.5,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.4,
+   0.6
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "ellipses": [
+   [
+    388,
+    277,
+    22,
+    13
+   ],
+   [
+    433,
+    293,
+    15,
+    11
+   ],
+   [
+    392,
+    262,
+    34,
+    11
+   ]
+  ],
+  "ellipse_col": [
+   0,
+   0,
+   0
+  ],
+  "ellipse_alpha": 0.0,
+  "pos": "extreme close-up of a young man's eyes and brows, (eyes turned upward, the irises raised under the upper lids, looking up warily at something in the trees above:1.35), (brows drawn down and together in a hard frown, eyes narrowed, suspicious, alert:1.35), gray eyes, auburn hair, plain boyish face, ink and watercolour",
+  "neg": "sleepy, half-closed eyes, closed eyes, sad, looking down, looking at the viewer, makeup, eyeliner, eyeshadow, long eyelashes, feminine, pretty, wide eyes, frightened, red eyes",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, extreme close-up of a young man's eyes and brows, (eyes turned upward, the irises raised under the upper lids, looking up warily at something in the trees above:1.35), (brows drawn down and together in a hard frown, eyes narrowed, suspicious, alert:1.35), gray eyes, auburn hair, plain boyish face, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, sleepy, half-closed eyes, closed eyes, sad, looking down, looking at the viewer, makeup, eyeliner, eyeshadow, long eyelashes, feminine, pretty, wide eyes, frightened, red eyes"
+ },
+ {
+  "region": "ready-eyes",
+  "seed": 6,
+  "base": "h1-eyes.png",
+  "view": "readyeyes",
+  "box": [
+   320,
+   200,
+   480,
+   340
+  ],
+  "size": [
+   1024,
+   896
+  ],
+  "denoise": 0.5,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.4,
+   0.6
+  ],
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "ellipses": [
+   [
+    388,
+    277,
+    22,
+    13
+   ],
+   [
+    433,
+    293,
+    15,
+    11
+   ],
+   [
+    392,
+    262,
+    34,
+    11
+   ]
+  ],
+  "ellipse_col": [
+   0,
+   0,
+   0
+  ],
+  "ellipse_alpha": 0.0,
+  "pos": "extreme close-up of a young man's eyes and brows, (eyes turned upward, the irises raised under the upper lids, looking up warily at something in the trees above:1.35), (brows drawn down and together in a hard frown, eyes narrowed, suspicious, alert:1.35), gray eyes, auburn hair, plain boyish face, ink and watercolour",
+  "neg": "sleepy, half-closed eyes, closed eyes, sad, looking down, looking at the viewer, makeup, eyeliner, eyeshadow, long eyelashes, feminine, pretty, wide eyes, frightened, red eyes",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, extreme close-up of a young man's eyes and brows, (eyes turned upward, the irises raised under the upper lids, looking up warily at something in the trees above:1.35), (brows drawn down and together in a hard frown, eyes narrowed, suspicious, alert:1.35), gray eyes, auburn hair, plain boyish face, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, sleepy, half-closed eyes, closed eyes, sad, looking down, looking at the viewer, makeup, eyeliner, eyeshadow, long eyelashes, feminine, pretty, wide eyes, frightened, red eyes"
+ }
+]

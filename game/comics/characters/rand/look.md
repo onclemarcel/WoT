@@ -29,7 +29,7 @@ The text leaves these open. They are design decisions, not facts, and can change
 | Age | Looks about 18: young, open, a little naive | Still growing (Thom, Ch. 4); the first chapters' Rand is a boy, not yet hardened. The text gives no number |
 | Face | Plain, open, boyish, clean-shaven, a little sunburnt | A farm boy, not a prince; the face should stay ordinary and young |
 | Hair | Dark auburn with a distinct red cast, short and shaggy; never bright ginger | "Reddish tinge"; the red must stay clearly visible, because Rand's look has to rhyme with the Aiel later on |
-| Colours | Earth brown, undyed linen, dull gray-green tunic; no bright green | The Two Rivers palette: nothing bought, everything made |
+| Colours | Earth brown, undyed linen, a brown wool tunic (first gray-green; brown since panels 4 and 5, the user's choice, Dec 31); no bright green | The Two Rivers palette: nothing bought, everything made |
 | Clothes | Medieval peasant cut: knee-length wool tunic belted at the waist, laced linen shirt, hooded cloak fastened at the shoulder, wool breeches | Words like "coat" and "shirt" alone pull image models toward modern clothes |
 | Silhouette | The tallest in the village; long-limbed, broad shoulders but lean, slightly stooped as tall youths are | Height must read even in a wide shot. Perrin is half a head shorter but much broader (Ch. 3), so Rand must not look bulky |
 
@@ -63,7 +63,7 @@ When Rand is under about 100 px tall (panels 2, 3 and 4), a face and hair colour
 Paste this block whenever Rand is in the frame; the scene prompt adds pose, action and state.
 
 - **Identity:** a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven
-- **Clothes, Ch. 1–4:** medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder
+- **Clothes, Ch. 1–4:** medieval peasant clothing, knee-length brown wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder
 - **Avoid:** red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green
 
 ## Reference images
@@ -75,7 +75,7 @@ Third pass (Dec 30, 2026, `sheets/*-v3-*`): a heavier weight on chestnut-auburn 
 | File | Cropped from | Use |
 | --- | --- | --- |
 | `ref/rand-face.png` | `sheets/rand-head-v3-s22.png` | face and hair |
-| `ref/rand-body.png` | `sheets/rand-body-v3-s22.png`, first figure | build, gray-green jerkin, longbow |
+| `ref/rand-body.png` | `sheets/rand-body-v3-s22.png`, first figure | build, longbow (its gray-green jerkin is older than the brown tunic: keep its weight low) |
 
 ## Sources
 

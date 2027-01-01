@@ -1,0 +1,176 @@
+[
+ {
+  "file": "p05-ready-s3.png",
+  "shot": "ready",
+  "seed": 3,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.4
+  },
+  "depth": "ready-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "ready-edges.png",
+  "edges_cn": [
+   0.35,
+   0.5
+  ],
+  "init": "ready-paint.png",
+  "denoise": 0.8,
+  "ref": null,
+  "ref_w": null,
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium close-up of a young man from the waist up, three-quarter view, (his head turned to the side, looking warily off to the left past the viewer toward the silent trees, uneasy, brows drawn together, lips pressed, tense:1.3), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, wind-reddened:1.1), medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (a long earth-brown wool cloak hanging from his shoulders:1.1), (holding a plain curved wooden longbow with a thin taut string low across his body in his right hand, the fingers of his left hand resting on the bowstring at the nock of a single arrow, ready but not drawing, the arrow pointing down at the ground:1.2), behind him leafless grey-brown trees and a dark pine out of focus against a pale grey sky, cold crisp dark light, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, drawing the bow, bow drawn, aiming, crossbow, compound bow, several arrows, two bows, extra fingers, missing fingers, deformed hands, extra arms, smiling, open mouth, screaming, wide eyes, looking at the viewer, hood up, helmet, bamboo, segmented staff, walking stick, long neck, crowd, second person, pretty, feminine, delicate, androgynous, model, makeup, lipstick, red lips, fur, fur collar, pelt, green leaves, autumn colours, summer, snow, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ },
+ {
+  "file": "p05-ready-s5.png",
+  "shot": "ready",
+  "seed": 5,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.4
+  },
+  "depth": "ready-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "ready-edges.png",
+  "edges_cn": [
+   0.35,
+   0.5
+  ],
+  "init": "ready-paint.png",
+  "denoise": 0.8,
+  "ref": null,
+  "ref_w": null,
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium close-up of a young man from the waist up, three-quarter view, (his head turned to the side, looking warily off to the left past the viewer toward the silent trees, uneasy, brows drawn together, lips pressed, tense:1.3), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, wind-reddened:1.1), medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (a long earth-brown wool cloak hanging from his shoulders:1.1), (holding a plain curved wooden longbow with a thin taut string low across his body in his right hand, the fingers of his left hand resting on the bowstring at the nock of a single arrow, ready but not drawing, the arrow pointing down at the ground:1.2), behind him leafless grey-brown trees and a dark pine out of focus against a pale grey sky, cold crisp dark light, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, drawing the bow, bow drawn, aiming, crossbow, compound bow, several arrows, two bows, extra fingers, missing fingers, deformed hands, extra arms, smiling, open mouth, screaming, wide eyes, looking at the viewer, hood up, helmet, bamboo, segmented staff, walking stick, long neck, crowd, second person, pretty, feminine, delicate, androgynous, model, makeup, lipstick, red lips, fur, fur collar, pelt, green leaves, autumn colours, summer, snow, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ },
+ {
+  "file": "p05-ready-s7.png",
+  "shot": "ready",
+  "seed": 7,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.4
+  },
+  "depth": "ready-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "ready-edges.png",
+  "edges_cn": [
+   0.35,
+   0.5
+  ],
+  "init": "ready-paint.png",
+  "denoise": 0.8,
+  "ref": null,
+  "ref_w": null,
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium close-up of a young man from the waist up, three-quarter view, (his head turned to the side, looking warily off to the left past the viewer toward the silent trees, uneasy, brows drawn together, lips pressed, tense:1.3), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, wind-reddened:1.1), medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (a long earth-brown wool cloak hanging from his shoulders:1.1), (holding a plain curved wooden longbow with a thin taut string low across his body in his right hand, the fingers of his left hand resting on the bowstring at the nock of a single arrow, ready but not drawing, the arrow pointing down at the ground:1.2), behind him leafless grey-brown trees and a dark pine out of focus against a pale grey sky, cold crisp dark light, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, drawing the bow, bow drawn, aiming, crossbow, compound bow, several arrows, two bows, extra fingers, missing fingers, deformed hands, extra arms, smiling, open mouth, screaming, wide eyes, looking at the viewer, hood up, helmet, bamboo, segmented staff, walking stick, long neck, crowd, second person, pretty, feminine, delicate, androgynous, model, makeup, lipstick, red lips, fur, fur collar, pelt, green leaves, autumn colours, summer, snow, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ },
+ {
+  "file": "p05-ready-s8.png",
+  "shot": "ready",
+  "seed": 8,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.4
+  },
+  "depth": "ready-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "ready-edges.png",
+  "edges_cn": [
+   0.35,
+   0.5
+  ],
+  "init": "ready-paint.png",
+  "denoise": 0.8,
+  "ref": null,
+  "ref_w": null,
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium close-up of a young man from the waist up, three-quarter view, (his head turned to the side, looking warily off to the left past the viewer toward the silent trees, uneasy, brows drawn together, lips pressed, tense:1.3), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, wind-reddened:1.1), medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (a long earth-brown wool cloak hanging from his shoulders:1.1), (holding a plain curved wooden longbow with a thin taut string low across his body in his right hand, the fingers of his left hand resting on the bowstring at the nock of a single arrow, ready but not drawing, the arrow pointing down at the ground:1.2), behind him leafless grey-brown trees and a dark pine out of focus against a pale grey sky, cold crisp dark light, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, drawing the bow, bow drawn, aiming, crossbow, compound bow, several arrows, two bows, extra fingers, missing fingers, deformed hands, extra arms, smiling, open mouth, screaming, wide eyes, looking at the viewer, hood up, helmet, bamboo, segmented staff, walking stick, long neck, crowd, second person, pretty, feminine, delicate, androgynous, model, makeup, lipstick, red lips, fur, fur collar, pelt, green leaves, autumn colours, summer, snow, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ },
+ {
+  "file": "p05-ready-s9.png",
+  "shot": "ready",
+  "seed": 9,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.4
+  },
+  "depth": "ready-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "ready-edges.png",
+  "edges_cn": [
+   0.35,
+   0.5
+  ],
+  "init": "ready-paint.png",
+  "denoise": 0.8,
+  "ref": null,
+  "ref_w": null,
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium close-up of a young man from the waist up, three-quarter view, (his head turned to the side, looking warily off to the left past the viewer toward the silent trees, uneasy, brows drawn together, lips pressed, tense:1.3), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, wind-reddened:1.1), medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (a long earth-brown wool cloak hanging from his shoulders:1.1), (holding a plain curved wooden longbow with a thin taut string low across his body in his right hand, the fingers of his left hand resting on the bowstring at the nock of a single arrow, ready but not drawing, the arrow pointing down at the ground:1.2), behind him leafless grey-brown trees and a dark pine out of focus against a pale grey sky, cold crisp dark light, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, drawing the bow, bow drawn, aiming, crossbow, compound bow, several arrows, two bows, extra fingers, missing fingers, deformed hands, extra arms, smiling, open mouth, screaming, wide eyes, looking at the viewer, hood up, helmet, bamboo, segmented staff, walking stick, long neck, crowd, second person, pretty, feminine, delicate, androgynous, model, makeup, lipstick, red lips, fur, fur collar, pelt, green leaves, autumn colours, summer, snow, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ },
+ {
+  "file": "p05-ready-s10.png",
+  "shot": "ready",
+  "seed": 10,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.4
+  },
+  "depth": "ready-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "ready-edges.png",
+  "edges_cn": [
+   0.35,
+   0.5
+  ],
+  "init": "ready-paint.png",
+  "denoise": 0.8,
+  "ref": null,
+  "ref_w": null,
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium close-up of a young man from the waist up, three-quarter view, (his head turned to the side, looking warily off to the left past the viewer toward the silent trees, uneasy, brows drawn together, lips pressed, tense:1.3), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, wind-reddened:1.1), medieval peasant clothing, knee-length gray-green wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (a long earth-brown wool cloak hanging from his shoulders:1.1), (holding a plain curved wooden longbow with a thin taut string low across his body in his right hand, the fingers of his left hand resting on the bowstring at the nock of a single arrow, ready but not drawing, the arrow pointing down at the ground:1.2), behind him leafless grey-brown trees and a dark pine out of focus against a pale grey sky, cold crisp dark light, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, drawing the bow, bow drawn, aiming, crossbow, compound bow, several arrows, two bows, extra fingers, missing fingers, deformed hands, extra arms, smiling, open mouth, screaming, wide eyes, looking at the viewer, hood up, helmet, bamboo, segmented staff, walking stick, long neck, crowd, second person, pretty, feminine, delicate, androgynous, model, makeup, lipstick, red lips, fur, fur collar, pelt, green leaves, autumn colours, summer, snow, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ }
+]
