@@ -24,14 +24,6 @@
    "../panels/5-ready/blockout"
   ],
   [
-   "../panels/5-ready/steps/ready-torso2-s3.png",
-   "../panels/5-ready/blockout"
-  ],
-  [
-   "../panels/5-ready/steps/ready-lhand3-s3.png",
-   "../panels/5-ready/blockout"
-  ],
-  [
    "../panels/5-ready/steps/ready-fist2-s4.png",
    "../panels/5-ready/blockout"
   ]
@@ -39,8 +31,6 @@
  "trav": [
   "ready-face",
   "ready-eyes",
-  "ready-torso2",
-  "ready-lhand3",
   "ready-fist2"
  ]
 }
