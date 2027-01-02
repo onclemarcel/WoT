@@ -138,6 +138,46 @@ SHOTS = {
         "cart in the foreground, red clothing, maroon, black hair on the young man, armor, helmet, shield, sword, "
         "green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, "
         "sunset, trees in rows, birch trees")),
+ # panel 7A: Rand's view of the rider, closer (a long lens from his eyes): the top half of the rider over the black
+ # horse's head and ears, the hood at the top third. The user (Jan 2): a close-up, dark, gloomy, spooky, the black
+ # hood, the sky darker as if he absorbed all the rest. The init is the colour guide darkened round him
+ # (grade_init.py -> p7a-paint-dark.png). Block-out tools/scenes/al_thor_farm.py, view "p7a"
+ "p7a": dict(prefix="p07a-rider", w=608, h=1216, grim=0.55, depth="p7a-depth.png", edges="p7a-edges.png",
+   depth_cn=(0.55, 0.6), edges_cn=(0.4, 0.55), init="p7a-paint-dark.png", denoise=0.72,
+   ref="locations/westwood/ref-westwood-near.png", ref_w=(0.2, "style transfer", 1.0),
+   pos=("close-up of a still hooded figure on horseback seen from the front, from the horse's head to the top of the hood, "
+        "(a deep heavy black wool hood pulled far forward, nothing inside it but solid black shadow, an empty hood:1.4), (" + cards.block("rider", "Identity") + ":1.2), (a long heavy pitch black matte wool cloak falling in straight "
+        "still vertical folds from his shoulders over the horse:1.2), (the long head and pricked ears of a jet black horse "
+        "below him, facing the viewer, black coat, black mane, no markings:1.3), (the sky behind him dark and heavy, slate grey storm clouds drained of light, "
+        "darkest around him, as if he swallowed the light:1.25), dark pines and bare trunks fading into gloom on both sides, "
+        "dark, gloomy, spooky, dread, silent, menace, cold, desaturated, deep shadows, ink washes, no highlights"),
+   neg=("text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, "
+        "bright sky, blue sky, sunlight, sunset, warm light, rim light, glow, glowing eyes, red eyes, eyes, visible face, "
+        "skull, mask, teeth, hands, gloves, arms, sword, armor, crown, helmet, spikes, "
+        + cards.avoid("rider") + ", hoodie, sweatshirt, monk, priest, grim reaper, scythe, brown horse, white markings, "
+        "bay horse, chestnut horse, white blaze, white face marking, pale horse, long hair, hair, chin, nose, lips, "
+        "grey cloak, lit cloak, bright clouds, pale patches, tower, spire, ruins, "
+        "several riders, crowd, extra people, woman, castle, village, mountains, snow, green leaves, autumn colours")),
+ # panel 7B: close-up of Rand's face, frightened, the wind in his hair (Ch. 1: he cannot move; the hatred is "for him
+ # above all things"). The MPFB head with the fear expression; his face kept like panel 6's through IP-Adapter on a crop
+ # of it (0.4, linear, ending 0.6: the features carry, the prompt sets the fear). The colour guide's background darkened
+ # as in 7A (grade_init.py -> p7b-paint-dark.png): the rider's gloom reaches him. Block-out al_thor_farm.py, view "p7b"
+ "p7b": dict(prefix="p07b-face", w=1024, h=1024, grim=0.45, depth="p7b-depth.png", edges="p7b-edges.png",
+   depth_cn=(0.55, 0.6), edges_cn=(0.4, 0.55), init="p7b-paint-dark.png", denoise=0.65,
+   ref="panels/7b-face/steps/ref-p06-head.png", ref_w=(0.4, "linear", 0.6),
+   pos=("extreme close-up of a young man's face in three-quarter view, (frozen with fear, grey eyes wide open and staring, "
+        "the whites showing all round, brows raised and drawn together, lips parted, a sharp breath:1.35), ("
+        + cards.block("rand", "Identity") + ":1.1), (a plain ordinary farm boy's face, clean skin:1.1), (grey eyes:1.2), (his short "
+        "shaggy red-brown auburn hair whipped across his forehead by a strong gust:1.25), (dressed: a thick brown wool tunic up to his throat, the earth-brown wool hood of his cloak bunched round "
+        "his neck and shoulders:1.3), (behind him dark bare trunks of a winter forest sunk in deep grey gloom, a dark background:1.2), dark, cold grey light, dread, "
+        "desaturated, ink and watercolour"),
+   neg=("text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, "
+        "smiling, calm, angry, frowning, looking at the viewer, eyes closed, squinting, screaming, tears, "
+        + cards.avoid("rand") + ", woman, girl, feminine, pretty, makeup, lipstick, eyeliner, long hair, black hair, "
+        "blond hair, beard, stubble, hood up, extra faces, extra people, bright sky, warm light, sunset, green leaves, "
+        "autumn colours, snow, blood, wound, cut, scratch, scar, bruise, red marks on the skin, grey hair, white streak in the hair, "
+        "blue eyes, white background, pale background, snowy ground, bare shoulders, bare chest, shirtless, naked, nude, "
+        "bare neck down to the chest, grey clothes, tank top")),
  # REPLACED by "ready" (the user: wrong hand, odd angle; block-out script in archive/). Kept for the log.
  # panel 5: close-up, low angle, Rand's hand on the arrow's nock (Ch. 1: he touches the nock without thinking; the hairs
  # on his arms stir). He wears a coat, so the hairs show on the bare wrist and the back of the hand below the cuff.

@@ -45,6 +45,13 @@ PROMPTS = {
  "back-v1": ("ink and watercolour detail, auburn hair, earth-brown wool cloak and hood, brown wool tunic, a dull black horse "
           "and a long black hooded cloak far down the road, a rock-strewn dirt road, leafless grey-brown trees, dark pines, "
           "pale grey sky, cold dull light, fine ink linework"),
+ # panel 7A (the rider close): materials only; no eyes or face words, or the hood grows them
+ "p7a": ("ink and watercolour detail, heavy matte black wool cloth in still folds, a deep black hood full of shadow, "
+         "a jet black horse's head and mane, dark slate grey storm sky, faint bare trunks in the gloom, dark, gloomy, "
+         "desaturated, no highlights, fine ink linework"),
+ # panel 7B (the user's close-up of Rand's frightened face): materials only
+ "p7b": ("ink and watercolour detail, fair skin, drops of sweat, windblown auburn hair, grey eyes, earth-brown wool hood, "
+         "a thin bowstring, pale bare trunks out of focus, cold dull light, fine ink linework"),
  "front": ("two men in medieval wool cloaks walking toward the viewer beside a shaggy brown cart mare on a forest dirt road, "
            "leafless grey-brown trees, dark pines, fog down the road, cold dull light, fine ink linework, detailed faces"),
 }
@@ -52,6 +59,8 @@ NEG_X = "people, animals, horse, sheep, giant, snow, blurry, smooth, plastic"
 NEGS = {"hand": NEG.replace("people, ", "") + ", face, head, eyes, portrait, person, extra fingers, deformed hand, several arrows, giant, blurry, smooth, plastic",
         "ready": NEG.replace("people, ", "") + ", extra faces, extra fingers, deformed hand, giant, blurry, smooth, plastic",
         "front": NEG.replace("horse, horses, cattle, animals, people, ", "") + ", extra people, giant, snow, blurry, smooth, plastic, deformed face",
+        "p7b": NEG.replace("people, ", "") + ", extra faces, woman, feminine face, makeup, lipstick, blood, giant, blurry, smooth, plastic",
+        "p7a": NEG.replace("horse, horses, cattle, animals, people, ", "") + ", face, eyes, glowing eyes, skull, mask, hair, white markings, bright sky, warm light, glow, giant, snow, blurry, smooth, plastic",
         "back-v1": NEG.replace("horse, horses, cattle, animals, people, ", "") + ", extra people, faces, birds, black clothes on the young man, giant, snow, blurry, smooth, plastic",
         # version 2 shows Rand's face: ban extra faces only, and a woman's face (the tile pass feminises faces)
         "back": NEG.replace("horse, horses, cattle, animals, people, ", "") + ", extra people, extra faces, woman, feminine face, makeup, face on the rider, birds, black clothes on the young man, extra wheels, extra fingers, giant, snow, blurry, smooth, plastic"}

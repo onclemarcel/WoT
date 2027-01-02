@@ -1,0 +1,134 @@
+[
+ {
+  "file": "p07a-rider-s1.png",
+  "shot": "p7a",
+  "seed": 1,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.55
+  },
+  "depth": "p7a-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "p7a-edges.png",
+  "edges_cn": [
+   0.4,
+   0.55
+  ],
+  "init": "p7a-paint-dark.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.2,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a still hooded figure on horseback seen from the front, from the horse's head to the top of the hood, (a deep heavy black wool hood pulled far forward, only darkness inside it, the vaguest outline of a face lost in the shadow:1.35), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (a long heavy matte black wool cloak falling in straight still vertical folds from his shoulders over the horse:1.2), (the long head and pricked ears of a dull black horse below him, facing the viewer:1.15), (the sky behind him dark and heavy, slate grey storm clouds drained of light, darkest around him, as if he swallowed the light:1.25), dark pines and bare trunks fading into gloom on both sides, dark, gloomy, spooky, dread, silent, menace, cold, desaturated, deep shadows, ink washes, no highlights",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, bright sky, blue sky, sunlight, sunset, warm light, rim light, glow, glowing eyes, red eyes, eyes, visible face, skull, mask, teeth, hands, gloves, arms, sword, armor, crown, helmet, spikes, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, hoodie, sweatshirt, monk, priest, grim reaper, scythe, brown horse, white markings, several riders, crowd, extra people, woman, castle, village, mountains, snow, green leaves, autumn colours"
+ },
+ {
+  "file": "p07a-rider-s2.png",
+  "shot": "p7a",
+  "seed": 2,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.55
+  },
+  "depth": "p7a-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "p7a-edges.png",
+  "edges_cn": [
+   0.4,
+   0.55
+  ],
+  "init": "p7a-paint-dark.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.2,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a still hooded figure on horseback seen from the front, from the horse's head to the top of the hood, (a deep heavy black wool hood pulled far forward, only darkness inside it, the vaguest outline of a face lost in the shadow:1.35), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (a long heavy matte black wool cloak falling in straight still vertical folds from his shoulders over the horse:1.2), (the long head and pricked ears of a dull black horse below him, facing the viewer:1.15), (the sky behind him dark and heavy, slate grey storm clouds drained of light, darkest around him, as if he swallowed the light:1.25), dark pines and bare trunks fading into gloom on both sides, dark, gloomy, spooky, dread, silent, menace, cold, desaturated, deep shadows, ink washes, no highlights",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, bright sky, blue sky, sunlight, sunset, warm light, rim light, glow, glowing eyes, red eyes, eyes, visible face, skull, mask, teeth, hands, gloves, arms, sword, armor, crown, helmet, spikes, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, hoodie, sweatshirt, monk, priest, grim reaper, scythe, brown horse, white markings, several riders, crowd, extra people, woman, castle, village, mountains, snow, green leaves, autumn colours"
+ },
+ {
+  "file": "p07a-rider-s3.png",
+  "shot": "p7a",
+  "seed": 3,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.55
+  },
+  "depth": "p7a-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "p7a-edges.png",
+  "edges_cn": [
+   0.4,
+   0.55
+  ],
+  "init": "p7a-paint-dark.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.2,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a still hooded figure on horseback seen from the front, from the horse's head to the top of the hood, (a deep heavy black wool hood pulled far forward, only darkness inside it, the vaguest outline of a face lost in the shadow:1.35), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (a long heavy matte black wool cloak falling in straight still vertical folds from his shoulders over the horse:1.2), (the long head and pricked ears of a dull black horse below him, facing the viewer:1.15), (the sky behind him dark and heavy, slate grey storm clouds drained of light, darkest around him, as if he swallowed the light:1.25), dark pines and bare trunks fading into gloom on both sides, dark, gloomy, spooky, dread, silent, menace, cold, desaturated, deep shadows, ink washes, no highlights",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, bright sky, blue sky, sunlight, sunset, warm light, rim light, glow, glowing eyes, red eyes, eyes, visible face, skull, mask, teeth, hands, gloves, arms, sword, armor, crown, helmet, spikes, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, hoodie, sweatshirt, monk, priest, grim reaper, scythe, brown horse, white markings, several riders, crowd, extra people, woman, castle, village, mountains, snow, green leaves, autumn colours"
+ },
+ {
+  "file": "p07a-rider-s4.png",
+  "shot": "p7a",
+  "seed": 4,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.55
+  },
+  "depth": "p7a-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "p7a-edges.png",
+  "edges_cn": [
+   0.4,
+   0.55
+  ],
+  "init": "p7a-paint-dark.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.2,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, close-up of a still hooded figure on horseback seen from the front, from the horse's head to the top of the hood, (a deep heavy black wool hood pulled far forward, only darkness inside it, the vaguest outline of a face lost in the shadow:1.35), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (a long heavy matte black wool cloak falling in straight still vertical folds from his shoulders over the horse:1.2), (the long head and pricked ears of a dull black horse below him, facing the viewer:1.15), (the sky behind him dark and heavy, slate grey storm clouds drained of light, darkest around him, as if he swallowed the light:1.25), dark pines and bare trunks fading into gloom on both sides, dark, gloomy, spooky, dread, silent, menace, cold, desaturated, deep shadows, ink washes, no highlights",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, bright sky, blue sky, sunlight, sunset, warm light, rim light, glow, glowing eyes, red eyes, eyes, visible face, skull, mask, teeth, hands, gloves, arms, sword, armor, crown, helmet, spikes, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, hoodie, sweatshirt, monk, priest, grim reaper, scythe, brown horse, white markings, several riders, crowd, extra people, woman, castle, village, mountains, snow, green leaves, autumn colours"
+ }
+]

@@ -1,0 +1,23 @@
+{
+ "panel": "p04-front-best.png",
+ "scale": 2,
+ "tile": 1024,
+ "overlap": 192,
+ "seed": 1,
+ "denoise": 0.45,
+ "tile_cn": 0.6,
+ "tile_cn_end": 0.8,
+ "ckpt": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+ "loras": {
+  "ink": 0.7,
+  "grim": 0.3
+ },
+ "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, two men in medieval wool cloaks walking toward the viewer beside a shaggy brown cart mare on a forest dirt road, leafless grey-brown trees, dark pines, fog down the road, cold dull light, fine ink linework, detailed faces",
+ "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, extra people, giant, snow, blurry, smooth, plastic, deformed face",
+ "travellers": [
+  "steps/front-rider-s1.png",
+  "../../locations/al-thor-farm/blockout"
+ ],
+ "trav": "front-rider",
+ "hand_fix": "Rand's hair: tools/hair_colour.py --ellipse 382 1068 92 82 --exclude 335 1055 432 1180 --light 180 --sat 0.2 --like p04-front-best.png (log pass 73)"
+}

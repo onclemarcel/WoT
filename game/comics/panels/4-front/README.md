@@ -1,6 +1,8 @@
 # Panel 4: the travellers from the front, the rider far behind
 
-**Final:** `p04-front-best-2x.png` (1664 x 2432), from `p04-front-best.png`. Log passes 54–63 and 73.
+**Final (Jan 2):** `p04-front-best-2x.png` (1664 x 2432), from `p04-front-best.png` (832 x 1216), the user's own edit of the previous final: the wind flapping both cloaks, the cart showing its barrels (log passes 178–179). The 2x: `$PY -I upscale_tiles.py ../panels/4-front/p04-front-best.png $OUT/2x.png --prompt front --denoise 0.3`, then Rand's hair back to auburn: `$PY -I hair_colour.py $OUT/2x.png ../panels/4-front/p04-front-best-2x.png --ellipse 372 1030 100 66 --exclude 330 1058 452 1175 --light 180 --sat 0.2 --like ../panels/4-front/p04-front-best.png` (from `tools/`).
+
+Before (the previous final, now in `steps/v1/`): `steps/v1/p04-front-best-2x.png` (1664 x 2432), from `steps/v1/p04-front-best.png`. Log passes 54–63 and 73.
 
 Run from `game/comics/tools` with the ComfyUI venv python, `PY=".../ComfyUI/.venv/Scripts/python.exe"`, and `OUT` a scratch folder. Every step writes its settings JSON; the seeds below are the kept ones. The block-outs have changed since some of these steps (see the log), so a re-run gives close but not identical images: the kept images here are the record.
 

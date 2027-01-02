@@ -243,6 +243,30 @@ Ch. 1: Rand glances back; the rider is not more than twenty spans behind, horse 
 | 167 | 2027-01-02 | Only Bela, her harness and the shaft repainted; the painted cart with its barrels and one wheel kept | `back2-bela` | `settings-back2-bela.json` | 1-4 | `6-back/p06-back-best.png` | Seed 2: one cart, Bela's brown flank in dark harness at the edge, the shaft between; the shaft seems to start at the lower barrel rather than the bed |
 | 169 | 2027-01-02 | 2x of panel 6 version 2; the tile prompt rewritten for it (`back`, the old one kept as `back-v1`; "faces" out of the negative, a woman's face in). At 0.3 everything holds but the mouth, closed with darker, fuller lips (the startle lost): the 1x mouth pasted back (`patch_from.py --scale 2 --ellipse 370 568 34 26 --feather 7`) | `upscale_tiles.py --prompt back`, `patch_from.py` | `6-back/p06-back-best-2x-settings.json` | 0.3 | `6-back/p06-back-best-2x.png` (**kept**) | Face, hands, string, rider and cart clean |
 
+## Panel 7A: the rider, close (Jan 2)
+
+Rand's view of panel 6's rider, closer: the top half of him over the horse's head. The user: dark, gloomy, spooky, the black hood, the sky darker as if he absorbed the rest. Folder `7a-rider/`.
+
+| # | Date | What | Script / region | Settings | Seeds | Result | Verdict |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 170 | 2027-01-02 | The colour guide darkened round the rider (new `grade_init.py`), then the base at 0.8 | `render_blockout.py p7a` | `7a-rider/steps/settings-p07a-rider-first.json` | 1-4 | none kept | Dark and right in mood, but a face in the hood (2, 3), glowing eyes (4), a brown horse with a white blaze in all four, spires in the sky (3, 4), a grey cloak |
+| 171 | 2027-01-02 | An empty hood of solid shadow (no "outline of a face"), a jet black horse without markings; bays, blazes, hair, spires in the negative; denoise 0.72 | same | `7a-rider/steps/settings-p07a-rider.json` | 1-6 | `7a-rider/steps/p07a-rider-s2.png` | All darker and the horses black; eye glints in five of six despite the negative. Seed 2: an empty hood, the sky heavy and drained; a white star on the horse |
+| 172 | 2027-01-02 | The star erased; the hair in the hood, the horse's brown glints and the pale patches at the lower edges darkened by pasting graded copies through ellipses (`grade_init.py` + `patch_from.py`) | `erase_line.py`, `grade_init.py`, `patch_from.py` | see README | - | `7a-rider/p07a-rider-best.png` | The user: very good |
+| 173 | 2027-01-02 | 2x at 0.3, a new tile prompt `p7a` (materials only; face, eyes and glow in the negative) | `upscale_tiles.py --prompt p7a` | `7a-rider/p07a-rider-best-2x-settings.json` | 1 | `7a-rider/p07a-rider-best-2x.png` (**kept**) | The hood stays empty; the erased star's patch redrawn as forelock hair |
+
+## Panel 7B: Rand's face, frightened (Jan 2)
+
+Close-up of his face after he meets the rider's look. Folder `7b-face/`.
+
+| # | Date | What | Script / region | Settings | Seeds | Result | Verdict |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 174 | 2027-01-02 | The colour guide's background darkened (`grade_init.py`); his face kept like panel 6's (IP-Adapter 0.4 linear ending 0.6 on a crop of it); denoise 0.75 | `render_blockout.py p7b` | `7b-face/steps/settings-p07b-face-first.json` | 1-6 | none kept | The fear and the face right; bright and snowy, brown hair, blue eyes, blood and scratches on the cheek (from the orange washes on panel 6's crop), a white streak in the hair |
+| 175 | 2027-01-02 | 0.65; red-brown auburn hair and grey eyes stressed, blood, scratches, grey streaks and a white background in the negative | same | `7b-face/steps/settings-p07b-face-second.json` | 1-6 | none kept | Auburn, grey eyes, darker, clean skin; all bare-shouldered (the brown tunic and hood painted as skin) |
+| 176 | 2027-01-02 | The tunic up to his throat and the hood round his neck named (1.3), bare shoulders in the negative | same | `7b-face/steps/settings-p07b-face.json` | 1-6 | `7b-face/steps/p07b-face-s2.png` | Dressed. Seed 2: eyes wide, lips parted, the hair blown; hazel irises, pink lips |
+| 177 | 2027-01-02 | The irises greyed and the lips toned down (graded copies through ellipses) | `grade_init.py`, `patch_from.py` | see README | - | `7b-face/p07b-face-best.png` | Waiting for the user |
+| 178 | 2027-01-02 | The user's own edits, made the new 1x finals (the old finals moved to `steps/`): panel 4, the wind flapping both cloaks and the cart showing its barrels; panel 5, the cloak flapping and the arrow resting on the right hand; panel 6, the cart showing its barrels; panel 7B, a close-up of panel 6's face, the fear carried on, with sweat, the eyes and mouth wider | - | - | - | `4-front/p04-front-best.png` (v1 in `steps/v1/`), `5-ready/p05-ready-best.png` (`steps/v6/`), `6-back/p06-back-best.png` (`steps/v2/`), `7b-face/p07b-face-best.png` (960 x 1024; `steps/v1/`) | Panels 4 and 6 came 1215 px high: the last row repeated. No 2x of any of them yet |
+| 179 | 2027-01-02 | 2x of the user's four edits at 0.3, each checked against its 1x: panel 4, Rand's hair browned (put back with `hair_colour.py`, as in pass 73); panel 5 clean; panel 6, a faint face drawn in the rider's hood (the 1x hood pasted back); 7B, a new tile prompt `p7b`, the sweat drops softened (pasted back) | `upscale_tiles.py`, `hair_colour.py`, `patch_from.py` | each panel's `*-2x-settings.json` | 1 | `4-front/p04-front-best-2x.png`, `5-ready/p05-ready-best-2x.png`, `6-back/p06-back-best-2x.png`, `7b-face/p07b-face-best-2x.png` (**kept**) | Faces, hands and the rider hold at 0.3; small features still drift (hair colour, a face in a hood, droplets): paste them back from the 1x |
+
 ## Lessons
 
 - SDXL mixes attributes between two people in one prompt: generate the layout first, then repaint each person in his own crop.
@@ -345,3 +369,7 @@ Ch. 1: Rand glances back; the rider is not more than twenty spans behind, horse 
 - An empty patch of sky repainted at 0.6 grows a castle: keep it light (0.4) over a strong prefill, with buildings in the negative.
 - A heap of round lumps in a block-out (barrels end-on, sacks) next to a horse is painted as another horse's rump: model a load as barrels (hooped cylinders), or keep a load the painting already drew well and repaint only what is wrong around it.
 - The tile pass at 0.45 softens a close face toward a woman's (brows, lips); at 0.3 it adds texture and keeps the features. Start close-ups at 0.3, and paste back from the 1x (`patch_from.py --scale 2`) any small feature that still drifts, rather than zooming it again.
+- "The vaguest outline of a face" in a prompt paints a face in the hood: ask for an empty hood of solid shadow. Eye glints come anyway in most seeds; pick a seed without them.
+- To darken a part of a painting without a new pass, grade a copy of the whole picture (`grade_init.py` with no kept materials) and paste it through a soft ellipse (`patch_from.py`): the brushwork stays.
+- A reference crop carries its stray washes: orange marks on panel 6's neck became blood on 7B's cheek. Put blood and scratches in the negative, or clean the crop.
+- Clothes at the bottom edge of a close-up are painted as bare skin unless the prompt names them (tunic up to the throat, hood round the neck) and bans bare shoulders.

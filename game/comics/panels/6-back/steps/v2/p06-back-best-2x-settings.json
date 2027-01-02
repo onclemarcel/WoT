@@ -1,0 +1,32 @@
+{
+ "panel": "p06-back-best.png",
+ "scale": 2,
+ "tile": 1024,
+ "overlap": 192,
+ "seed": 1,
+ "denoise": 0.3,
+ "tile_cn": 0.6,
+ "tile_cn_end": 0.8,
+ "ckpt": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+ "loras": {
+  "ink": 0.7,
+  "grim": 0.3
+ },
+ "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, ink and watercolour detail, fair skin, windblown auburn hair, earth-brown wool cloak blown by the wind, brown wool tunic with long sleeves, a plain wooden longbow, a thin bowstring, a dull black horse and a long black hooded cloak down the road, wooden barrels on a cart, a brown mare's flank, a rock-strewn dirt road, leafless grey-brown trees, warm cream sky, cold wind, fine ink linework",
+ "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, extra people, extra faces, woman, feminine face, makeup, face on the rider, birds, black clothes on the young man, extra wheels, extra fingers, giant, snow, blurry, smooth, plastic",
+ "travellers": null,
+ "trav": null,
+ "after": {
+  "tool": "patch_from.py",
+  "src": "p06-back-best.png",
+  "scale": 2,
+  "ellipse": [
+   370,
+   568,
+   34,
+   26
+  ],
+  "feather": 7,
+  "why": "the tile pass closed the startled mouth and darkened the lips"
+ }
+}

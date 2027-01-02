@@ -1,0 +1,200 @@
+[
+ {
+  "file": "p07b-face-s1.png",
+  "shot": "p7b",
+  "seed": 1,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "p7b-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "p7b-edges.png",
+  "edges_cn": [
+   0.4,
+   0.55
+  ],
+  "init": "p7b-paint-dark.png",
+  "denoise": 0.75,
+  "ref": "panels/7b-face/steps/ref-p06-head.png",
+  "ref_w": [
+   0.4,
+   "linear",
+   0.6
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, extreme close-up of a young man's face in three-quarter view, (frozen with fear, grey eyes wide open and staring, the whites showing all round, brows raised and drawn together, lips parted, a sharp breath:1.35), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, pale with fear:1.1), (his short shaggy auburn hair whipped across his forehead by a strong gust:1.25), the earth-brown wool hood of his cloak round his neck, behind him dark bare trunks of a winter forest in cold gloom, dark, cold grey light, dread, desaturated, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, smiling, calm, angry, frowning, looking at the viewer, eyes closed, squinting, screaming, tears, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green, woman, girl, feminine, pretty, makeup, lipstick, eyeliner, long hair, black hair, blond hair, beard, stubble, hood up, extra faces, extra people, bright sky, warm light, sunset, green leaves, autumn colours, snow"
+ },
+ {
+  "file": "p07b-face-s2.png",
+  "shot": "p7b",
+  "seed": 2,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "p7b-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "p7b-edges.png",
+  "edges_cn": [
+   0.4,
+   0.55
+  ],
+  "init": "p7b-paint-dark.png",
+  "denoise": 0.75,
+  "ref": "panels/7b-face/steps/ref-p06-head.png",
+  "ref_w": [
+   0.4,
+   "linear",
+   0.6
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, extreme close-up of a young man's face in three-quarter view, (frozen with fear, grey eyes wide open and staring, the whites showing all round, brows raised and drawn together, lips parted, a sharp breath:1.35), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, pale with fear:1.1), (his short shaggy auburn hair whipped across his forehead by a strong gust:1.25), the earth-brown wool hood of his cloak round his neck, behind him dark bare trunks of a winter forest in cold gloom, dark, cold grey light, dread, desaturated, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, smiling, calm, angry, frowning, looking at the viewer, eyes closed, squinting, screaming, tears, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green, woman, girl, feminine, pretty, makeup, lipstick, eyeliner, long hair, black hair, blond hair, beard, stubble, hood up, extra faces, extra people, bright sky, warm light, sunset, green leaves, autumn colours, snow"
+ },
+ {
+  "file": "p07b-face-s3.png",
+  "shot": "p7b",
+  "seed": 3,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "p7b-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "p7b-edges.png",
+  "edges_cn": [
+   0.4,
+   0.55
+  ],
+  "init": "p7b-paint-dark.png",
+  "denoise": 0.75,
+  "ref": "panels/7b-face/steps/ref-p06-head.png",
+  "ref_w": [
+   0.4,
+   "linear",
+   0.6
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, extreme close-up of a young man's face in three-quarter view, (frozen with fear, grey eyes wide open and staring, the whites showing all round, brows raised and drawn together, lips parted, a sharp breath:1.35), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, pale with fear:1.1), (his short shaggy auburn hair whipped across his forehead by a strong gust:1.25), the earth-brown wool hood of his cloak round his neck, behind him dark bare trunks of a winter forest in cold gloom, dark, cold grey light, dread, desaturated, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, smiling, calm, angry, frowning, looking at the viewer, eyes closed, squinting, screaming, tears, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green, woman, girl, feminine, pretty, makeup, lipstick, eyeliner, long hair, black hair, blond hair, beard, stubble, hood up, extra faces, extra people, bright sky, warm light, sunset, green leaves, autumn colours, snow"
+ },
+ {
+  "file": "p07b-face-s4.png",
+  "shot": "p7b",
+  "seed": 4,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "p7b-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "p7b-edges.png",
+  "edges_cn": [
+   0.4,
+   0.55
+  ],
+  "init": "p7b-paint-dark.png",
+  "denoise": 0.75,
+  "ref": "panels/7b-face/steps/ref-p06-head.png",
+  "ref_w": [
+   0.4,
+   "linear",
+   0.6
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, extreme close-up of a young man's face in three-quarter view, (frozen with fear, grey eyes wide open and staring, the whites showing all round, brows raised and drawn together, lips parted, a sharp breath:1.35), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, pale with fear:1.1), (his short shaggy auburn hair whipped across his forehead by a strong gust:1.25), the earth-brown wool hood of his cloak round his neck, behind him dark bare trunks of a winter forest in cold gloom, dark, cold grey light, dread, desaturated, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, smiling, calm, angry, frowning, looking at the viewer, eyes closed, squinting, screaming, tears, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green, woman, girl, feminine, pretty, makeup, lipstick, eyeliner, long hair, black hair, blond hair, beard, stubble, hood up, extra faces, extra people, bright sky, warm light, sunset, green leaves, autumn colours, snow"
+ },
+ {
+  "file": "p07b-face-s5.png",
+  "shot": "p7b",
+  "seed": 5,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "p7b-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "p7b-edges.png",
+  "edges_cn": [
+   0.4,
+   0.55
+  ],
+  "init": "p7b-paint-dark.png",
+  "denoise": 0.75,
+  "ref": "panels/7b-face/steps/ref-p06-head.png",
+  "ref_w": [
+   0.4,
+   "linear",
+   0.6
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, extreme close-up of a young man's face in three-quarter view, (frozen with fear, grey eyes wide open and staring, the whites showing all round, brows raised and drawn together, lips parted, a sharp breath:1.35), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, pale with fear:1.1), (his short shaggy auburn hair whipped across his forehead by a strong gust:1.25), the earth-brown wool hood of his cloak round his neck, behind him dark bare trunks of a winter forest in cold gloom, dark, cold grey light, dread, desaturated, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, smiling, calm, angry, frowning, looking at the viewer, eyes closed, squinting, screaming, tears, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green, woman, girl, feminine, pretty, makeup, lipstick, eyeliner, long hair, black hair, blond hair, beard, stubble, hood up, extra faces, extra people, bright sky, warm light, sunset, green leaves, autumn colours, snow"
+ },
+ {
+  "file": "p07b-face-s6.png",
+  "shot": "p7b",
+  "seed": 6,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "p7b-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "p7b-edges.png",
+  "edges_cn": [
+   0.4,
+   0.55
+  ],
+  "init": "p7b-paint-dark.png",
+  "denoise": 0.75,
+  "ref": "panels/7b-face/steps/ref-p06-head.png",
+  "ref_w": [
+   0.4,
+   "linear",
+   0.6
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, extreme close-up of a young man's face in three-quarter view, (frozen with fear, grey eyes wide open and staring, the whites showing all round, brows raised and drawn together, lips parted, a sharp breath:1.35), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, pale with fear:1.1), (his short shaggy auburn hair whipped across his forehead by a strong gust:1.25), the earth-brown wool hood of his cloak round his neck, behind him dark bare trunks of a winter forest in cold gloom, dark, cold grey light, dread, desaturated, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, smiling, calm, angry, frowning, looking at the viewer, eyes closed, squinting, screaming, tears, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green, woman, girl, feminine, pretty, makeup, lipstick, eyeliner, long hair, black hair, blond hair, beard, stubble, hood up, extra faces, extra people, bright sky, warm light, sunset, green leaves, autumn colours, snow"
+ }
+]
