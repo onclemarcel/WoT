@@ -1,0 +1,178 @@
+[
+ {
+  "region": "back2-cloak2",
+  "seed": 1,
+  "base": "best1.png",
+  "view": "backwind",
+  "box": [
+   0,
+   420,
+   460,
+   1100
+  ],
+  "size": [
+   704,
+   1040
+  ],
+  "denoise": 0.72,
+  "grim": 0.4,
+  "grow": 11,
+  "depth_cn": [
+   0.45,
+   0.6
+  ],
+  "edges_cn": [
+   0.35,
+   0.55
+  ],
+  "paint_norm": true,
+  "pos": "(a long heavy earth-brown wool cloak blown out sideways to the left by a strong gust, billowing up behind a young man's right shoulder beside his head, flapping, deep wind-blown folds, its ragged edge streaming out of the picture to the left:1.4), his brown wool tunic sleeve in front of it, bare grey trees and pale misty sky behind, ink and watercolour, cold grey light",
+  "neg": "(second face, face, head, person, woman:1.4), hand, wings, bird, flag, banner, smoke, fire, fur, red cloth, hanging still",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "cloak": [
+    112,
+    80,
+    56
+   ]
+  },
+  "mats": [
+   "cloak"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (a long heavy earth-brown wool cloak blown out sideways to the left by a strong gust, billowing up behind a young man's right shoulder beside his head, flapping, deep wind-blown folds, its ragged edge streaming out of the picture to the left:1.4), his brown wool tunic sleeve in front of it, bare grey trees and pale misty sky behind, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (second face, face, head, person, woman:1.4), hand, wings, bird, flag, banner, smoke, fire, fur, red cloth, hanging still"
+ },
+ {
+  "region": "back2-cloak2",
+  "seed": 2,
+  "base": "best1.png",
+  "view": "backwind",
+  "box": [
+   0,
+   420,
+   460,
+   1100
+  ],
+  "size": [
+   704,
+   1040
+  ],
+  "denoise": 0.72,
+  "grim": 0.4,
+  "grow": 11,
+  "depth_cn": [
+   0.45,
+   0.6
+  ],
+  "edges_cn": [
+   0.35,
+   0.55
+  ],
+  "paint_norm": true,
+  "pos": "(a long heavy earth-brown wool cloak blown out sideways to the left by a strong gust, billowing up behind a young man's right shoulder beside his head, flapping, deep wind-blown folds, its ragged edge streaming out of the picture to the left:1.4), his brown wool tunic sleeve in front of it, bare grey trees and pale misty sky behind, ink and watercolour, cold grey light",
+  "neg": "(second face, face, head, person, woman:1.4), hand, wings, bird, flag, banner, smoke, fire, fur, red cloth, hanging still",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "cloak": [
+    112,
+    80,
+    56
+   ]
+  },
+  "mats": [
+   "cloak"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (a long heavy earth-brown wool cloak blown out sideways to the left by a strong gust, billowing up behind a young man's right shoulder beside his head, flapping, deep wind-blown folds, its ragged edge streaming out of the picture to the left:1.4), his brown wool tunic sleeve in front of it, bare grey trees and pale misty sky behind, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (second face, face, head, person, woman:1.4), hand, wings, bird, flag, banner, smoke, fire, fur, red cloth, hanging still"
+ },
+ {
+  "region": "back2-cloak2",
+  "seed": 3,
+  "base": "best1.png",
+  "view": "backwind",
+  "box": [
+   0,
+   420,
+   460,
+   1100
+  ],
+  "size": [
+   704,
+   1040
+  ],
+  "denoise": 0.72,
+  "grim": 0.4,
+  "grow": 11,
+  "depth_cn": [
+   0.45,
+   0.6
+  ],
+  "edges_cn": [
+   0.35,
+   0.55
+  ],
+  "paint_norm": true,
+  "pos": "(a long heavy earth-brown wool cloak blown out sideways to the left by a strong gust, billowing up behind a young man's right shoulder beside his head, flapping, deep wind-blown folds, its ragged edge streaming out of the picture to the left:1.4), his brown wool tunic sleeve in front of it, bare grey trees and pale misty sky behind, ink and watercolour, cold grey light",
+  "neg": "(second face, face, head, person, woman:1.4), hand, wings, bird, flag, banner, smoke, fire, fur, red cloth, hanging still",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "cloak": [
+    112,
+    80,
+    56
+   ]
+  },
+  "mats": [
+   "cloak"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (a long heavy earth-brown wool cloak blown out sideways to the left by a strong gust, billowing up behind a young man's right shoulder beside his head, flapping, deep wind-blown folds, its ragged edge streaming out of the picture to the left:1.4), his brown wool tunic sleeve in front of it, bare grey trees and pale misty sky behind, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (second face, face, head, person, woman:1.4), hand, wings, bird, flag, banner, smoke, fire, fur, red cloth, hanging still"
+ },
+ {
+  "region": "back2-cloak2",
+  "seed": 4,
+  "base": "best1.png",
+  "view": "backwind",
+  "box": [
+   0,
+   420,
+   460,
+   1100
+  ],
+  "size": [
+   704,
+   1040
+  ],
+  "denoise": 0.72,
+  "grim": 0.4,
+  "grow": 11,
+  "depth_cn": [
+   0.45,
+   0.6
+  ],
+  "edges_cn": [
+   0.35,
+   0.55
+  ],
+  "paint_norm": true,
+  "pos": "(a long heavy earth-brown wool cloak blown out sideways to the left by a strong gust, billowing up behind a young man's right shoulder beside his head, flapping, deep wind-blown folds, its ragged edge streaming out of the picture to the left:1.4), his brown wool tunic sleeve in front of it, bare grey trees and pale misty sky behind, ink and watercolour, cold grey light",
+  "neg": "(second face, face, head, person, woman:1.4), hand, wings, bird, flag, banner, smoke, fire, fur, red cloth, hanging still",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "cloak": [
+    112,
+    80,
+    56
+   ]
+  },
+  "mats": [
+   "cloak"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (a long heavy earth-brown wool cloak blown out sideways to the left by a strong gust, billowing up behind a young man's right shoulder beside his head, flapping, deep wind-blown folds, its ragged edge streaming out of the picture to the left:1.4), his brown wool tunic sleeve in front of it, bare grey trees and pale misty sky behind, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (second face, face, head, person, woman:1.4), hand, wings, bird, flag, banner, smoke, fire, fur, red cloth, hanging still"
+ }
+]

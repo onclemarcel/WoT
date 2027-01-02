@@ -36,19 +36,36 @@ PROMPTS = {
  "ready": ("ink and watercolour detail, fair skin, auburn hair, earth-brown wool cloak and hood, laced brown wool "
            "tunic (brown as in panel 4, the user's note), a plain wooden longbow, an arrow with grey fletching, a thin bowstring, leafless grey-brown trees, pale grey sky, cold dull light, "
            "fine ink linework"),
+ # panel 6 (Rand from behind, the rider down the road): materials only; no birds (panel 5's caption: "No birds")
+ # panel 6 version 2 (Rand facing us, startled, the cloak blown; the rider behind him, the cart at the right): materials only
+ "back": ("ink and watercolour detail, fair skin, windblown auburn hair, earth-brown wool cloak blown by the wind, brown "
+          "wool tunic with long sleeves, a plain wooden longbow, a thin bowstring, a dull black horse and a long black "
+          "hooded cloak down the road, wooden barrels on a cart, a brown mare's flank, a rock-strewn dirt road, leafless "
+          "grey-brown trees, warm cream sky, cold wind, fine ink linework"),
+ "back-v1": ("ink and watercolour detail, auburn hair, earth-brown wool cloak and hood, brown wool tunic, a dull black horse "
+          "and a long black hooded cloak far down the road, a rock-strewn dirt road, leafless grey-brown trees, dark pines, "
+          "pale grey sky, cold dull light, fine ink linework"),
  "front": ("two men in medieval wool cloaks walking toward the viewer beside a shaggy brown cart mare on a forest dirt road, "
            "leafless grey-brown trees, dark pines, fog down the road, cold dull light, fine ink linework, detailed faces"),
 }
 NEG_X = "people, animals, horse, sheep, giant, snow, blurry, smooth, plastic"
 NEGS = {"hand": NEG.replace("people, ", "") + ", face, head, eyes, portrait, person, extra fingers, deformed hand, several arrows, giant, blurry, smooth, plastic",
         "ready": NEG.replace("people, ", "") + ", extra faces, extra fingers, deformed hand, giant, blurry, smooth, plastic",
-        "front": NEG.replace("horse, horses, cattle, animals, people, ", "") + ", extra people, giant, snow, blurry, smooth, plastic, deformed face"}
+        "front": NEG.replace("horse, horses, cattle, animals, people, ", "") + ", extra people, giant, snow, blurry, smooth, plastic, deformed face",
+        "back-v1": NEG.replace("horse, horses, cattle, animals, people, ", "") + ", extra people, faces, birds, black clothes on the young man, giant, snow, blurry, smooth, plastic",
+        # version 2 shows Rand's face: ban extra faces only, and a woman's face (the tile pass feminises faces)
+        "back": NEG.replace("horse, horses, cattle, animals, people, ", "") + ", extra people, extra faces, woman, feminine face, makeup, face on the rider, birds, black clothes on the young man, extra wheels, extra fingers, giant, snow, blurry, smooth, plastic"}
 # the travellers' zoomed repaint: its panel box, the block-out view of its mask, the shadow strength and whether the
 # shadows fade before the box edge (as repaint_blockout_region.py, regions eagle-travellers and road-travellers)
 TRAV = {"eagle": dict(box=(764, 495, 812, 525), view="travellers", grow=11, shadow=0.45, fade=False),
         "road": dict(box=(588, 460, 728, 572), view="roadtrav", grow=9, shadow=0.35, fade=True, haze=0.22),
         # panel 4's rider (region front-rider): a whole-panel view, so its mats are cropped to the box; no shadows
         "front-rider": dict(box=(274, 540, 374, 640), view="front", crop=True, mats=["rider"], grow=5, shadow=0.0, fade=False, haze=0.45),
+        # panel 6's rider (region back-rider), the same way, without haze (he is seen clearly)
+        "back-rider": dict(box=(200, 470, 370, 720), view="back", crop=True, mats=["rider"], grow=5, shadow=0.0, fade=False),
+        # panel 6's head (region back-head, its raw zoom): the tile pass gave him a woman's hair, tied up
+        "back-head": dict(box=(590, 560, 810, 800), view="back", crop=True, mats=["hair_rand", "skin"], grow=21, blur=8,
+                          edge_fade=16, shadow=0.0, fade=False),
         # panel 5's face (region ready-face, its raw zoom): the tile pass made it a woman's; same mask as the region
         # (grow 41, blur 8, faded before the box edge) and the same halo filter
         "ready-face": dict(box=(200, 110, 520, 450), view="ready", crop=True, mats=["skin", "hair_rand"], grow=41, blur=8,

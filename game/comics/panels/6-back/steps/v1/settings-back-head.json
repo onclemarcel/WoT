@@ -1,0 +1,116 @@
+[
+ {
+  "region": "back-head",
+  "seed": 1,
+  "base": "p1.png",
+  "view": "back",
+  "box": [
+   590,
+   560,
+   810,
+   800
+  ],
+  "size": [
+   880,
+   960
+  ],
+  "denoise": 0.35,
+  "grim": 0.35,
+  "grow": 21,
+  "depth_cn": [
+   0.3,
+   0.5
+  ],
+  "edges_cn": [
+   0.2,
+   0.4
+  ],
+  "pos": "seen from behind, the back of a young man's head, (short shaggy boyish chestnut-auburn hair, tousled by the wind:1.3), the nape of his neck, his ear, the earth-brown wool hood of his cloak down on his shoulders, cold grey light",
+  "neg": "(woman, girl, long hair, hair tied up, bun, ponytail:1.4), face, black hood, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "hair_rand",
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from behind, the back of a young man's head, (short shaggy boyish chestnut-auburn hair, tousled by the wind:1.3), the nape of his neck, his ear, the earth-brown wool hood of his cloak down on his shoulders, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (woman, girl, long hair, hair tied up, bun, ponytail:1.4), face, black hood, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ },
+ {
+  "region": "back-head",
+  "seed": 2,
+  "base": "p1.png",
+  "view": "back",
+  "box": [
+   590,
+   560,
+   810,
+   800
+  ],
+  "size": [
+   880,
+   960
+  ],
+  "denoise": 0.35,
+  "grim": 0.35,
+  "grow": 21,
+  "depth_cn": [
+   0.3,
+   0.5
+  ],
+  "edges_cn": [
+   0.2,
+   0.4
+  ],
+  "pos": "seen from behind, the back of a young man's head, (short shaggy boyish chestnut-auburn hair, tousled by the wind:1.3), the nape of his neck, his ear, the earth-brown wool hood of his cloak down on his shoulders, cold grey light",
+  "neg": "(woman, girl, long hair, hair tied up, bun, ponytail:1.4), face, black hood, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "hair_rand",
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from behind, the back of a young man's head, (short shaggy boyish chestnut-auburn hair, tousled by the wind:1.3), the nape of his neck, his ear, the earth-brown wool hood of his cloak down on his shoulders, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (woman, girl, long hair, hair tied up, bun, ponytail:1.4), face, black hood, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ },
+ {
+  "region": "back-head",
+  "seed": 3,
+  "base": "p1.png",
+  "view": "back",
+  "box": [
+   590,
+   560,
+   810,
+   800
+  ],
+  "size": [
+   880,
+   960
+  ],
+  "denoise": 0.35,
+  "grim": 0.35,
+  "grow": 21,
+  "depth_cn": [
+   0.3,
+   0.5
+  ],
+  "edges_cn": [
+   0.2,
+   0.4
+  ],
+  "pos": "seen from behind, the back of a young man's head, (short shaggy boyish chestnut-auburn hair, tousled by the wind:1.3), the nape of his neck, his ear, the earth-brown wool hood of his cloak down on his shoulders, cold grey light",
+  "neg": "(woman, girl, long hair, hair tied up, bun, ponytail:1.4), face, black hood, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "hair_rand",
+   "skin"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from behind, the back of a young man's head, (short shaggy boyish chestnut-auburn hair, tousled by the wind:1.3), the nape of his neck, his ear, the earth-brown wool hood of his cloak down on his shoulders, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (woman, girl, long hair, hair tied up, bun, ponytail:1.4), face, black hood, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ }
+]

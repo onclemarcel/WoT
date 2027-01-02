@@ -91,6 +91,53 @@ SHOTS = {
         "deformed hands, extra arms, smiling, open mouth, screaming, wide eyes, looking at the viewer, hood up, helmet, "
         "bamboo, segmented staff, walking stick, long neck, crowd, second person, pretty, feminine, delicate, androgynous, model, makeup, lipstick, red lips, fur, fur collar, pelt, "
         "green leaves, autumn colours, summer, snow, " + cards.avoid("rand"))),
+ # panel 6, version 2 (Jan 1-2, the user's notes on the clay): Rand faces us on the image left, from the hip up, in
+ # panel 5's pose (the bow low in both hands, the left fingers on the string at the nock, the wrist straight); only
+ # his head turns, to his left, looking back past the cart at the rider in the middle of the road, some 6 m behind its
+ # tail, coming straight at them. The north wind blows Rand's hair and cloak to the image left; the rider's cloak
+ # hangs still. Block-out tools/scenes/al_thor_farm.py, view "back"
+ "back": dict(prefix="p06-back", w=832, h=1216, grim=0.45, depth="back-depth.png", edges="back-edges.png",
+   depth_cn=(0.55, 0.6), edges_cn=(0.42, 0.55), init="back-paint.png", denoise=0.8,
+   ref="locations/westwood/ref-westwood-near.png", ref_w=(0.25, "style transfer", 1.0),
+   pos=("medium shot of a young man from the hip up on the left of the picture, his body facing the viewer, (his head "
+        "turned sharply to the side, looking back over his left shoulder, startled, eyes wide, lips parted:1.3), ("
+        + cards.block("rand", "Identity") + ":1.1), (a plain ordinary farm boy's face, wind-reddened:1.1), "
+        + cards.block("rand", "Clothes, Ch. 1–4") + ", (long wool sleeves down to his wrists:1.2), (his hair and his long earth-brown wool cloak blown to the left by "
+        "a strong gust:1.2), (holding a plain wooden longbow low across his body in his right hand, the fingers of his "
+        "left hand hooked on the bowstring at the nock of a single arrow, not drawing:1.15), "
+        "(close behind him on the right the lumpy grain sacks and barrels of a farm cart's load, the cart's wooden bed and shaft:1.2), "
+        "(far behind down the middle of a rock-strewn forest dirt road, a faceless black shape coming straight toward the viewer, a "
+        "hooded rider wrapped in a long black cloak that covers him and hangs over the horse's flanks:1.3), ("
+        + cards.block("rider", "Identity") + ":1.2), (the rider's cloak heavy as stone, not moved by the wind:1.1), "
+        "leafless grey-brown trees, dark clumps of pines and a few pale dead trees on both sides of the road, thin grey "
+        "haze, cold crisp dark grey light, ominous, desaturated, silent"),
+   neg=("text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, "
+        "looking at the viewer, back view, from behind, smiling, hood up on the young man, drawing the bow, aiming, "
+        "bare arms, short sleeves, sleeveless, bare forearms, boulders, big rocks in the foreground, "
+        "hat, blue clothing, visible face on the rider, rider's legs showing, saddle, reins, "
+        "extra fingers, missing fingers, deformed hands, extra arms, two bows, several arrows, "
+        + cards.avoid("rand") + ", " + cards.avoid("rider") + ", brown horse, bay horse, several riders, crowd, "
+        "extra people, woman, child, pretty, feminine, makeup, lipstick, fur collar, "
+        "green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, "
+        "sunset, trees in rows, birch trees")),
+ # version 1 (superseded Jan 1): over Rand's shoulder, looking back west down the road. Its block-out is gone (the
+ # scene changed); kept for the log
+ "back-v1": dict(prefix="p06-back", w=832, h=1216, grim=0.45, depth="back-depth.png", edges="back-edges.png",
+   depth_cn=(0.55, 0.6), edges_cn=(0.3, 0.45), init="back-paint.png", denoise=0.8,
+   ref="locations/westwood/ref-westwood-near.png", ref_w=(0.25, "style transfer", 1.0),
+   pos=("over-the-shoulder view from behind a young man, (seen from behind, the back of his head and his shoulder in the "
+        "right foreground:1.2), short shaggy chestnut-auburn hair, (his long earth-brown hooded wool cloak streaming "
+        "sideways to the left in a strong gust, all folds and motion:1.3), brown wool tunic, "
+        "(looking back down a rock-strewn forest dirt road at a rider on a tall black horse some way behind, facing him:1.3), ("
+        + cards.block("rider", "Identity") + ":1.2), (the rider's cloak heavy as stone, not moved by the wind:1.1), "
+        "leafless grey-brown trees, dark clumps of pines and a few pale dead trees on both sides of the road, thin grey "
+        "haze, strong cold wind, early spring that feels like winter, crisp dark grey light, ominous, desaturated, silent"),
+   neg=("text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, "
+        "his face, the young man's face toward the viewer, looking at the viewer, hood up on the young man, "
+        + cards.avoid("rider") + ", brown horse, bay horse, several riders, crowd, extra people, woman, child, "
+        "cart in the foreground, red clothing, maroon, black hair on the young man, armor, helmet, shield, sword, "
+        "green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, "
+        "sunset, trees in rows, birch trees")),
  # REPLACED by "ready" (the user: wrong hand, odd angle; block-out script in archive/). Kept for the log.
  # panel 5: close-up, low angle, Rand's hand on the arrow's nock (Ch. 1: he touches the nock without thinking; the hairs
  # on his arms stir). He wears a coat, so the hairs show on the bare wrist and the back of the hand below the cuff.

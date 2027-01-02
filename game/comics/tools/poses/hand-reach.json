@@ -1,0 +1,8 @@
+{"side": "L",
+ "body": {"gender": 1.0, "age": 0.5, "muscle": 0.55, "weight": 0.45, "height": 1.0},
+ "bones": {"finger2-1": [10, 0, 0], "finger2-2": [25, 0, 0], "finger2-3": [15, 0, 0],
+           "finger3-1": [12, 0, 0], "finger3-2": [30, 0, 0], "finger3-3": [18, 0, 0],
+           "finger4-1": [15, 0, 0], "finger4-2": [35, 0, 0], "finger4-3": [20, 0, 0],
+           "finger5-1": [18, 0, 0], "finger5-2": [40, 0, 0], "finger5-3": [22, 0, 0],
+           "finger1-1": [10, 0, -10], "finger1-2": [0, 0, 10], "finger1-3": [0, 0, 10]},
+ "note": "Panel 7C: the left hand reaching out, open, the fingers a little curled, about to close on a strap of Bela's harness; the thumb apart."}

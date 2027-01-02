@@ -1,0 +1,200 @@
+[
+ {
+  "file": "p06-back-s1.png",
+  "shot": "back",
+  "seed": 1,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "back-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "back-edges.png",
+  "edges_cn": [
+   0.42,
+   0.55
+  ],
+  "init": "back-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a young man from the hip up on the left of the picture, his body facing the viewer, (his head turned sharply to the side, looking back over his left shoulder, startled, eyes wide, lips parted:1.3), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, wind-reddened:1.1), medieval peasant clothing, knee-length brown wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (long wool sleeves down to his wrists:1.2), (his hair and his long earth-brown wool cloak blown to the left by a strong gust:1.2), (holding a plain wooden longbow low across his body in his right hand, the fingers of his left hand hooked on the bowstring at the nock of a single arrow, not drawing:1.15), (close behind him on the right the lumpy grain sacks and barrels of a farm cart's load, the cart's wooden bed and shaft:1.2), (far behind down the middle of a rock-strewn forest dirt road, a faceless black shape coming straight toward the viewer, a hooded rider wrapped in a long black cloak that covers him and hangs over the horse's flanks:1.3), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider's cloak heavy as stone, not moved by the wind:1.1), leafless grey-brown trees, dark clumps of pines and a few pale dead trees on both sides of the road, thin grey haze, cold crisp dark grey light, ominous, desaturated, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, looking at the viewer, back view, from behind, smiling, hood up on the young man, drawing the bow, aiming, bare arms, short sleeves, sleeveless, bare forearms, boulders, big rocks in the foreground, hat, blue clothing, visible face on the rider, rider's legs showing, saddle, reins, extra fingers, missing fingers, deformed hands, extra arms, two bows, several arrows, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, brown horse, bay horse, several riders, crowd, extra people, woman, child, pretty, feminine, makeup, lipstick, fur collar, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ },
+ {
+  "file": "p06-back-s2.png",
+  "shot": "back",
+  "seed": 2,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "back-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "back-edges.png",
+  "edges_cn": [
+   0.42,
+   0.55
+  ],
+  "init": "back-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a young man from the hip up on the left of the picture, his body facing the viewer, (his head turned sharply to the side, looking back over his left shoulder, startled, eyes wide, lips parted:1.3), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, wind-reddened:1.1), medieval peasant clothing, knee-length brown wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (long wool sleeves down to his wrists:1.2), (his hair and his long earth-brown wool cloak blown to the left by a strong gust:1.2), (holding a plain wooden longbow low across his body in his right hand, the fingers of his left hand hooked on the bowstring at the nock of a single arrow, not drawing:1.15), (close behind him on the right the lumpy grain sacks and barrels of a farm cart's load, the cart's wooden bed and shaft:1.2), (far behind down the middle of a rock-strewn forest dirt road, a faceless black shape coming straight toward the viewer, a hooded rider wrapped in a long black cloak that covers him and hangs over the horse's flanks:1.3), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider's cloak heavy as stone, not moved by the wind:1.1), leafless grey-brown trees, dark clumps of pines and a few pale dead trees on both sides of the road, thin grey haze, cold crisp dark grey light, ominous, desaturated, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, looking at the viewer, back view, from behind, smiling, hood up on the young man, drawing the bow, aiming, bare arms, short sleeves, sleeveless, bare forearms, boulders, big rocks in the foreground, hat, blue clothing, visible face on the rider, rider's legs showing, saddle, reins, extra fingers, missing fingers, deformed hands, extra arms, two bows, several arrows, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, brown horse, bay horse, several riders, crowd, extra people, woman, child, pretty, feminine, makeup, lipstick, fur collar, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ },
+ {
+  "file": "p06-back-s3.png",
+  "shot": "back",
+  "seed": 3,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "back-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "back-edges.png",
+  "edges_cn": [
+   0.42,
+   0.55
+  ],
+  "init": "back-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a young man from the hip up on the left of the picture, his body facing the viewer, (his head turned sharply to the side, looking back over his left shoulder, startled, eyes wide, lips parted:1.3), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, wind-reddened:1.1), medieval peasant clothing, knee-length brown wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (long wool sleeves down to his wrists:1.2), (his hair and his long earth-brown wool cloak blown to the left by a strong gust:1.2), (holding a plain wooden longbow low across his body in his right hand, the fingers of his left hand hooked on the bowstring at the nock of a single arrow, not drawing:1.15), (close behind him on the right the lumpy grain sacks and barrels of a farm cart's load, the cart's wooden bed and shaft:1.2), (far behind down the middle of a rock-strewn forest dirt road, a faceless black shape coming straight toward the viewer, a hooded rider wrapped in a long black cloak that covers him and hangs over the horse's flanks:1.3), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider's cloak heavy as stone, not moved by the wind:1.1), leafless grey-brown trees, dark clumps of pines and a few pale dead trees on both sides of the road, thin grey haze, cold crisp dark grey light, ominous, desaturated, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, looking at the viewer, back view, from behind, smiling, hood up on the young man, drawing the bow, aiming, bare arms, short sleeves, sleeveless, bare forearms, boulders, big rocks in the foreground, hat, blue clothing, visible face on the rider, rider's legs showing, saddle, reins, extra fingers, missing fingers, deformed hands, extra arms, two bows, several arrows, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, brown horse, bay horse, several riders, crowd, extra people, woman, child, pretty, feminine, makeup, lipstick, fur collar, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ },
+ {
+  "file": "p06-back-s4.png",
+  "shot": "back",
+  "seed": 4,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "back-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "back-edges.png",
+  "edges_cn": [
+   0.42,
+   0.55
+  ],
+  "init": "back-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a young man from the hip up on the left of the picture, his body facing the viewer, (his head turned sharply to the side, looking back over his left shoulder, startled, eyes wide, lips parted:1.3), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, wind-reddened:1.1), medieval peasant clothing, knee-length brown wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (long wool sleeves down to his wrists:1.2), (his hair and his long earth-brown wool cloak blown to the left by a strong gust:1.2), (holding a plain wooden longbow low across his body in his right hand, the fingers of his left hand hooked on the bowstring at the nock of a single arrow, not drawing:1.15), (close behind him on the right the lumpy grain sacks and barrels of a farm cart's load, the cart's wooden bed and shaft:1.2), (far behind down the middle of a rock-strewn forest dirt road, a faceless black shape coming straight toward the viewer, a hooded rider wrapped in a long black cloak that covers him and hangs over the horse's flanks:1.3), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider's cloak heavy as stone, not moved by the wind:1.1), leafless grey-brown trees, dark clumps of pines and a few pale dead trees on both sides of the road, thin grey haze, cold crisp dark grey light, ominous, desaturated, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, looking at the viewer, back view, from behind, smiling, hood up on the young man, drawing the bow, aiming, bare arms, short sleeves, sleeveless, bare forearms, boulders, big rocks in the foreground, hat, blue clothing, visible face on the rider, rider's legs showing, saddle, reins, extra fingers, missing fingers, deformed hands, extra arms, two bows, several arrows, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, brown horse, bay horse, several riders, crowd, extra people, woman, child, pretty, feminine, makeup, lipstick, fur collar, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ },
+ {
+  "file": "p06-back-s5.png",
+  "shot": "back",
+  "seed": 5,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "back-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "back-edges.png",
+  "edges_cn": [
+   0.42,
+   0.55
+  ],
+  "init": "back-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a young man from the hip up on the left of the picture, his body facing the viewer, (his head turned sharply to the side, looking back over his left shoulder, startled, eyes wide, lips parted:1.3), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, wind-reddened:1.1), medieval peasant clothing, knee-length brown wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (long wool sleeves down to his wrists:1.2), (his hair and his long earth-brown wool cloak blown to the left by a strong gust:1.2), (holding a plain wooden longbow low across his body in his right hand, the fingers of his left hand hooked on the bowstring at the nock of a single arrow, not drawing:1.15), (close behind him on the right the lumpy grain sacks and barrels of a farm cart's load, the cart's wooden bed and shaft:1.2), (far behind down the middle of a rock-strewn forest dirt road, a faceless black shape coming straight toward the viewer, a hooded rider wrapped in a long black cloak that covers him and hangs over the horse's flanks:1.3), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider's cloak heavy as stone, not moved by the wind:1.1), leafless grey-brown trees, dark clumps of pines and a few pale dead trees on both sides of the road, thin grey haze, cold crisp dark grey light, ominous, desaturated, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, looking at the viewer, back view, from behind, smiling, hood up on the young man, drawing the bow, aiming, bare arms, short sleeves, sleeveless, bare forearms, boulders, big rocks in the foreground, hat, blue clothing, visible face on the rider, rider's legs showing, saddle, reins, extra fingers, missing fingers, deformed hands, extra arms, two bows, several arrows, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, brown horse, bay horse, several riders, crowd, extra people, woman, child, pretty, feminine, makeup, lipstick, fur collar, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ },
+ {
+  "file": "p06-back-s6.png",
+  "shot": "back",
+  "seed": 6,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "back-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "back-edges.png",
+  "edges_cn": [
+   0.42,
+   0.55
+  ],
+  "init": "back-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, medium shot of a young man from the hip up on the left of the picture, his body facing the viewer, (his head turned sharply to the side, looking back over his left shoulder, startled, eyes wide, lips parted:1.3), (a tall young man of about eighteen, youthful slightly naive open face, boyish, broad shoulders but lean, long limbs, (warm chestnut-auburn hair:1.45), (dark red-brown hair:1.2), short shaggy hair, (gray eyes:1.1), clean-shaven:1.1), (a plain ordinary farm boy's face, wind-reddened:1.1), medieval peasant clothing, knee-length brown wool tunic belted at the waist, laced undyed linen shirt, earth-brown wool hooded cloak fastened at the shoulder, dark wool breeches, worn leather boots, quiver of arrows on the belt at the hip, plain wooden longbow taller than his shoulder, (long wool sleeves down to his wrists:1.2), (his hair and his long earth-brown wool cloak blown to the left by a strong gust:1.2), (holding a plain wooden longbow low across his body in his right hand, the fingers of his left hand hooked on the bowstring at the nock of a single arrow, not drawing:1.15), (close behind him on the right the lumpy grain sacks and barrels of a farm cart's load, the cart's wooden bed and shaft:1.2), (far behind down the middle of a rock-strewn forest dirt road, a faceless black shape coming straight toward the viewer, a hooded rider wrapped in a long black cloak that covers him and hangs over the horse's flanks:1.3), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider's cloak heavy as stone, not moved by the wind:1.1), leafless grey-brown trees, dark clumps of pines and a few pale dead trees on both sides of the road, thin grey haze, cold crisp dark grey light, ominous, desaturated, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, looking at the viewer, back view, from behind, smiling, hood up on the young man, drawing the bow, aiming, bare arms, short sleeves, sleeveless, bare forearms, boulders, big rocks in the foreground, hat, blue clothing, visible face on the rider, rider's legs showing, saddle, reins, extra fingers, missing fingers, deformed hands, extra arms, two bows, several arrows, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, brown horse, bay horse, several riders, crowd, extra people, woman, child, pretty, feminine, makeup, lipstick, fur collar, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ }
+]

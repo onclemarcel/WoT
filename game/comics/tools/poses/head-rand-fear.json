@@ -1,0 +1,4 @@
+{"body": {"gender": 1.0, "age": 0.39, "muscle": 0.6, "weight": 0.4, "height": 1.0, "proportions": 0.8},
+ "bones": {"orbicularis03.L": [26, 0, 0], "orbicularis03.R": [26, 0, 0],
+           "orbicularis04.L": [-16, 0, 0], "orbicularis04.R": [-16, 0, 0],
+           "jaw": [6, 0, 0]}}

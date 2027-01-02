@@ -1,0 +1,158 @@
+[
+ {
+  "region": "back2-tunic",
+  "seed": 1,
+  "base": "best2.png",
+  "view": "back",
+  "box": [
+   0,
+   560,
+   560,
+   1216
+  ],
+  "size": [
+   896,
+   1048
+  ],
+  "denoise": 0.55,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.45,
+   0.6
+  ],
+  "edges_cn": [
+   0.4,
+   0.6
+  ],
+  "guide_img": "back-tunic2-guide.png",
+  "mask_img": "back-tunic2-mask.png",
+  "pos": "a young man's knee-length earth-brown wool tunic with long sleeves in a strong gust from the right, (the wool pressed flat against his chest and arm on the right, the loose cloth rippling and fluttering out to the left, wind-blown folds and creases:1.35), the earth-brown hood bunched round his neck flapping to the left, a pale linen sash at the waist, the wooden bow in front of him, ink and watercolour, cold grey light",
+  "neg": "(face, second face, head, woman:1.3), red cloth, black clothes, armour, fur, hanging still, limp, calm air",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "tunic"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, a young man's knee-length earth-brown wool tunic with long sleeves in a strong gust from the right, (the wool pressed flat against his chest and arm on the right, the loose cloth rippling and fluttering out to the left, wind-blown folds and creases:1.35), the earth-brown hood bunched round his neck flapping to the left, a pale linen sash at the waist, the wooden bow in front of him, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (face, second face, head, woman:1.3), red cloth, black clothes, armour, fur, hanging still, limp, calm air"
+ },
+ {
+  "region": "back2-tunic",
+  "seed": 2,
+  "base": "best2.png",
+  "view": "back",
+  "box": [
+   0,
+   560,
+   560,
+   1216
+  ],
+  "size": [
+   896,
+   1048
+  ],
+  "denoise": 0.55,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.45,
+   0.6
+  ],
+  "edges_cn": [
+   0.4,
+   0.6
+  ],
+  "guide_img": "back-tunic2-guide.png",
+  "mask_img": "back-tunic2-mask.png",
+  "pos": "a young man's knee-length earth-brown wool tunic with long sleeves in a strong gust from the right, (the wool pressed flat against his chest and arm on the right, the loose cloth rippling and fluttering out to the left, wind-blown folds and creases:1.35), the earth-brown hood bunched round his neck flapping to the left, a pale linen sash at the waist, the wooden bow in front of him, ink and watercolour, cold grey light",
+  "neg": "(face, second face, head, woman:1.3), red cloth, black clothes, armour, fur, hanging still, limp, calm air",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "tunic"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, a young man's knee-length earth-brown wool tunic with long sleeves in a strong gust from the right, (the wool pressed flat against his chest and arm on the right, the loose cloth rippling and fluttering out to the left, wind-blown folds and creases:1.35), the earth-brown hood bunched round his neck flapping to the left, a pale linen sash at the waist, the wooden bow in front of him, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (face, second face, head, woman:1.3), red cloth, black clothes, armour, fur, hanging still, limp, calm air"
+ },
+ {
+  "region": "back2-tunic",
+  "seed": 3,
+  "base": "best2.png",
+  "view": "back",
+  "box": [
+   0,
+   560,
+   560,
+   1216
+  ],
+  "size": [
+   896,
+   1048
+  ],
+  "denoise": 0.55,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.45,
+   0.6
+  ],
+  "edges_cn": [
+   0.4,
+   0.6
+  ],
+  "guide_img": "back-tunic2-guide.png",
+  "mask_img": "back-tunic2-mask.png",
+  "pos": "a young man's knee-length earth-brown wool tunic with long sleeves in a strong gust from the right, (the wool pressed flat against his chest and arm on the right, the loose cloth rippling and fluttering out to the left, wind-blown folds and creases:1.35), the earth-brown hood bunched round his neck flapping to the left, a pale linen sash at the waist, the wooden bow in front of him, ink and watercolour, cold grey light",
+  "neg": "(face, second face, head, woman:1.3), red cloth, black clothes, armour, fur, hanging still, limp, calm air",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "tunic"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, a young man's knee-length earth-brown wool tunic with long sleeves in a strong gust from the right, (the wool pressed flat against his chest and arm on the right, the loose cloth rippling and fluttering out to the left, wind-blown folds and creases:1.35), the earth-brown hood bunched round his neck flapping to the left, a pale linen sash at the waist, the wooden bow in front of him, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (face, second face, head, woman:1.3), red cloth, black clothes, armour, fur, hanging still, limp, calm air"
+ },
+ {
+  "region": "back2-tunic",
+  "seed": 4,
+  "base": "best2.png",
+  "view": "back",
+  "box": [
+   0,
+   560,
+   560,
+   1216
+  ],
+  "size": [
+   896,
+   1048
+  ],
+  "denoise": 0.55,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.45,
+   0.6
+  ],
+  "edges_cn": [
+   0.4,
+   0.6
+  ],
+  "guide_img": "back-tunic2-guide.png",
+  "mask_img": "back-tunic2-mask.png",
+  "pos": "a young man's knee-length earth-brown wool tunic with long sleeves in a strong gust from the right, (the wool pressed flat against his chest and arm on the right, the loose cloth rippling and fluttering out to the left, wind-blown folds and creases:1.35), the earth-brown hood bunched round his neck flapping to the left, a pale linen sash at the waist, the wooden bow in front of him, ink and watercolour, cold grey light",
+  "neg": "(face, second face, head, woman:1.3), red cloth, black clothes, armour, fur, hanging still, limp, calm air",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [
+   "tunic"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, a young man's knee-length earth-brown wool tunic with long sleeves in a strong gust from the right, (the wool pressed flat against his chest and arm on the right, the loose cloth rippling and fluttering out to the left, wind-blown folds and creases:1.35), the earth-brown hood bunched round his neck flapping to the left, a pale linen sash at the waist, the wooden bow in front of him, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (face, second face, head, woman:1.3), red cloth, black clothes, armour, fur, hanging still, limp, calm air"
+ }
+]

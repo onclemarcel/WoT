@@ -73,10 +73,11 @@ def tree(s, kind, x, y, g, hgt, r=0.3):
 
 
 # --- colour guide ------------------------------------------------------------------------------------------------------
-def paint(out, names, clay_cols, extra=None, haze=0.65, seed=3):
+def paint(out, names, clay_cols, extra=None, haze=0.65, seed=3, haze_by=None):
     """A rough colour painting from a render (blockout.render's dict): each material in the card's colour, shaded like
     the clay render, hazed toward the fog with distance. extra maps other materials to colours (e.g. the travellers to
-    the road colour, so the base does not draw figures). Returns a PIL image."""
+    the road colour, so the base does not draw figures). haze_by scales the haze of some materials (e.g. {"rider": 0.2}:
+    a black figure 10 m off stays black, not fog-blue). Returns a PIL image."""
     from PIL import Image, ImageFilter
     cols = dict(COLOURS, **(extra or {}))
     m = np.asarray(out["mats"]).astype(int); clay = np.asarray(out["clay"], np.float32)
@@ -86,6 +87,10 @@ def paint(out, names, clay_cols, extra=None, haze=0.65, seed=3):
     a = pal[m] * np.clip(shade, 0.35, 1.15)[..., None]   # never brighter than the card colour by much
     d = np.asarray(out["depth"], np.float32)                              # 30 far .. 255 near, 0 sky
     t = np.clip(1 - (d - 30) / 225, 0, 1) ** 1.6 * haze
+    if haze_by:
+        hm = np.ones(len(names), np.float32)
+        for k, v in haze_by.items(): hm[names.index(k)] = v
+        t = t * hm[m]
     fog = np.array(COLOURS["sky"], np.float32)
     a = a * (1 - t[..., None]) + fog * t[..., None]
     a[m == names.index("sky")] = fog

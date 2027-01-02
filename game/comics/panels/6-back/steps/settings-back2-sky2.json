@@ -1,0 +1,149 @@
+[
+ {
+  "region": "back2-sky2",
+  "seed": 1,
+  "base": "k6.png",
+  "view": "back",
+  "box": [
+   330,
+   0,
+   650,
+   200
+  ],
+  "size": [
+   1024,
+   640
+  ],
+  "denoise": 0.42,
+  "grim": 0.3,
+  "grow": 1,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ellipses": [
+   [
+    485,
+    45,
+    110,
+    72
+   ]
+  ],
+  "ellipse_col": [
+   224,
+   212,
+   194
+  ],
+  "ellipse_alpha": 0.95,
+  "pos": "pale warm cream misty sky, soft thin haze, faint wash of watercolour, ink and watercolour, quiet",
+  "neg": "(castle, tower, spire, building, city, ruins:1.5), dark cloud, storm, blue, stain, smoke, bird, face, figure, tree, sun",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, pale warm cream misty sky, soft thin haze, faint wash of watercolour, ink and watercolour, quiet",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (castle, tower, spire, building, city, ruins:1.5), dark cloud, storm, blue, stain, smoke, bird, face, figure, tree, sun"
+ },
+ {
+  "region": "back2-sky2",
+  "seed": 2,
+  "base": "k6.png",
+  "view": "back",
+  "box": [
+   330,
+   0,
+   650,
+   200
+  ],
+  "size": [
+   1024,
+   640
+  ],
+  "denoise": 0.42,
+  "grim": 0.3,
+  "grow": 1,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ellipses": [
+   [
+    485,
+    45,
+    110,
+    72
+   ]
+  ],
+  "ellipse_col": [
+   224,
+   212,
+   194
+  ],
+  "ellipse_alpha": 0.95,
+  "pos": "pale warm cream misty sky, soft thin haze, faint wash of watercolour, ink and watercolour, quiet",
+  "neg": "(castle, tower, spire, building, city, ruins:1.5), dark cloud, storm, blue, stain, smoke, bird, face, figure, tree, sun",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, pale warm cream misty sky, soft thin haze, faint wash of watercolour, ink and watercolour, quiet",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (castle, tower, spire, building, city, ruins:1.5), dark cloud, storm, blue, stain, smoke, bird, face, figure, tree, sun"
+ },
+ {
+  "region": "back2-sky2",
+  "seed": 3,
+  "base": "k6.png",
+  "view": "back",
+  "box": [
+   330,
+   0,
+   650,
+   200
+  ],
+  "size": [
+   1024,
+   640
+  ],
+  "denoise": 0.42,
+  "grim": 0.3,
+  "grow": 1,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ellipses": [
+   [
+    485,
+    45,
+    110,
+    72
+   ]
+  ],
+  "ellipse_col": [
+   224,
+   212,
+   194
+  ],
+  "ellipse_alpha": 0.95,
+  "pos": "pale warm cream misty sky, soft thin haze, faint wash of watercolour, ink and watercolour, quiet",
+  "neg": "(castle, tower, spire, building, city, ruins:1.5), dark cloud, storm, blue, stain, smoke, bird, face, figure, tree, sun",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, pale warm cream misty sky, soft thin haze, faint wash of watercolour, ink and watercolour, quiet",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (castle, tower, spire, building, city, ruins:1.5), dark cloud, storm, blue, stain, smoke, bird, face, figure, tree, sun"
+ }
+]

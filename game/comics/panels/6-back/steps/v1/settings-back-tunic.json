@@ -1,0 +1,174 @@
+[
+ {
+  "region": "back-tunic",
+  "seed": 1,
+  "base": "r3.png",
+  "view": "back",
+  "box": [
+   480,
+   770,
+   832,
+   1216
+  ],
+  "size": [
+   576,
+   728
+  ],
+  "denoise": 0.78,
+  "grim": 0.35,
+  "grow": 11,
+  "depth_cn": [
+   0.4,
+   0.55
+  ],
+  "edges_cn": [
+   0.25,
+   0.45
+  ],
+  "pos": "seen from behind, the back of a tall lean young man, (a knee-length mid-brown wool tunic belted at the waist:1.4), (earth-brown wool:1.2), medieval peasant clothing, the long sleeves of the tunic, folds of wool in soft grey daylight, his earth-brown cloak blowing to the left in the wind, muted earth colours",
+  "neg": "(black clothes, black tunic, black coat, dark blue, navy:1.4), leather jacket, hood up, satchel, bag, armor, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "tunic": [
+    124,
+    90,
+    62
+   ]
+  },
+  "mats": [
+   "tunic"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from behind, the back of a tall lean young man, (a knee-length mid-brown wool tunic belted at the waist:1.4), (earth-brown wool:1.2), medieval peasant clothing, the long sleeves of the tunic, folds of wool in soft grey daylight, his earth-brown cloak blowing to the left in the wind, muted earth colours",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (black clothes, black tunic, black coat, dark blue, navy:1.4), leather jacket, hood up, satchel, bag, armor, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ },
+ {
+  "region": "back-tunic",
+  "seed": 2,
+  "base": "r3.png",
+  "view": "back",
+  "box": [
+   480,
+   770,
+   832,
+   1216
+  ],
+  "size": [
+   576,
+   728
+  ],
+  "denoise": 0.78,
+  "grim": 0.35,
+  "grow": 11,
+  "depth_cn": [
+   0.4,
+   0.55
+  ],
+  "edges_cn": [
+   0.25,
+   0.45
+  ],
+  "pos": "seen from behind, the back of a tall lean young man, (a knee-length mid-brown wool tunic belted at the waist:1.4), (earth-brown wool:1.2), medieval peasant clothing, the long sleeves of the tunic, folds of wool in soft grey daylight, his earth-brown cloak blowing to the left in the wind, muted earth colours",
+  "neg": "(black clothes, black tunic, black coat, dark blue, navy:1.4), leather jacket, hood up, satchel, bag, armor, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "tunic": [
+    124,
+    90,
+    62
+   ]
+  },
+  "mats": [
+   "tunic"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from behind, the back of a tall lean young man, (a knee-length mid-brown wool tunic belted at the waist:1.4), (earth-brown wool:1.2), medieval peasant clothing, the long sleeves of the tunic, folds of wool in soft grey daylight, his earth-brown cloak blowing to the left in the wind, muted earth colours",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (black clothes, black tunic, black coat, dark blue, navy:1.4), leather jacket, hood up, satchel, bag, armor, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ },
+ {
+  "region": "back-tunic",
+  "seed": 3,
+  "base": "r3.png",
+  "view": "back",
+  "box": [
+   480,
+   770,
+   832,
+   1216
+  ],
+  "size": [
+   576,
+   728
+  ],
+  "denoise": 0.78,
+  "grim": 0.35,
+  "grow": 11,
+  "depth_cn": [
+   0.4,
+   0.55
+  ],
+  "edges_cn": [
+   0.25,
+   0.45
+  ],
+  "pos": "seen from behind, the back of a tall lean young man, (a knee-length mid-brown wool tunic belted at the waist:1.4), (earth-brown wool:1.2), medieval peasant clothing, the long sleeves of the tunic, folds of wool in soft grey daylight, his earth-brown cloak blowing to the left in the wind, muted earth colours",
+  "neg": "(black clothes, black tunic, black coat, dark blue, navy:1.4), leather jacket, hood up, satchel, bag, armor, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "tunic": [
+    124,
+    90,
+    62
+   ]
+  },
+  "mats": [
+   "tunic"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from behind, the back of a tall lean young man, (a knee-length mid-brown wool tunic belted at the waist:1.4), (earth-brown wool:1.2), medieval peasant clothing, the long sleeves of the tunic, folds of wool in soft grey daylight, his earth-brown cloak blowing to the left in the wind, muted earth colours",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (black clothes, black tunic, black coat, dark blue, navy:1.4), leather jacket, hood up, satchel, bag, armor, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ },
+ {
+  "region": "back-tunic",
+  "seed": 4,
+  "base": "r3.png",
+  "view": "back",
+  "box": [
+   480,
+   770,
+   832,
+   1216
+  ],
+  "size": [
+   576,
+   728
+  ],
+  "denoise": 0.78,
+  "grim": 0.35,
+  "grow": 11,
+  "depth_cn": [
+   0.4,
+   0.55
+  ],
+  "edges_cn": [
+   0.25,
+   0.45
+  ],
+  "pos": "seen from behind, the back of a tall lean young man, (a knee-length mid-brown wool tunic belted at the waist:1.4), (earth-brown wool:1.2), medieval peasant clothing, the long sleeves of the tunic, folds of wool in soft grey daylight, his earth-brown cloak blowing to the left in the wind, muted earth colours",
+  "neg": "(black clothes, black tunic, black coat, dark blue, navy:1.4), leather jacket, hood up, satchel, bag, armor, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "tunic": [
+    124,
+    90,
+    62
+   ]
+  },
+  "mats": [
+   "tunic"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, seen from behind, the back of a tall lean young man, (a knee-length mid-brown wool tunic belted at the waist:1.4), (earth-brown wool:1.2), medieval peasant clothing, the long sleeves of the tunic, folds of wool in soft grey daylight, his earth-brown cloak blowing to the left in the wind, muted earth colours",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (black clothes, black tunic, black coat, dark blue, navy:1.4), leather jacket, hood up, satchel, bag, armor, red clothing, red vest, maroon, dark brown hair, black hair, bright orange hair, ginger, beard, stubble, mature face, bulky, muscular, armor, fine clothes, heroic pose, trench coat, collared shirt, lapels, buttons, trousers, bright green"
+ }
+]

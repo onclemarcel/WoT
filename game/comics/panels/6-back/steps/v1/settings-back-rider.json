@@ -1,0 +1,266 @@
+[
+ {
+  "region": "back-rider",
+  "seed": 1,
+  "base": "t3.png",
+  "view": "back",
+  "box": [
+   200,
+   470,
+   370,
+   720
+  ],
+  "size": [
+   704,
+   1032
+  ],
+  "denoise": 0.82,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.55,
+   0.65
+  ],
+  "edges_cn": [
+   0.3,
+   0.5
+  ],
+  "paste_grow": 5,
+  "pos": "on a forest dirt road, (a rider on a tall black horse coming toward the viewer, the horse's head and chest facing the viewer, walking slowly toward us:1.4), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider upright and facing the viewer, the dark opening of his deep hood turned toward us, no face, only darkness:1.3), (one long heavy black wool cloak wrapping him from the hood down to his boots, hiding his arms and legs, draped over the horse's flanks and hanging perfectly still in straight vertical folds:1.35), medieval, bare trees, cold flat grey light",
+  "neg": "(seen from behind, riding away, back view, the horse's rump, tail toward the viewer:1.4), (hoodie, sweatshirt, jacket, trousers, jeans, sleeves:1.3), white star, blaze, white markings, halo, glow, aura, bright haze behind him, glowing eyes, face, red, light, white horse, brown horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rider": [
+    24,
+    24,
+    26
+   ]
+  },
+  "mats": [
+   "rider"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, on a forest dirt road, (a rider on a tall black horse coming toward the viewer, the horse's head and chest facing the viewer, walking slowly toward us:1.4), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider upright and facing the viewer, the dark opening of his deep hood turned toward us, no face, only darkness:1.3), (one long heavy black wool cloak wrapping him from the hood down to his boots, hiding his arms and legs, draped over the horse's flanks and hanging perfectly still in straight vertical folds:1.35), medieval, bare trees, cold flat grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (seen from behind, riding away, back view, the horse's rump, tail toward the viewer:1.4), (hoodie, sweatshirt, jacket, trousers, jeans, sleeves:1.3), white star, blaze, white markings, halo, glow, aura, bright haze behind him, glowing eyes, face, red, light, white horse, brown horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse"
+ },
+ {
+  "region": "back-rider",
+  "seed": 2,
+  "base": "t3.png",
+  "view": "back",
+  "box": [
+   200,
+   470,
+   370,
+   720
+  ],
+  "size": [
+   704,
+   1032
+  ],
+  "denoise": 0.82,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.55,
+   0.65
+  ],
+  "edges_cn": [
+   0.3,
+   0.5
+  ],
+  "paste_grow": 5,
+  "pos": "on a forest dirt road, (a rider on a tall black horse coming toward the viewer, the horse's head and chest facing the viewer, walking slowly toward us:1.4), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider upright and facing the viewer, the dark opening of his deep hood turned toward us, no face, only darkness:1.3), (one long heavy black wool cloak wrapping him from the hood down to his boots, hiding his arms and legs, draped over the horse's flanks and hanging perfectly still in straight vertical folds:1.35), medieval, bare trees, cold flat grey light",
+  "neg": "(seen from behind, riding away, back view, the horse's rump, tail toward the viewer:1.4), (hoodie, sweatshirt, jacket, trousers, jeans, sleeves:1.3), white star, blaze, white markings, halo, glow, aura, bright haze behind him, glowing eyes, face, red, light, white horse, brown horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rider": [
+    24,
+    24,
+    26
+   ]
+  },
+  "mats": [
+   "rider"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, on a forest dirt road, (a rider on a tall black horse coming toward the viewer, the horse's head and chest facing the viewer, walking slowly toward us:1.4), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider upright and facing the viewer, the dark opening of his deep hood turned toward us, no face, only darkness:1.3), (one long heavy black wool cloak wrapping him from the hood down to his boots, hiding his arms and legs, draped over the horse's flanks and hanging perfectly still in straight vertical folds:1.35), medieval, bare trees, cold flat grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (seen from behind, riding away, back view, the horse's rump, tail toward the viewer:1.4), (hoodie, sweatshirt, jacket, trousers, jeans, sleeves:1.3), white star, blaze, white markings, halo, glow, aura, bright haze behind him, glowing eyes, face, red, light, white horse, brown horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse"
+ },
+ {
+  "region": "back-rider",
+  "seed": 3,
+  "base": "t3.png",
+  "view": "back",
+  "box": [
+   200,
+   470,
+   370,
+   720
+  ],
+  "size": [
+   704,
+   1032
+  ],
+  "denoise": 0.82,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.55,
+   0.65
+  ],
+  "edges_cn": [
+   0.3,
+   0.5
+  ],
+  "paste_grow": 5,
+  "pos": "on a forest dirt road, (a rider on a tall black horse coming toward the viewer, the horse's head and chest facing the viewer, walking slowly toward us:1.4), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider upright and facing the viewer, the dark opening of his deep hood turned toward us, no face, only darkness:1.3), (one long heavy black wool cloak wrapping him from the hood down to his boots, hiding his arms and legs, draped over the horse's flanks and hanging perfectly still in straight vertical folds:1.35), medieval, bare trees, cold flat grey light",
+  "neg": "(seen from behind, riding away, back view, the horse's rump, tail toward the viewer:1.4), (hoodie, sweatshirt, jacket, trousers, jeans, sleeves:1.3), white star, blaze, white markings, halo, glow, aura, bright haze behind him, glowing eyes, face, red, light, white horse, brown horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rider": [
+    24,
+    24,
+    26
+   ]
+  },
+  "mats": [
+   "rider"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, on a forest dirt road, (a rider on a tall black horse coming toward the viewer, the horse's head and chest facing the viewer, walking slowly toward us:1.4), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider upright and facing the viewer, the dark opening of his deep hood turned toward us, no face, only darkness:1.3), (one long heavy black wool cloak wrapping him from the hood down to his boots, hiding his arms and legs, draped over the horse's flanks and hanging perfectly still in straight vertical folds:1.35), medieval, bare trees, cold flat grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (seen from behind, riding away, back view, the horse's rump, tail toward the viewer:1.4), (hoodie, sweatshirt, jacket, trousers, jeans, sleeves:1.3), white star, blaze, white markings, halo, glow, aura, bright haze behind him, glowing eyes, face, red, light, white horse, brown horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse"
+ },
+ {
+  "region": "back-rider",
+  "seed": 4,
+  "base": "t3.png",
+  "view": "back",
+  "box": [
+   200,
+   470,
+   370,
+   720
+  ],
+  "size": [
+   704,
+   1032
+  ],
+  "denoise": 0.82,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.55,
+   0.65
+  ],
+  "edges_cn": [
+   0.3,
+   0.5
+  ],
+  "paste_grow": 5,
+  "pos": "on a forest dirt road, (a rider on a tall black horse coming toward the viewer, the horse's head and chest facing the viewer, walking slowly toward us:1.4), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider upright and facing the viewer, the dark opening of his deep hood turned toward us, no face, only darkness:1.3), (one long heavy black wool cloak wrapping him from the hood down to his boots, hiding his arms and legs, draped over the horse's flanks and hanging perfectly still in straight vertical folds:1.35), medieval, bare trees, cold flat grey light",
+  "neg": "(seen from behind, riding away, back view, the horse's rump, tail toward the viewer:1.4), (hoodie, sweatshirt, jacket, trousers, jeans, sleeves:1.3), white star, blaze, white markings, halo, glow, aura, bright haze behind him, glowing eyes, face, red, light, white horse, brown horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rider": [
+    24,
+    24,
+    26
+   ]
+  },
+  "mats": [
+   "rider"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, on a forest dirt road, (a rider on a tall black horse coming toward the viewer, the horse's head and chest facing the viewer, walking slowly toward us:1.4), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider upright and facing the viewer, the dark opening of his deep hood turned toward us, no face, only darkness:1.3), (one long heavy black wool cloak wrapping him from the hood down to his boots, hiding his arms and legs, draped over the horse's flanks and hanging perfectly still in straight vertical folds:1.35), medieval, bare trees, cold flat grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (seen from behind, riding away, back view, the horse's rump, tail toward the viewer:1.4), (hoodie, sweatshirt, jacket, trousers, jeans, sleeves:1.3), white star, blaze, white markings, halo, glow, aura, bright haze behind him, glowing eyes, face, red, light, white horse, brown horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse"
+ },
+ {
+  "region": "back-rider",
+  "seed": 5,
+  "base": "t3.png",
+  "view": "back",
+  "box": [
+   200,
+   470,
+   370,
+   720
+  ],
+  "size": [
+   704,
+   1032
+  ],
+  "denoise": 0.82,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.55,
+   0.65
+  ],
+  "edges_cn": [
+   0.3,
+   0.5
+  ],
+  "paste_grow": 5,
+  "pos": "on a forest dirt road, (a rider on a tall black horse coming toward the viewer, the horse's head and chest facing the viewer, walking slowly toward us:1.4), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider upright and facing the viewer, the dark opening of his deep hood turned toward us, no face, only darkness:1.3), (one long heavy black wool cloak wrapping him from the hood down to his boots, hiding his arms and legs, draped over the horse's flanks and hanging perfectly still in straight vertical folds:1.35), medieval, bare trees, cold flat grey light",
+  "neg": "(seen from behind, riding away, back view, the horse's rump, tail toward the viewer:1.4), (hoodie, sweatshirt, jacket, trousers, jeans, sleeves:1.3), white star, blaze, white markings, halo, glow, aura, bright haze behind him, glowing eyes, face, red, light, white horse, brown horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rider": [
+    24,
+    24,
+    26
+   ]
+  },
+  "mats": [
+   "rider"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, on a forest dirt road, (a rider on a tall black horse coming toward the viewer, the horse's head and chest facing the viewer, walking slowly toward us:1.4), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider upright and facing the viewer, the dark opening of his deep hood turned toward us, no face, only darkness:1.3), (one long heavy black wool cloak wrapping him from the hood down to his boots, hiding his arms and legs, draped over the horse's flanks and hanging perfectly still in straight vertical folds:1.35), medieval, bare trees, cold flat grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (seen from behind, riding away, back view, the horse's rump, tail toward the viewer:1.4), (hoodie, sweatshirt, jacket, trousers, jeans, sleeves:1.3), white star, blaze, white markings, halo, glow, aura, bright haze behind him, glowing eyes, face, red, light, white horse, brown horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse"
+ },
+ {
+  "region": "back-rider",
+  "seed": 6,
+  "base": "t3.png",
+  "view": "back",
+  "box": [
+   200,
+   470,
+   370,
+   720
+  ],
+  "size": [
+   704,
+   1032
+  ],
+  "denoise": 0.82,
+  "grim": 0.4,
+  "grow": 9,
+  "depth_cn": [
+   0.55,
+   0.65
+  ],
+  "edges_cn": [
+   0.3,
+   0.5
+  ],
+  "paste_grow": 5,
+  "pos": "on a forest dirt road, (a rider on a tall black horse coming toward the viewer, the horse's head and chest facing the viewer, walking slowly toward us:1.4), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider upright and facing the viewer, the dark opening of his deep hood turned toward us, no face, only darkness:1.3), (one long heavy black wool cloak wrapping him from the hood down to his boots, hiding his arms and legs, draped over the horse's flanks and hanging perfectly still in straight vertical folds:1.35), medieval, bare trees, cold flat grey light",
+  "neg": "(seen from behind, riding away, back view, the horse's rump, tail toward the viewer:1.4), (hoodie, sweatshirt, jacket, trousers, jeans, sleeves:1.3), white star, blaze, white markings, halo, glow, aura, bright haze behind him, glowing eyes, face, red, light, white horse, brown horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "rider": [
+    24,
+    24,
+    26
+   ]
+  },
+  "mats": [
+   "rider"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, on a forest dirt road, (a rider on a tall black horse coming toward the viewer, the horse's head and chest facing the viewer, walking slowly toward us:1.4), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider upright and facing the viewer, the dark opening of his deep hood turned toward us, no face, only darkness:1.3), (one long heavy black wool cloak wrapping him from the hood down to his boots, hiding his arms and legs, draped over the horse's flanks and hanging perfectly still in straight vertical folds:1.35), medieval, bare trees, cold flat grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (seen from behind, riding away, back view, the horse's rump, tail toward the viewer:1.4), (hoodie, sweatshirt, jacket, trousers, jeans, sleeves:1.3), white star, blaze, white markings, halo, glow, aura, bright haze behind him, glowing eyes, face, red, light, white horse, brown horse, two riders, people walking, cart, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse"
+ }
+]

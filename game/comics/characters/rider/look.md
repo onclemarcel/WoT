@@ -35,6 +35,14 @@ In panel 4 he is about 30 px tall, far back down the road in the mist: a dark ve
 
 - **Far block:** far down the road, a tiny dark figure on a black horse, a long black hooded cloak hanging perfectly still, half lost in grey mist
 
+## Seen closer
+
+In panel 6 he is about 26 m back and some 180 px tall (360 at 2x): clear, but still a figure in a landscape. What must read is a single long cloak, still, and an empty hood facing Rand.
+
+- The horse is turned about 30 degrees from head-on, so its flank shows: head-on, it read as a post under a man, and the model drew him riding away.
+- "Hooded cloak" alone gave a hoodie and trousers: ask for one long cloak hiding his arms and legs, draped over the horse's flanks, with hoodie and trousers in the negatives. Boot tops and stirrups may show below it.
+- No white markings on the horse (a star on the forehead was erased), no pale halo round him.
+
 ## Identity block for prompts
 
 - **Identity:** a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness

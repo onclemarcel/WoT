@@ -1,0 +1,88 @@
+{
+ "side": "L",
+ "body": {
+  "gender": 1.0,
+  "age": 0.5,
+  "muscle": 0.55,
+  "weight": 0.45,
+  "height": 1.0
+ },
+ "bones": {
+  "finger2-1": [
+   20,
+   0,
+   0
+  ],
+  "finger2-2": [
+   80,
+   0,
+   0
+  ],
+  "finger2-3": [
+   50,
+   0,
+   0
+  ],
+  "finger3-1": [
+   22,
+   0,
+   0
+  ],
+  "finger3-2": [
+   85,
+   0,
+   0
+  ],
+  "finger3-3": [
+   50,
+   0,
+   0
+  ],
+  "finger4-1": [
+   25,
+   0,
+   0
+  ],
+  "finger4-2": [
+   85,
+   0,
+   0
+  ],
+  "finger4-3": [
+   50,
+   0,
+   0
+  ],
+  "finger5-1": [
+   45,
+   0,
+   0
+  ],
+  "finger5-2": [
+   90,
+   0,
+   0
+  ],
+  "finger5-3": [
+   60,
+   0,
+   0
+  ],
+  "finger1-2": [
+   45,
+   0,
+   30
+  ],
+  "finger1-3": [
+   45,
+   0,
+   30
+  ],
+  "finger1-1": [
+   60,
+   0,
+   30
+  ]
+ },
+ "note": "Panel 6 (bow centred): panel 5's hook (index above the nock, two fingers below, the string in the last joints, the little finger curled in), the hand in line with the forearm along the arrow, palm in; the thumb folded in toward the palm (along the index it stuck out forward like a pointing finger)."
+}

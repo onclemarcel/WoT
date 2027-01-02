@@ -7,6 +7,8 @@ painted hands were and must be painted over). Where an ellipse lies outside the 
 
 python -I paint_mats_guide.py <panel.png> <blockout_dir> <view> <out_guide.png> <out_mask.png>
     --col MAT R G B ...  --mask-mats MAT ... [--grow 15] [--ellipse x y rx ry ...] [--fill MAT ...] [--clip x0 y0 x1 y1]
+    [--exclude-mats MAT ... --exclude-grow 7]: these materials (grown) are taken out of the mask (the hands and the bow
+    out of a clothing repaint); with no --col the guide is the panel itself
 """
 import argparse, os, sys
 import numpy as np
@@ -22,6 +24,8 @@ ap.add_argument("--grow", type=int, default=15)
 ap.add_argument("--ellipse", nargs=4, type=float, action="append", default=[])
 ap.add_argument("--fill", nargs="+", default=[], help="materials painted only inside the ellipses")
 ap.add_argument("--clip", nargs=4, type=int, default=None, help="x0 y0 x1 y1: nothing painted or masked outside this box")
+ap.add_argument("--exclude-mats", nargs="+", default=[])
+ap.add_argument("--exclude-grow", type=int, default=7)
 a = ap.parse_args()
 
 pan = Image.open(a.panel).convert("RGB"); W, H = pan.size
@@ -34,6 +38,8 @@ el = Image.new("L", (W, H), 0); de = ImageDraw.Draw(el)
 for cx, cy, rx, ry in a.ellipse: de.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=255)
 inside_el = np.asarray(el) > 127
 m = np.maximum(np.asarray(L(sel(a.mask_mats)).filter(ImageFilter.MaxFilter(a.grow))), np.asarray(el)) > 127
+if a.exclude_mats:
+    m &= ~(np.asarray(L(sel(a.exclude_mats)).filter(ImageFilter.MaxFilter(a.exclude_grow))) > 127)
 if a.clip:
     cb = np.zeros_like(m); cb[a.clip[1]:a.clip[3], a.clip[0]:a.clip[2]] = True; m &= cb
 cols = {k: np.array([float(r), float(gg), float(b)]) for k, r, gg, b in a.col}

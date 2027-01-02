@@ -1,0 +1,230 @@
+[
+ {
+  "region": "back2-bela",
+  "seed": 1,
+  "base": "best3.png",
+  "view": "back",
+  "box": [
+   580,
+   560,
+   832,
+   1216
+  ],
+  "size": [
+   512,
+   1328
+  ],
+  "denoise": 0.8,
+  "grim": 0.4,
+  "grow": 13,
+  "depth_cn": [
+   0.55,
+   0.65
+  ],
+  "edges_cn": [
+   0.45,
+   0.6
+  ],
+  "paint_norm": true,
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "pos": "(at the right edge close to the viewer the rump and flank of a plain shaggy brown farm mare of medium build, sturdy and well-muscled, smaller than a riding horse, rough unclipped winter coat, dull mid-brown, lighter muzzle, ordinary rough mane, short forelock, long unkempt tail, plain head carried low, patient calm expression, in worn dark leather cart harness, a breeching strap round her hindquarters:1.35), (one long plain wooden cart shaft running beside her from her harness back to the cart behind:1.2), matte dull coat, a rock-strewn forest dirt road, ink and watercolour, cold grey light",
+  "neg": "(barrel, cask, wheel, cart wheel, second cart, wagon:1.4), (glossy coat, shiny, highlights:1.3), sleek, glossy coat, thoroughbred, racehorse, Arabian, tall, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs, person, face, rider",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "bela": [
+    104,
+    74,
+    50
+   ],
+   "wood": [
+    92,
+    78,
+    62
+   ],
+   "harness": [
+    66,
+    46,
+    32
+   ]
+  },
+  "mats": [
+   "bela",
+   "harness",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (at the right edge close to the viewer the rump and flank of a plain shaggy brown farm mare of medium build, sturdy and well-muscled, smaller than a riding horse, rough unclipped winter coat, dull mid-brown, lighter muzzle, ordinary rough mane, short forelock, long unkempt tail, plain head carried low, patient calm expression, in worn dark leather cart harness, a breeching strap round her hindquarters:1.35), (one long plain wooden cart shaft running beside her from her harness back to the cart behind:1.2), matte dull coat, a rock-strewn forest dirt road, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (barrel, cask, wheel, cart wheel, second cart, wagon:1.4), (glossy coat, shiny, highlights:1.3), sleek, glossy coat, thoroughbred, racehorse, Arabian, tall, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs, person, face, rider"
+ },
+ {
+  "region": "back2-bela",
+  "seed": 2,
+  "base": "best3.png",
+  "view": "back",
+  "box": [
+   580,
+   560,
+   832,
+   1216
+  ],
+  "size": [
+   512,
+   1328
+  ],
+  "denoise": 0.8,
+  "grim": 0.4,
+  "grow": 13,
+  "depth_cn": [
+   0.55,
+   0.65
+  ],
+  "edges_cn": [
+   0.45,
+   0.6
+  ],
+  "paint_norm": true,
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "pos": "(at the right edge close to the viewer the rump and flank of a plain shaggy brown farm mare of medium build, sturdy and well-muscled, smaller than a riding horse, rough unclipped winter coat, dull mid-brown, lighter muzzle, ordinary rough mane, short forelock, long unkempt tail, plain head carried low, patient calm expression, in worn dark leather cart harness, a breeching strap round her hindquarters:1.35), (one long plain wooden cart shaft running beside her from her harness back to the cart behind:1.2), matte dull coat, a rock-strewn forest dirt road, ink and watercolour, cold grey light",
+  "neg": "(barrel, cask, wheel, cart wheel, second cart, wagon:1.4), (glossy coat, shiny, highlights:1.3), sleek, glossy coat, thoroughbred, racehorse, Arabian, tall, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs, person, face, rider",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "bela": [
+    104,
+    74,
+    50
+   ],
+   "wood": [
+    92,
+    78,
+    62
+   ],
+   "harness": [
+    66,
+    46,
+    32
+   ]
+  },
+  "mats": [
+   "bela",
+   "harness",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (at the right edge close to the viewer the rump and flank of a plain shaggy brown farm mare of medium build, sturdy and well-muscled, smaller than a riding horse, rough unclipped winter coat, dull mid-brown, lighter muzzle, ordinary rough mane, short forelock, long unkempt tail, plain head carried low, patient calm expression, in worn dark leather cart harness, a breeching strap round her hindquarters:1.35), (one long plain wooden cart shaft running beside her from her harness back to the cart behind:1.2), matte dull coat, a rock-strewn forest dirt road, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (barrel, cask, wheel, cart wheel, second cart, wagon:1.4), (glossy coat, shiny, highlights:1.3), sleek, glossy coat, thoroughbred, racehorse, Arabian, tall, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs, person, face, rider"
+ },
+ {
+  "region": "back2-bela",
+  "seed": 3,
+  "base": "best3.png",
+  "view": "back",
+  "box": [
+   580,
+   560,
+   832,
+   1216
+  ],
+  "size": [
+   512,
+   1328
+  ],
+  "denoise": 0.8,
+  "grim": 0.4,
+  "grow": 13,
+  "depth_cn": [
+   0.55,
+   0.65
+  ],
+  "edges_cn": [
+   0.45,
+   0.6
+  ],
+  "paint_norm": true,
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "pos": "(at the right edge close to the viewer the rump and flank of a plain shaggy brown farm mare of medium build, sturdy and well-muscled, smaller than a riding horse, rough unclipped winter coat, dull mid-brown, lighter muzzle, ordinary rough mane, short forelock, long unkempt tail, plain head carried low, patient calm expression, in worn dark leather cart harness, a breeching strap round her hindquarters:1.35), (one long plain wooden cart shaft running beside her from her harness back to the cart behind:1.2), matte dull coat, a rock-strewn forest dirt road, ink and watercolour, cold grey light",
+  "neg": "(barrel, cask, wheel, cart wheel, second cart, wagon:1.4), (glossy coat, shiny, highlights:1.3), sleek, glossy coat, thoroughbred, racehorse, Arabian, tall, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs, person, face, rider",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "bela": [
+    104,
+    74,
+    50
+   ],
+   "wood": [
+    92,
+    78,
+    62
+   ],
+   "harness": [
+    66,
+    46,
+    32
+   ]
+  },
+  "mats": [
+   "bela",
+   "harness",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (at the right edge close to the viewer the rump and flank of a plain shaggy brown farm mare of medium build, sturdy and well-muscled, smaller than a riding horse, rough unclipped winter coat, dull mid-brown, lighter muzzle, ordinary rough mane, short forelock, long unkempt tail, plain head carried low, patient calm expression, in worn dark leather cart harness, a breeching strap round her hindquarters:1.35), (one long plain wooden cart shaft running beside her from her harness back to the cart behind:1.2), matte dull coat, a rock-strewn forest dirt road, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (barrel, cask, wheel, cart wheel, second cart, wagon:1.4), (glossy coat, shiny, highlights:1.3), sleek, glossy coat, thoroughbred, racehorse, Arabian, tall, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs, person, face, rider"
+ },
+ {
+  "region": "back2-bela",
+  "seed": 4,
+  "base": "best3.png",
+  "view": "back",
+  "box": [
+   580,
+   560,
+   832,
+   1216
+  ],
+  "size": [
+   512,
+   1328
+  ],
+  "denoise": 0.8,
+  "grim": 0.4,
+  "grow": 13,
+  "depth_cn": [
+   0.55,
+   0.65
+  ],
+  "edges_cn": [
+   0.45,
+   0.6
+  ],
+  "paint_norm": true,
+  "neg_base": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground",
+  "pos": "(at the right edge close to the viewer the rump and flank of a plain shaggy brown farm mare of medium build, sturdy and well-muscled, smaller than a riding horse, rough unclipped winter coat, dull mid-brown, lighter muzzle, ordinary rough mane, short forelock, long unkempt tail, plain head carried low, patient calm expression, in worn dark leather cart harness, a breeching strap round her hindquarters:1.35), (one long plain wooden cart shaft running beside her from her harness back to the cart behind:1.2), matte dull coat, a rock-strewn forest dirt road, ink and watercolour, cold grey light",
+  "neg": "(barrel, cask, wheel, cart wheel, second cart, wagon:1.4), (glossy coat, shiny, highlights:1.3), sleek, glossy coat, thoroughbred, racehorse, Arabian, tall, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs, person, face, rider",
+  "paint_dots": null,
+  "heads": null,
+  "paint": {
+   "bela": [
+    104,
+    74,
+    50
+   ],
+   "wood": [
+    92,
+    78,
+    62
+   ],
+   "harness": [
+    66,
+    46,
+    32
+   ]
+  },
+  "mats": [
+   "bela",
+   "harness",
+   "wood"
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, (at the right edge close to the viewer the rump and flank of a plain shaggy brown farm mare of medium build, sturdy and well-muscled, smaller than a riding horse, rough unclipped winter coat, dull mid-brown, lighter muzzle, ordinary rough mane, short forelock, long unkempt tail, plain head carried low, patient calm expression, in worn dark leather cart harness, a breeching strap round her hindquarters:1.35), (one long plain wooden cart shaft running beside her from her harness back to the cart behind:1.2), matte dull coat, a rock-strewn forest dirt road, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, (barrel, cask, wheel, cart wheel, second cart, wagon:1.4), (glossy coat, shiny, highlights:1.3), sleek, glossy coat, thoroughbred, racehorse, Arabian, tall, long thin legs, arched neck, black horse, white horse, gray horse, pony, foal, cob, draft horse, heavy horse, feathered feet, hairy fetlocks, forelock over the eyes, extra legs, person, face, rider"
+ }
+]

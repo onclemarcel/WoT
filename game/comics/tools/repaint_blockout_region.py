@@ -153,6 +153,59 @@ REGIONS = {
         "the viewer, half lost in thick grey fog, bare trees, cold flat grey light"),
    neg=("glowing eyes, face, red, light, white horse, two riders, people walking, cart, " + cards.avoid("rider"))),
 
+ # panel 6: Rand from behind. The base painted his tunic and hood black (the rider's black spread to him): tunic and
+ # hood painted brown into the init (his card: earth-brown hooded cloak, brown tunic), the streaming cloak left as it is.
+ # (Ellipses replace the material mask: this pass repainted the hood ellipse only, and its raw zoom keeps the flat
+ # guide elsewhere. The tunic is "back-tunic" below.)
+ "back-rand": dict(view="back", box=(480, 560, 832, 1216), size=(576, 1072), denoise=0.6, grim=0.4,
+   mats=["tunic", "hair_rand", "skin"], grow=15, depth_cn=(0.4, 0.55), edges_cn=(0.25, 0.45),
+   paint={"tunic": (98, 70, 48), "hair_rand": (128, 70, 44), "skin": (170, 130, 104)},
+   ellipses=[(718, 790, 78, 42)], ellipse_col=(112, 80, 56), ellipse_alpha=0.85,
+   pos=("seen from behind, the back of a tall lean young man, short shaggy (warm chestnut-auburn hair:1.3), (the earth-brown "
+        "wool hood of his cloak down on his shoulders:1.3), (a knee-length brown wool tunic belted at the waist:1.3), "
+        "medieval peasant clothing, his long earth-brown cloak blowing to the left in the wind, cold grey light, muted earth colours"),
+   neg=("black clothes, black tunic, black hood, dark blue, hood up, his face, looking at the viewer, satchel, bag, armor, "
+        + cards.avoid("rand"))),
+
+ # then the tunic alone, which stayed near black at 0.6 (and a recolour keeps a pixel's lightness, so black stays black)
+ "back-tunic": dict(view="back", box=(480, 770, 832, 1216), size=(576, 728), denoise=0.78, grim=0.35,
+   mats=["tunic"], grow=11, depth_cn=(0.4, 0.55), edges_cn=(0.25, 0.45),
+   paint={"tunic": (124, 90, 62)},
+   pos=("seen from behind, the back of a tall lean young man, (a knee-length mid-brown wool tunic belted at the waist:1.4), "
+        "(earth-brown wool:1.2), medieval peasant clothing, the long sleeves of the tunic, folds of wool in soft grey daylight, "
+        "his earth-brown cloak blowing to the left in the wind, muted earth colours"),
+   neg=("(black clothes, black tunic, black coat, dark blue, navy:1.4), leather jacket, hood up, satchel, bag, armor, "
+        + cards.avoid("rand"))),
+
+ # then his left arm (panel left of the tunic), still a black sleeve: an ellipse on the painting, prefilled brown
+ "back-arm": dict(view="back", box=(480, 900, 736, 1216), size=(512, 632), denoise=0.72, grim=0.35,
+   mats=[], grow=1, depth_cn=(0.3, 0.5), edges_cn=(0.2, 0.4),
+   ellipses=[(590, 1085, 42, 140)], ellipse_col=(112, 80, 56), ellipse_alpha=0.8,
+   pos=("seen from behind, a young man's arm hanging at his side in the long sleeve of a (mid-brown wool tunic:1.4), his "
+        "hand at his side, earth-brown wool, medieval peasant clothing, soft grey daylight, muted earth colours"),
+   neg=("(black sleeve, black clothes, black coat, dark blue, navy:1.4), leather, glove, satchel, bag, weapon, " + cards.avoid("rand"))),
+
+ # panel 6's rider, 4x: the base drew him riding away (the horse's rump and tail toward us); he follows them, so he
+ # faces the viewer. The block-out's depth has the horse's head and chest nearest; the still cloak and the empty hood
+ "back-rider": dict(view="back", box=(200, 470, 370, 720), size=(704, 1032), denoise=0.82, grim=0.4,
+   mats=["rider"], grow=9, depth_cn=(0.55, 0.65), edges_cn=(0.3, 0.5), paste_grow=5,
+   paint={"rider": (24, 24, 26)},
+   pos=("on a forest dirt road, (a rider on a tall black horse coming toward the viewer, the horse's head and chest facing "
+        "the viewer, walking slowly toward us:1.4), (" + cards.block("rider", "Identity") + ":1.2), (the rider upright and "
+        "facing the viewer, the dark opening of his deep hood turned toward us, no face, only darkness:1.3), (one long heavy "
+        "black wool cloak wrapping him from the hood down to his boots, hiding his arms and legs, draped over the horse's "
+        "flanks and hanging perfectly still in straight vertical folds:1.35), medieval, bare trees, cold flat grey light"),
+   neg=("(seen from behind, riding away, back view, the horse's rump, tail toward the viewer:1.4), (hoodie, sweatshirt, "
+        "jacket, trousers, jeans, sleeves:1.3), white star, blaze, white markings, halo, glow, aura, bright haze behind him, "
+        "glowing eyes, face, red, light, white horse, brown horse, two riders, people walking, cart, " + cards.avoid("rider"))),
+
+ # his head at 4x, lightly, from the 1x: the source for the 2x re-paste (the tile pass tied his hair up like a woman's)
+ "back-head": dict(view="back", box=(590, 560, 810, 800), size=(880, 960), denoise=0.35, grim=0.35,
+   mats=["hair_rand", "skin"], grow=21, depth_cn=(0.3, 0.5), edges_cn=(0.2, 0.4),
+   pos=("seen from behind, the back of a young man's head, (short shaggy boyish chestnut-auburn hair, tousled by the wind:1.3), "
+        "the nape of his neck, his ear, the earth-brown wool hood of his cloak down on his shoulders, cold grey light"),
+   neg=("(woman, girl, long hair, hair tied up, bun, ponytail:1.4), face, black hood, " + cards.avoid("rand"))),
+
  # panel 5 (the user's notes): ink splashes round the cloak at Rand's right shoulder (panel left), cleaned. Masks placed
  # by hand on the painting, prefilled with the sky's colour; no ControlNet (the block-out's cloak edge is elsewhere)
  "ready-splash": dict(view="ready", box=(0, 380, 240, 760), size=(768, 1216), denoise=0.6, grim=0.4,
@@ -344,6 +397,151 @@ REGIONS["ready-lhand3"] = dict(view="readyhands3z", zoom=True, box=(440, 840, 68
         "finger:1.35), a brown wool sleeve at the wrist, the dark wooden bow behind, ink and watercolour"),
    neg=("pinching, holding the arrow between finger and thumb, palm, several arrows, missing fingers, extra fingers, fused "
         "fingers, six fingers, deformed hand, two hands, glove, (ring, rings, jewellery:1.3), arrowhead, crossbow, face"))
+
+# panel 6 version 2 (Jan 2): the base (seed 3) drew the bow as a split-topped staff, no string, no arrow, the left hand
+# on his belly. The string inked above the hands (draw_props.py), then the block-out's hands, string, arrow and
+# fletching painted over the panel below (paint_mats_guide.py: back-hands-guide.png and -mask.png, the old hand under an
+# ellipse filled with the tunic); repainted at 1.8x
+REGIONS["back2-hands"] = dict(view="back", box=(60, 840, 620, 1216), size=(1008, 680), denoise=0.6, grim=0.4,
+   mats=["skin", "string", "shaft", "fletch"], grow=9, depth_cn=(0.35, 0.55), edges_cn=(0.45, 0.65),
+   neg_base=NEG.replace("people, ", ""), guide_img="back-hands-guide.png", mask_img="back-hands-mask.png",
+   pos=("close-up of a young man's two hands on a longbow at his waist, (his left hand hooked on the thin dark bowstring "
+        "at the nock of an arrow, the hand straight in line with the forearm, the back of the hand and the knuckles "
+        "toward the viewer, the index finger above the arrow and two fingers below, the fingertips curled behind the "
+        "string, not drawing:1.35), (his other hand a closed fist round the bow's dark wooden grip at the bottom:1.2), "
+        "(a single long straight wooden arrow running from the string down past the bow, short grey fletching at the nock "
+        "end only:1.25), brown wool sleeves and tunic, a pale linen sash, ink and watercolour, cold grey light"),
+   neg=("pinching, holding the arrow between finger and thumb, palm, bent wrist, several arrows, missing fingers, extra "
+        "fingers, fused fingers, six fingers, deformed hand, three hands, glove, (ring, rings, jewellery:1.3), arrowhead, "
+        "crossbow, face"))
+
+# then a barrel the base floated in front of the rider's horse, where the block-out has Rand's shoulder (the painted
+# Rand is slimmer): road, prefilled with the road's colour under an ellipse
+REGIONS["back2-barrel"] = dict(view="back", box=(330, 520, 650, 840), size=(896, 896), denoise=0.75, grim=0.4,
+   mats=[], grow=1, depth_cn=(0.0, 0.0), edges_cn=(0.0, 0.0),
+   ellipses=[(458, 648, 66, 64)], ellipse_col=(206, 176, 148), ellipse_alpha=0.85,
+   pos=("an empty pale rock-strewn forest dirt road in thin grey haze, wheel ruts, a few small stones, the legs of a "
+        "black horse beside it, ink and watercolour, cold grey light"),
+   neg="barrel, cask, wheel, cart, sack, box, person, face, horse's body in front")
+# and the bow's upper tip, splayed like a broom: the block-out's stave and string painted in, lightly repainted
+REGIONS["back2-bowtip"] = dict(view="back", box=(30, 170, 190, 490), size=(512, 1024), denoise=0.55, grim=0.4,
+   mats=[], grow=1, depth_cn=(0.0, 0.0), edges_cn=(0.5, 0.7),
+   ellipses=[(97, 305, 30, 125)], ellipse_col=(168, 158, 146), ellipse_alpha=0.8,
+   paint={"wood": (112, 72, 42), "string": (44, 34, 28)}, paint_norm=True,
+   pos=("the upper limb of a plain wooden longbow, (one smooth slender tapering dark wooden stave ending in a neat tip, "
+        "the thin dark bowstring tied to the tip:1.35), against pale grey misty sky and faint bare trees, ink and watercolour"),
+   neg="split wood, broom, bundle of sticks, twigs, frayed end, feathers, arrow, two bows, branches on the bow")
+
+# (at 0.55 each seed drew a blunt stave thicker than the bow below: the splayed tip covered and a tapered stave
+# drawn by hand instead, draw_props.py, then only blended here)
+REGIONS["back2-bowtip2"] = dict(REGIONS["back2-bowtip"], denoise=0.5, paint=None, ellipse_alpha=0.0,
+   ellipses=[(101, 311, 34, 140)], edges_cn=(0.5, 0.7))   # (at 0.35 the flat cover and stroke stayed as drawn)
+
+# panel 6 v2, the user's notes on the 1x: his cloak blowing in the wind, the wind stressed in his hair and clothes. The
+# block-out's blown cloak is a small sheet mostly hidden by his right arm: a bigger one painted under hand-placed
+# ellipses, rising from behind his right shoulder and streaming out of the picture to the left (the north wind blows
+# south); no ControlNet there. The bow and string, which cross it, are pasted back afterwards (patch_from.py)
+REGIONS["back2-cloak"] = dict(view="back", box=(0, 500, 440, 1100), size=(704, 960), denoise=0.8, grim=0.4,
+   mats=[], grow=1, depth_cn=(0.0, 0.0), edges_cn=(0.0, 0.0),
+   ellipses=[(100, 612, 112, 56), (48, 735, 70, 105), (28, 880, 44, 110)], ellipse_col=(112, 80, 56), ellipse_alpha=0.75,
+   pos=("(a long heavy earth-brown wool cloak whipped out sideways to the left by a strong gust from behind a young man's "
+        "shoulder, billowing, flapping, deep wind-blown folds, its ragged edge streaming out of the picture to the "
+        "left:1.4), his brown wool tunic sleeve, bare grey trees and pale misty sky behind, ink and watercolour, cold grey light"),
+   neg="hand, arm raised, face, second person, wings, bird, flag, banner, smoke, fire, fur, red cloth, hanging still")
+
+# (back2-cloak, under ellipses without ControlNet: two seeds painted a second face by his shoulder, two abstract
+# washes.) The cloak blown in the block-out instead (al_thor_farm.py with CLOAK_WIND=1: a sail rising from behind his
+# right shoulder beside his head and arm), its guides copied as view "backwind"; its colour painted in, then repainted
+REGIONS["back2-cloak2"] = dict(view="backwind", box=(0, 420, 460, 1100), size=(704, 1040), denoise=0.72, grim=0.4,
+   mats=["cloak"], grow=11, depth_cn=(0.45, 0.6), edges_cn=(0.35, 0.55),
+   paint={"cloak": (112, 80, 56)}, paint_norm=True,
+   pos=("(a long heavy earth-brown wool cloak blown out sideways to the left by a strong gust, billowing up behind a "
+        "young man's right shoulder beside his head, flapping, deep wind-blown folds, its ragged edge streaming out of "
+        "the picture to the left:1.4), his brown wool tunic sleeve in front of it, bare grey trees and pale misty sky "
+        "behind, ink and watercolour, cold grey light"),
+   neg="(second face, face, head, person, woman:1.4), hand, wings, bird, flag, banner, smoke, fire, fur, red cloth, hanging still")
+
+# then his head, kept like panel 5's (the user's edited panel 5: strong straight brows, a plainer firmer face, thick
+# auburn hair; panel 6's base face was slender and pretty), through IP-Adapter on a crop of that head, the wind
+# stressed: the hair blown back from his face, streaming to the left. The block-out's MPFB head guides the turn
+REGIONS["back2-head"] = dict(view="back", box=(120, 330, 460, 690), size=(960, 1016), denoise=0.58, grim=0.4,
+   mats=["hair_rand", "skin"], grow=21, depth_cn=(0.4, 0.6), edges_cn=(0.35, 0.55),
+   ref="panels/6-back/steps/ref-p05-head.png", ref_w=(0.5, "linear", 0.8),
+   pos=("close-up of a young man's head in three-quarter view, (turning sharply to look back over his shoulder to the "
+        "right, startled, eyes wide, brows raised, lips parted:1.3), (strong straight dark auburn brows, a plain "
+        "boyish farm lad's face with a firm jaw, gray eyes, clean-shaven:1.2), (thick short shaggy chestnut-auburn hair "
+        "blown back from his face by a strong gust, locks streaming out to the left:1.4), the earth-brown wool hood "
+        "bunched round his neck, ink and watercolour, cold grey light"),
+   neg=("makeup, lipstick, red lips, feminine, pretty, delicate, androgynous, woman, girl, long hair, smooth neat hair, "
+        "hair tied up, looking at the viewer, smiling, beard, stubble, second face"))
+
+# (at 0.5 the reference carried panel 5's frown: grim, not startled) the reference lighter and shorter, the startle stressed
+REGIONS["back2-head2"] = dict(REGIONS["back2-head"], ref_w=(0.4, "linear", 0.6),
+   pos=("close-up of a young man's head in three-quarter view, (turning sharply to look back over his shoulder to the "
+        "right, startled, shocked, eyes wide open, brows raised high, mouth open in a gasp:1.45), (strong straight dark "
+        "auburn brows, a plain boyish farm lad's face with a firm jaw, gray eyes, clean-shaven:1.15), (thick short "
+        "shaggy chestnut-auburn hair whipped back from his face by a strong gust, locks streaming out to the left:1.45), "
+        "the earth-brown wool hood bunched round his neck, ink and watercolour, cold grey light"),
+   neg=REGIONS["back2-head"]["neg"] + ", (frown, frowning, furrowed brows, narrowed eyes, calm, stern, grim, mouth closed:1.3)")
+
+# the user's next notes: wind in the tunic too. The tunic, sleeves and the hood round his neck (paint_mats_guide.py
+# --exclude-mats: the hands and the bow left out; back-tunic2-mask.png), the gust from the right pressing the wool to
+# his body and fluttering it to the left
+REGIONS["back2-tunic"] = dict(view="back", box=(0, 560, 560, 1216), size=(896, 1048), denoise=0.55, grim=0.4,
+   mats=["tunic"], grow=9, depth_cn=(0.45, 0.6), edges_cn=(0.4, 0.6),
+   guide_img="back-tunic2-guide.png", mask_img="back-tunic2-mask.png",
+   pos=("a young man's knee-length earth-brown wool tunic with long sleeves in a strong gust from the right, (the wool "
+        "pressed flat against his chest and arm on the right, the loose cloth rippling and fluttering out to the left, "
+        "wind-blown folds and creases:1.35), the earth-brown hood bunched round his neck flapping to the left, a pale linen "
+        "sash at the waist, the wooden bow in front of him, ink and watercolour, cold grey light"),
+   neg="(face, second face, head, woman:1.3), red cloth, black clothes, armour, fur, hanging still, limp, calm air")
+
+# then the hands like those of the user's edited panel 5 (IP-Adapter on a crop of them: the string hand's fingers
+# wrapped round the string, the nock between index and middle finger, the thumb over them; the bow hand a relaxed fist
+# round a leather-wrapped grip), at the block-out's angles (guide redone on the windblown tunic: back-hands2-*)
+REGIONS["back2-hands2"] = dict(REGIONS["back2-hands"], guide_img="back-hands2-guide.png", mask_img="back-hands2-mask.png",
+   ref="panels/6-back/steps/ref-p05-hands.png", ref_w=(0.45, "linear", 0.8), denoise=0.62,
+   pos=("close-up of a young man's two hands on a longbow at his waist, (his left hand on the thin bowstring at the nock "
+        "of an arrow, the fingers wrapped round the string, the nock between the index and middle fingers, the thumb "
+        "resting over them, the back of the hand and the knuckles toward the viewer, the hand in line with the forearm, "
+        "not drawing:1.35), (his other hand a relaxed fist round the bow's leather-wrapped dark wooden grip at the "
+        "bottom:1.2), (a single long straight wooden arrow running from the string down past the bow, grey-white goose "
+        "fletching at the nock end only:1.25), warm natural skin, brown wool sleeves, ink and watercolour, cold grey light"),
+   neg=REGIONS["back2-hands"]["neg"] + ", pale waxy skin, grey skin")
+
+# the sky matched to panel 5's (match_colour.py) left a dark cloud core at the top as a muddy stain: pale sky there
+REGIONS["back2-sky"] = dict(view="back", box=(330, 0, 650, 200), size=(1024, 640), denoise=0.6, grim=0.3,
+   mats=[], grow=1, depth_cn=(0.0, 0.0), edges_cn=(0.0, 0.0),
+   ellipses=[(485, 45, 110, 72)], ellipse_col=(224, 212, 194), ellipse_alpha=0.85,
+   pos="pale warm cream misty sky, soft thin haze, faint wash of watercolour, ink and watercolour, quiet",
+   neg="dark cloud, storm, blue, stain, smoke, bird, face, figure, tree, sun")
+REGIONS["back2-sky2"] = dict(REGIONS["back2-sky"], denoise=0.42, ellipse_alpha=0.95,   # (at 0.6 both seeds drew a castle)
+   neg="(castle, tower, spire, building, city, ruins:1.5), dark cloud, storm, blue, stain, smoke, bird, face, figure, tree, sun")
+
+# the user: several wheels and carts on the right. The base drew Bela's rump and flank (nearest, at the right edge) as a
+# giant barrel on a second wheel. Repainted from the block-out: Bela, her harness, the shaft, the one cart and its
+# barrels painted into the init in their colours
+REGIONS["back2-cart"] = dict(view="back", box=(520, 560, 832, 1216), size=(608, 1280), denoise=0.78, grim=0.4,
+   mats=["bela", "cart", "barrel", "wood", "harness", "shadow"], grow=11, depth_cn=(0.55, 0.65), edges_cn=(0.45, 0.6),
+   paint={"bela": (104, 74, 50), "cart": (118, 104, 86), "barrel": (110, 78, 50), "wood": (92, 78, 62), "harness": (66, 46, 32)},
+   paint_norm=True, neg_base=NEG.replace("horse, horses, ", ""),
+   pos=("(at the right edge close to the viewer the rump and flank of " + cards.block("bela", "Identity") + ", in worn "
+        "leather cart harness:1.3), (one long wooden cart shaft running from her harness back along the road to a single "
+        "small cart behind her:1.2), (" + cards.block("tam-cart", "Identity") + ":1.2), (" + cards.block("tam-cart", "Load, Ch. 1")
+        + ":1.15), one wheel showing, a rock-strewn forest dirt road, ink and watercolour, cold grey light"),
+   neg=("(two carts, second cart, several carts, four wheels, several wheels, wagon:1.4), (giant barrel, large barrel in "
+        "the foreground:1.4), " + cards.avoid("tam-cart") + ", " + cards.avoid("bela") + ", person, face, rider"))
+
+# (back2-cart: the block-out's heap of barrels, round lumps end-on, became a second horse's rump in every seed.) The
+# painted cart with its barrels kept (the one cart); only Bela at the right edge, her harness and the shaft repainted
+REGIONS["back2-bela"] = dict(REGIONS["back2-cart"], box=(580, 560, 832, 1216), size=(512, 1328), denoise=0.8,
+   mats=["bela", "harness", "wood"], grow=13, paint={"bela": (104, 74, 50), "wood": (92, 78, 62), "harness": (66, 46, 32)},
+   pos=("(at the right edge close to the viewer the rump and flank of " + cards.block("bela", "Identity") + ", in worn "
+        "dark leather cart harness, a breeching strap round her hindquarters:1.35), (one long plain wooden cart shaft "
+        "running beside her from her harness back to the cart behind:1.2), matte dull coat, a rock-strewn forest dirt road, "
+        "ink and watercolour, cold grey light"),
+   neg=("(barrel, cask, wheel, cart wheel, second cart, wagon:1.4), (glossy coat, shiny, highlights:1.3), "
+        + cards.avoid("bela") + ", person, face, rider"))
 
 # panel 5, eyes pass 2: a light pass over the frowning zoom with the irises painted in raised (draw_props --iris), to blend them
 REGIONS["ready-eyes-blend"] = dict(REGIONS["ready-eyes"], denoise=0.34, edges_cn=(0.35, 0.6))

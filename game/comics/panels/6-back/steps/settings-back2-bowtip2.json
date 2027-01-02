@@ -1,0 +1,202 @@
+[
+ {
+  "region": "back2-bowtip2",
+  "seed": 1,
+  "base": "t2.png",
+  "view": "back",
+  "box": [
+   30,
+   170,
+   190,
+   490
+  ],
+  "size": [
+   512,
+   1024
+  ],
+  "denoise": 0.5,
+  "grim": 0.4,
+  "grow": 1,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.5,
+   0.7
+  ],
+  "ellipses": [
+   [
+    101,
+    311,
+    34,
+    140
+   ]
+  ],
+  "ellipse_col": [
+   168,
+   158,
+   146
+  ],
+  "ellipse_alpha": 0.0,
+  "paint_norm": true,
+  "pos": "the upper limb of a plain wooden longbow, (one smooth slender tapering dark wooden stave ending in a neat tip, the thin dark bowstring tied to the tip:1.35), against pale grey misty sky and faint bare trees, ink and watercolour",
+  "neg": "split wood, broom, bundle of sticks, twigs, frayed end, feathers, arrow, two bows, branches on the bow",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, the upper limb of a plain wooden longbow, (one smooth slender tapering dark wooden stave ending in a neat tip, the thin dark bowstring tied to the tip:1.35), against pale grey misty sky and faint bare trees, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, split wood, broom, bundle of sticks, twigs, frayed end, feathers, arrow, two bows, branches on the bow"
+ },
+ {
+  "region": "back2-bowtip2",
+  "seed": 2,
+  "base": "t2.png",
+  "view": "back",
+  "box": [
+   30,
+   170,
+   190,
+   490
+  ],
+  "size": [
+   512,
+   1024
+  ],
+  "denoise": 0.5,
+  "grim": 0.4,
+  "grow": 1,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.5,
+   0.7
+  ],
+  "ellipses": [
+   [
+    101,
+    311,
+    34,
+    140
+   ]
+  ],
+  "ellipse_col": [
+   168,
+   158,
+   146
+  ],
+  "ellipse_alpha": 0.0,
+  "paint_norm": true,
+  "pos": "the upper limb of a plain wooden longbow, (one smooth slender tapering dark wooden stave ending in a neat tip, the thin dark bowstring tied to the tip:1.35), against pale grey misty sky and faint bare trees, ink and watercolour",
+  "neg": "split wood, broom, bundle of sticks, twigs, frayed end, feathers, arrow, two bows, branches on the bow",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, the upper limb of a plain wooden longbow, (one smooth slender tapering dark wooden stave ending in a neat tip, the thin dark bowstring tied to the tip:1.35), against pale grey misty sky and faint bare trees, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, split wood, broom, bundle of sticks, twigs, frayed end, feathers, arrow, two bows, branches on the bow"
+ },
+ {
+  "region": "back2-bowtip2",
+  "seed": 3,
+  "base": "t2.png",
+  "view": "back",
+  "box": [
+   30,
+   170,
+   190,
+   490
+  ],
+  "size": [
+   512,
+   1024
+  ],
+  "denoise": 0.5,
+  "grim": 0.4,
+  "grow": 1,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.5,
+   0.7
+  ],
+  "ellipses": [
+   [
+    101,
+    311,
+    34,
+    140
+   ]
+  ],
+  "ellipse_col": [
+   168,
+   158,
+   146
+  ],
+  "ellipse_alpha": 0.0,
+  "paint_norm": true,
+  "pos": "the upper limb of a plain wooden longbow, (one smooth slender tapering dark wooden stave ending in a neat tip, the thin dark bowstring tied to the tip:1.35), against pale grey misty sky and faint bare trees, ink and watercolour",
+  "neg": "split wood, broom, bundle of sticks, twigs, frayed end, feathers, arrow, two bows, branches on the bow",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, the upper limb of a plain wooden longbow, (one smooth slender tapering dark wooden stave ending in a neat tip, the thin dark bowstring tied to the tip:1.35), against pale grey misty sky and faint bare trees, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, split wood, broom, bundle of sticks, twigs, frayed end, feathers, arrow, two bows, branches on the bow"
+ },
+ {
+  "region": "back2-bowtip2",
+  "seed": 4,
+  "base": "t2.png",
+  "view": "back",
+  "box": [
+   30,
+   170,
+   190,
+   490
+  ],
+  "size": [
+   512,
+   1024
+  ],
+  "denoise": 0.5,
+  "grim": 0.4,
+  "grow": 1,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.5,
+   0.7
+  ],
+  "ellipses": [
+   [
+    101,
+    311,
+    34,
+    140
+   ]
+  ],
+  "ellipse_col": [
+   168,
+   158,
+   146
+  ],
+  "ellipse_alpha": 0.0,
+  "paint_norm": true,
+  "pos": "the upper limb of a plain wooden longbow, (one smooth slender tapering dark wooden stave ending in a neat tip, the thin dark bowstring tied to the tip:1.35), against pale grey misty sky and faint bare trees, ink and watercolour",
+  "neg": "split wood, broom, bundle of sticks, twigs, frayed end, feathers, arrow, two bows, branches on the bow",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, the upper limb of a plain wooden longbow, (one smooth slender tapering dark wooden stave ending in a neat tip, the thin dark bowstring tied to the tip:1.35), against pale grey misty sky and faint bare trees, ink and watercolour",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, split wood, broom, bundle of sticks, twigs, frayed end, feathers, arrow, two bows, branches on the bow"
+ }
+]

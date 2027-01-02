@@ -1,0 +1,149 @@
+[
+ {
+  "region": "back2-barrel",
+  "seed": 1,
+  "base": "h4.png",
+  "view": "back",
+  "box": [
+   330,
+   520,
+   650,
+   840
+  ],
+  "size": [
+   896,
+   896
+  ],
+  "denoise": 0.75,
+  "grim": 0.4,
+  "grow": 1,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ellipses": [
+   [
+    458,
+    648,
+    66,
+    64
+   ]
+  ],
+  "ellipse_col": [
+   206,
+   176,
+   148
+  ],
+  "ellipse_alpha": 0.85,
+  "pos": "an empty pale rock-strewn forest dirt road in thin grey haze, wheel ruts, a few small stones, the legs of a black horse beside it, ink and watercolour, cold grey light",
+  "neg": "barrel, cask, wheel, cart, sack, box, person, face, horse's body in front",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, an empty pale rock-strewn forest dirt road in thin grey haze, wheel ruts, a few small stones, the legs of a black horse beside it, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, barrel, cask, wheel, cart, sack, box, person, face, horse's body in front"
+ },
+ {
+  "region": "back2-barrel",
+  "seed": 2,
+  "base": "h4.png",
+  "view": "back",
+  "box": [
+   330,
+   520,
+   650,
+   840
+  ],
+  "size": [
+   896,
+   896
+  ],
+  "denoise": 0.75,
+  "grim": 0.4,
+  "grow": 1,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ellipses": [
+   [
+    458,
+    648,
+    66,
+    64
+   ]
+  ],
+  "ellipse_col": [
+   206,
+   176,
+   148
+  ],
+  "ellipse_alpha": 0.85,
+  "pos": "an empty pale rock-strewn forest dirt road in thin grey haze, wheel ruts, a few small stones, the legs of a black horse beside it, ink and watercolour, cold grey light",
+  "neg": "barrel, cask, wheel, cart, sack, box, person, face, horse's body in front",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, an empty pale rock-strewn forest dirt road in thin grey haze, wheel ruts, a few small stones, the legs of a black horse beside it, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, barrel, cask, wheel, cart, sack, box, person, face, horse's body in front"
+ },
+ {
+  "region": "back2-barrel",
+  "seed": 3,
+  "base": "h4.png",
+  "view": "back",
+  "box": [
+   330,
+   520,
+   650,
+   840
+  ],
+  "size": [
+   896,
+   896
+  ],
+  "denoise": 0.75,
+  "grim": 0.4,
+  "grow": 1,
+  "depth_cn": [
+   0.0,
+   0.0
+  ],
+  "edges_cn": [
+   0.0,
+   0.0
+  ],
+  "ellipses": [
+   [
+    458,
+    648,
+    66,
+    64
+   ]
+  ],
+  "ellipse_col": [
+   206,
+   176,
+   148
+  ],
+  "ellipse_alpha": 0.85,
+  "pos": "an empty pale rock-strewn forest dirt road in thin grey haze, wheel ruts, a few small stones, the legs of a black horse beside it, ink and watercolour, cold grey light",
+  "neg": "barrel, cask, wheel, cart, sack, box, person, face, horse's body in front",
+  "paint_dots": null,
+  "heads": null,
+  "paint": null,
+  "mats": [],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, an empty pale rock-strewn forest dirt road in thin grey haze, wheel ruts, a few small stones, the legs of a black horse beside it, ink and watercolour, cold grey light",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, horse, horses, cattle, animals, people, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, barrel, cask, wheel, cart, sack, box, person, face, horse's body in front"
+ }
+]

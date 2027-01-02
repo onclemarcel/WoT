@@ -1,0 +1,200 @@
+[
+ {
+  "file": "p06-back-s1.png",
+  "shot": "back",
+  "seed": 1,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "back-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "back-edges.png",
+  "edges_cn": [
+   0.3,
+   0.45
+  ],
+  "init": "back-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, over-the-shoulder view from behind a young man, (seen from behind, the back of his head and his shoulder in the right foreground:1.2), short shaggy chestnut-auburn hair, (his long earth-brown hooded wool cloak streaming sideways to the left in a strong gust, all folds and motion:1.3), brown wool tunic, (looking back down a rock-strewn forest dirt road at a rider on a tall black horse some way behind, facing him:1.3), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider's cloak heavy as stone, not moved by the wind:1.1), leafless grey-brown trees, dark clumps of pines and a few pale dead trees on both sides of the road, thin grey haze, strong cold wind, early spring that feels like winter, crisp dark grey light, ominous, desaturated, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, his face, the young man's face toward the viewer, looking at the viewer, hood up on the young man, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, brown horse, bay horse, several riders, crowd, extra people, woman, child, cart in the foreground, red clothing, maroon, black hair on the young man, armor, helmet, shield, sword, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ },
+ {
+  "file": "p06-back-s2.png",
+  "shot": "back",
+  "seed": 2,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "back-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "back-edges.png",
+  "edges_cn": [
+   0.3,
+   0.45
+  ],
+  "init": "back-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, over-the-shoulder view from behind a young man, (seen from behind, the back of his head and his shoulder in the right foreground:1.2), short shaggy chestnut-auburn hair, (his long earth-brown hooded wool cloak streaming sideways to the left in a strong gust, all folds and motion:1.3), brown wool tunic, (looking back down a rock-strewn forest dirt road at a rider on a tall black horse some way behind, facing him:1.3), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider's cloak heavy as stone, not moved by the wind:1.1), leafless grey-brown trees, dark clumps of pines and a few pale dead trees on both sides of the road, thin grey haze, strong cold wind, early spring that feels like winter, crisp dark grey light, ominous, desaturated, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, his face, the young man's face toward the viewer, looking at the viewer, hood up on the young man, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, brown horse, bay horse, several riders, crowd, extra people, woman, child, cart in the foreground, red clothing, maroon, black hair on the young man, armor, helmet, shield, sword, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ },
+ {
+  "file": "p06-back-s3.png",
+  "shot": "back",
+  "seed": 3,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "back-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "back-edges.png",
+  "edges_cn": [
+   0.3,
+   0.45
+  ],
+  "init": "back-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, over-the-shoulder view from behind a young man, (seen from behind, the back of his head and his shoulder in the right foreground:1.2), short shaggy chestnut-auburn hair, (his long earth-brown hooded wool cloak streaming sideways to the left in a strong gust, all folds and motion:1.3), brown wool tunic, (looking back down a rock-strewn forest dirt road at a rider on a tall black horse some way behind, facing him:1.3), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider's cloak heavy as stone, not moved by the wind:1.1), leafless grey-brown trees, dark clumps of pines and a few pale dead trees on both sides of the road, thin grey haze, strong cold wind, early spring that feels like winter, crisp dark grey light, ominous, desaturated, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, his face, the young man's face toward the viewer, looking at the viewer, hood up on the young man, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, brown horse, bay horse, several riders, crowd, extra people, woman, child, cart in the foreground, red clothing, maroon, black hair on the young man, armor, helmet, shield, sword, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ },
+ {
+  "file": "p06-back-s4.png",
+  "shot": "back",
+  "seed": 4,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "back-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "back-edges.png",
+  "edges_cn": [
+   0.3,
+   0.45
+  ],
+  "init": "back-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, over-the-shoulder view from behind a young man, (seen from behind, the back of his head and his shoulder in the right foreground:1.2), short shaggy chestnut-auburn hair, (his long earth-brown hooded wool cloak streaming sideways to the left in a strong gust, all folds and motion:1.3), brown wool tunic, (looking back down a rock-strewn forest dirt road at a rider on a tall black horse some way behind, facing him:1.3), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider's cloak heavy as stone, not moved by the wind:1.1), leafless grey-brown trees, dark clumps of pines and a few pale dead trees on both sides of the road, thin grey haze, strong cold wind, early spring that feels like winter, crisp dark grey light, ominous, desaturated, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, his face, the young man's face toward the viewer, looking at the viewer, hood up on the young man, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, brown horse, bay horse, several riders, crowd, extra people, woman, child, cart in the foreground, red clothing, maroon, black hair on the young man, armor, helmet, shield, sword, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ },
+ {
+  "file": "p06-back-s5.png",
+  "shot": "back",
+  "seed": 5,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "back-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "back-edges.png",
+  "edges_cn": [
+   0.3,
+   0.45
+  ],
+  "init": "back-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, over-the-shoulder view from behind a young man, (seen from behind, the back of his head and his shoulder in the right foreground:1.2), short shaggy chestnut-auburn hair, (his long earth-brown hooded wool cloak streaming sideways to the left in a strong gust, all folds and motion:1.3), brown wool tunic, (looking back down a rock-strewn forest dirt road at a rider on a tall black horse some way behind, facing him:1.3), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider's cloak heavy as stone, not moved by the wind:1.1), leafless grey-brown trees, dark clumps of pines and a few pale dead trees on both sides of the road, thin grey haze, strong cold wind, early spring that feels like winter, crisp dark grey light, ominous, desaturated, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, his face, the young man's face toward the viewer, looking at the viewer, hood up on the young man, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, brown horse, bay horse, several riders, crowd, extra people, woman, child, cart in the foreground, red clothing, maroon, black hair on the young man, armor, helmet, shield, sword, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ },
+ {
+  "file": "p06-back-s6.png",
+  "shot": "back",
+  "seed": 6,
+  "checkpoint": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+  "steps": 28,
+  "cfg": 5.5,
+  "sampler": "dpmpp_2m karras",
+  "loras": {
+   "ink": 0.7,
+   "grim": 0.45
+  },
+  "depth": "back-depth.png",
+  "depth_cn": [
+   0.55,
+   0.6
+  ],
+  "edges": "back-edges.png",
+  "edges_cn": [
+   0.3,
+   0.45
+  ],
+  "init": "back-paint.png",
+  "denoise": 0.8,
+  "ref": "locations/westwood/ref-westwood-near.png",
+  "ref_w": [
+   0.25,
+   "style transfer",
+   1.0
+  ],
+  "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, over-the-shoulder view from behind a young man, (seen from behind, the back of his head and his shoulder in the right foreground:1.2), short shaggy chestnut-auburn hair, (his long earth-brown hooded wool cloak streaming sideways to the left in a strong gust, all folds and motion:1.3), brown wool tunic, (looking back down a rock-strewn forest dirt road at a rider on a tall black horse some way behind, facing him:1.3), (a rider on a tall black horse, horse and rider entirely dull matte black, a long heavy black hooded cloak falling to the boot tops and hanging perfectly still, the deep hood pulled far forward, no face visible inside the hood, only darkness:1.2), (the rider's cloak heavy as stone, not moved by the wind:1.1), leafless grey-brown trees, dark clumps of pines and a few pale dead trees on both sides of the road, thin grey haze, strong cold wind, early spring that feels like winter, crisp dark grey light, ominous, desaturated, silent",
+  "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, his face, the young man's face toward the viewer, looking at the viewer, hood up on the young man, glowing eyes, red eyes, visible face, skull, armor, shiny, glossy coat, highlights, sword drawn, cape blowing in the wind, knight, plume, white horse, brown horse, bay horse, several riders, crowd, extra people, woman, child, cart in the foreground, red clothing, maroon, black hair on the young man, armor, helmet, shield, sword, green leaves, autumn colours, summer, snowfield, deep snow, snowy ground, white ground, mountains, castle, village, sunset, trees in rows, birch trees"
+ }
+]

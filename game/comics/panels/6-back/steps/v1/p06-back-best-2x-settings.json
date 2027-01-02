@@ -1,0 +1,31 @@
+{
+ "panel": "p1.png",
+ "scale": 2,
+ "tile": 1024,
+ "overlap": 192,
+ "seed": 1,
+ "denoise": 0.45,
+ "tile_cn": 0.6,
+ "tile_cn_end": 0.8,
+ "ckpt": "Cheyenne_2.2_VAE_Baked.fp16.safetensors",
+ "loras": {
+  "ink": 0.7,
+  "grim": 0.3
+ },
+ "positive": "artinkwatercolor, drkms, dark, ink and watercolor dark fantasy illustration, muted palette, ink and watercolour detail, auburn hair, earth-brown wool cloak and hood, brown wool tunic, a dull black horse and a long black hooded cloak far down the road, a rock-strewn dirt road, leafless grey-brown trees, dark pines, pale grey sky, cold dull light, fine ink linework",
+ "negative": "text, letters, watermark, signature, logo, cartoon, anime, manga, chibi, superhero, photo, 3d render, oversaturated, modern buildings, town, village, castle, river, lake, green leaves, summer, autumn colours, deep snow, snowfield, snowy ground, white ground, fence, fences, mountains in the foreground, extra people, faces, birds, black clothes on the young man, giant, snow, blurry, smooth, plastic",
+ "travellers": [
+  [
+   "C:/Users/march/AppData/Local/Temp/claude/s/728361687074/scratchpad/p06r/back-rider-s5-fixed.png",
+   "../panels/6-back/blockout"
+  ],
+  [
+   "C:/Users/march/AppData/Local/Temp/claude/s/728361687074/scratchpad/p06r/back-head-s2.png",
+   "../panels/6-back/blockout"
+  ]
+ ],
+ "trav": [
+  "back-rider",
+  "back-head"
+ ]
+}

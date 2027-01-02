@@ -24,6 +24,11 @@ MATS = {  # name: clay colour
     "skin": (204, 164, 134), "hair_rand": (150, 70, 40), "hair_tam": (172, 170, 164), "bela_dark": (60, 40, 28),
     "sleeve": (150, 104, 72), "string": (44, 42, 40), "shaft": (196, 166, 116), "nock": (34, 32, 30), "fletch": (204, 202, 196),
     "tunic": (120, 132, 104), "cloak": (150, 108, 76),
+    "rider_horse": (58, 56, 54),   # panel 6: the rider's black horse, a shade apart so its head shows against his cloak
+    # the MPFB head (head_place.py): the face's features, so the painting finds eyes and mouth; the rider's hood
+    # opening; Bela's harness; Rand's boots (panel 7C)
+    "lips": (192, 138, 120), "eye": (58, 44, 38), "brow": (120, 64, 40),
+    "eye_white": (226, 222, 212), "hood_in": (8, 8, 8), "harness": (74, 52, 36), "boot": (66, 50, 38),
 }
 NAMES = list(MATS)
 
